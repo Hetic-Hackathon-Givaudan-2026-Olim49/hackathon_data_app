@@ -194,7 +194,7 @@ def run_on_item(item: Actualite, filtre: ResultatFiltre, text: str | None, refer
                                 categories_ciblees=ciblage.categories())
         log.info("Jointure : %d entreprise(s) pour « %s »", len(companies), item.titre[:60])
         opps = step5.hypothesize(item.titre, analysis, companies, reference, stats, diag.rejets_validation,
-                                 types_cibles=ciblage.types)
+                                 types_cibles=ciblage.types, article_date=item.date)
         if origine == "titre":  # règle déterministe : un titre seul ne justifie jamais une confiance élevée
             analysis.hypotheses.confiance = cap_confidence(analysis.hypotheses.confiance)
             for opp in opps:
