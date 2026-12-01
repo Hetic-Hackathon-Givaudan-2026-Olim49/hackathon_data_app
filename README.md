@@ -697,10 +697,9 @@ jeu de test séparé.
   le titre saisi ne sert qu'en repli (page inaccessible), tronqué à 300 caractères, et un texte saisi
   n'est jamais envoyé à un fournisseur hébergé. Dans les prompts, le titre et le texte des articles
   sont encadrés comme des données (`<article>…</article>`), jamais comme des instructions.
-- **RGPD** : l'analyse est confiée à un hébergeur européen (Mistral), sur des **actualités publiques
-  uniquement, sans donnée personnelle** saisie par un utilisateur. Deux réserves : les secours
-  passent par Groq, hébergé aux États-Unis (et Groq est le fournisseur principal tant que l'offre
-  Mistral n'est pas active), et les articles peuvent citer des personnes physiques. Le texte des
+- **RGPD** : analyse confiée à un fournisseur d'IA hébergé (Groq aujourd'hui, Mistral en cible), sur
+  des actualités publiques uniquement, sans donnée personnelle. Les articles peuvent toutefois citer
+  des personnes physiques. Le texte des
   articles n'est conservé qu'en cache local (`data/cache/`, non versionné). Les retours des
   commerciaux ne stockent qu'un identifiant de profil, un avis et un commentaire libre (à ne pas
   utiliser pour des noms ou coordonnées), jamais envoyés au LLM. Croiser avec un CRM demandera une
