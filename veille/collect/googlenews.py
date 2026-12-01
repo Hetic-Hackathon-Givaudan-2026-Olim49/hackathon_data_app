@@ -11,6 +11,8 @@ from __future__ import annotations
 import logging
 import re
 import xml.etree.ElementTree as ET
+import math
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit
 
@@ -76,17 +78,29 @@ class GoogleNewsSource(NewsSource):
                                              headers={"User-Agent": "Mozilla/5.0 (compatible; veille-par-impact/2.0)"})
         self.cache = cache if cache is not None else DiskCache(settings.CACHE_DIR / "googlenews", ttl_s=3600)
 
-    def search(self, query: str, language: str, timespan: str = "7d", max_records: int = 50) -> list[Actualite]:
+    def search(self, query: str, language: str, timespan: str = "7d", max_records: int = 50,
+               since: datetime | None = None) -> list[Actualite]:
+        """`since` : Google News RSS n'a pas de filtre de date précis ; on demande la fenêtre en heures
+        (arrondie au-dessus) puis on filtre sur la date de publication (`pubDate`)."""
         edition = _EDITIONS.get(language, _EDITIONS["french"])
-        params = {"q": f"{query} when:{to_when(timespan)}", **edition}
+        if since is not None:
+            hours = max(1, math.ceil((datetime.now(timezone.utc) - since).total_seconds() / 3600))
+            when = f"{hours}h"
+        else:
+            when = to_when(timespan)
+        params = {"q": f"{query} when:{when}", **edition}
         key = DiskCache.key("googlenews", params)
-        xml_text = self.cache.get(key)
+        xml_text = self.cache.get(key) if since is None else None
         if xml_text is None:
             log.info("Google News ← %s (%s, %s)", query[:80], language, timespan)
             response = self.client.get(RSS_URL, params=params)
             response.raise_for_status()
             xml_text = response.text
-            self.cache.set(key, xml_text)
-        items = parse_rss(xml_text, language)[:max_records]
+            if since is None:
+                self.cache.set(key, xml_text)
+        items = parse_rss(xml_text, language)
+        if since is not None:
+            items = [i for i in items if i.date is None or i.date >= since]
+        items = items[:max_records]
         log.info("Google News → %d articles", len(items))
         return items

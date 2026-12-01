@@ -10,6 +10,7 @@ Stratégie de sources :
 from __future__ import annotations
 
 import logging
+from datetime import datetime
 
 from veille import settings
 from veille.collect.base import NewsSource, deduplicate
@@ -42,37 +43,70 @@ def get_sources() -> tuple[NewsSource, NewsSource | None, list[NewsSource]]:
     return GdeltSource(), GoogleNewsSource(), extra
 
 
-def _search(source: NewsSource, q: str, language: str, timespan: str, max_records: int) -> list[Actualite]:
-    return source.search(q, language, timespan, max_records)
+def _search(source: NewsSource, q: str, language: str, timespan: str, max_records: int,
+            since: datetime | None = None, outcomes: list[dict] | None = None, tentative: int = 1) -> list[Actualite]:
+    def note(issue: str, n: int) -> None:
+        if outcomes is not None:
+            outcomes.append({"source": source.name, "langue": language, "issue": issue, "articles": n,
+                             "tentative": tentative})
+    try:
+        items = (source.search(q, language, timespan, max_records) if since is None
+                 else source.search(q, language, timespan, max_records, since=since))
+    except Exception:
+        note("refus", 0)
+        raise
+    note(getattr(source, "last_outcome", None) or ("articles" if items else "vide"), len(items))
+    return items
 
 
 def collect(query: str | None, languages: list[str], timespan: str, max_records: int,
             sources: tuple[NewsSource, NewsSource | None, list[NewsSource]] | None = None,
+            since: datetime | None = None, outcomes: list[dict] | None = None,
             ) -> tuple[list[Actualite], list[str]]:
-    """Retourne (actualités dédupliquées, erreurs/avertissements). Une panne n'arrête pas la collecte."""
+    """Retourne (actualités dédupliquées, erreurs/avertissements). Une panne n'arrête pas la collecte.
+
+    `since`    : collecte continue, uniquement les articles depuis cet instant.
+    `outcomes` : si fourni, reçoit l'issue de chaque requête (articles / vide / refus, et `tentative`
+                 1 ou 2) pour les KPI.
+
+    Une requête refusée par la source principale n'est pas basculée tout de suite : elle est
+    retentée une seconde fois EN FIN DE PASSAGE (le temps écoulé laisse retomber la limite de débit),
+    et ce n'est qu'en cas de second refus qu'elle passe au repli (Google News).
+    """
     primary, fallback, extra = sources if sources is not None else get_sources()
+    kw = {"since": since, "outcomes": outcomes}
     items: list[Actualite] = []
     errors: list[str] = []
+    deferred: list[tuple[str, str]] = []
     for language in languages:
         for q in ([query] if query else default_queries(language)):
             try:
-                items.extend(_search(primary, q, language, timespan, max_records))
+                items.extend(_search(primary, q, language, timespan, max_records, **kw))
             except Exception as exc:  # limite de débit, réseau, requête refusée…
-                log.warning("Collecte %s (%s) en échec : %s", primary.name, language, exc)
-                errors.append(f"{primary.name}/{language} : {exc}")
-                if fallback is not None:
-                    try:
-                        items.extend(_search(fallback, q, language, timespan, max_records))
-                        errors[-1] += f" → repli {fallback.name} OK"
-                    except Exception as exc2:
-                        log.error("Repli %s (%s) en échec : %s", fallback.name, language, exc2)
-                        errors.append(f"{fallback.name}/{language} : {exc2}")
+                log.warning("Collecte %s (%s) en échec : %s — nouvel essai en fin de passage.",
+                            primary.name, language, exc)
+                deferred.append((language, q))
             for source in extra:
                 try:
-                    items.extend(_search(source, q, language, timespan, max_records))
+                    items.extend(_search(source, q, language, timespan, max_records, **kw))
                 except Exception as exc:
                     log.warning("Collecte %s (%s) en échec : %s", source.name, language, exc)
                     errors.append(f"{source.name}/{language} : {exc}")
+    for language, q in deferred:
+        try:
+            items.extend(_search(primary, q, language, timespan, max_records, tentative=2, **kw))
+            log.info("Collecte %s (%s) : seconde tentative réussie.", primary.name, language)
+            continue
+        except Exception as exc:
+            log.warning("Collecte %s (%s) : seconde tentative en échec : %s", primary.name, language, exc)
+            errors.append(f"{primary.name}/{language} : {exc} (2 tentatives)")
+        if fallback is not None:
+            try:
+                items.extend(_search(fallback, q, language, timespan, max_records, **kw))
+                errors[-1] += f" → repli {fallback.name} OK"
+            except Exception as exc2:
+                log.error("Repli %s (%s) en échec : %s", fallback.name, language, exc2)
+                errors.append(f"{fallback.name}/{language} : {exc2}")
     unique = deduplicate(items)
     log.info("Collecte : %d articles, %d après déduplication.", len(items), len(unique))
     return unique, errors

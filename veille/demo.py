@@ -97,6 +97,9 @@ def build(query: str | None, timespan: str, languages: list[str], max_articles: 
             diag.json_invalides += item_diag.json_invalides
             diag.rejets_validation.extend(item_diag.rejets_validation)
             diag.erreurs.extend(item_diag.erreurs)
+            diag.bascules_llm.extend(item_diag.bascules_llm)
+            for tag, n in item_diag.llm_fournisseurs.items():
+                diag.llm_fournisseurs[tag] = diag.llm_fournisseurs.get(tag, 0) + n
         _write(ANALYZE_DIR / f"{item.id}.json", response)
 
     _write(OPPORTUNITIES_PATH, OpportunitiesResponse(

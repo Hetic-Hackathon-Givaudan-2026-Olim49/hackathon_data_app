@@ -19,6 +19,7 @@ par un texte fabriqué.
 from __future__ import annotations
 
 from veille import llm
+from veille.prompting import DATA_RULE, as_data
 from veille.analyze import _messages
 from veille.llm import LLMStats
 from veille.match import known_names as _known_names
@@ -40,7 +41,8 @@ Règles strictes :
 - `question_client` : une question ouverte et concrète à poser au client, sans jargon interne.
 - `confiance` : "élevé", "moyen" ou "spéculatif".
 - Si une entreprise n'a pas d'opportunité crédible, ne la mets pas dans la liste.
-Réponds uniquement en JSON, en français."""
+Réponds uniquement en JSON, en français.
+""" + DATA_RULE
 
 FEWSHOT = [
     (
@@ -85,6 +87,13 @@ FEWSHOT = [
 
 
 
+def _fewshot_as_data(q: str) -> str:
+    head, firms = q.split("\nEntreprises :\n")
+    title_part, rest = head.split("\nFaits :\n")
+    facts, impact = rest.split("\nImpact : ")
+    return _prompt(title_part.removeprefix("Actualité : "), facts, impact, None, firms)
+
+
 CITED_RULE = """
 Entreprises citées dans le titre : l'actualité les concerne directement. Produis OBLIGATOIREMENT au
 moins une hypothèse pour CHACUNE d'elles, en t'appuyant sur les faits fournis (confiance "spéculatif"
@@ -100,13 +109,20 @@ def _schema_enums(companies: list[EntrepriseConcernee], min_items: int = 0) -> d
 
 
 def validate(opps: list[HypotheseOpportunite], companies: list[EntrepriseConcernee], n_facts: int,
-             reference: list[dict], rejects: list[str]) -> list[HypotheseOpportunite]:
+             reference: list[dict], rejects: list[str],
+             types_cibles: frozenset[str] | None = None) -> list[HypotheseOpportunite]:
+    """`types_cibles` : types d'opportunité de l'union des profils actifs (None = tous). Le LLM
+    reste libre de son choix ; une opportunité d'un type non ciblé est rejetée APRÈS coup."""
     allowed = {c.nom for c in companies}
     known = _known_names(reference)
     kept, seen = [], set()
     for opp in opps:
         if opp.entreprise not in allowed:
             rejects.append(f"5 : entreprise hors entrées rejetée : {opp.entreprise}")
+            continue
+        if types_cibles is not None and opp.type_opportunite not in types_cibles:
+            rejects.append(f"5 : type d'opportunité non ciblé par les profils actifs ({opp.entreprise}) : "
+                           f"{opp.type_opportunite}")
             continue
         if not opp.faits_utilises or any(i < 0 or i >= n_facts for i in opp.faits_utilises):
             rejects.append(f"5 : opportunité sans fait d'entrée valide rejetée ({opp.entreprise}) : {opp.faits_utilises}")
@@ -127,17 +143,26 @@ def _user_prompt(title: str, analysis: Analyse, companies: list[EntrepriseConcer
     facts = "\n".join(f"{i}. {f.enonce}" for i, f in enumerate(analysis.faits))
     chain = "\n".join(f"- {m.fait} → {m.consequence} → {m.impact_sensoriel}" for m in analysis.hypotheses.chaine_impact)
     firms = "\n".join(f"- {c.nom} : {c.raison}" for c in companies)
-    return (f"Actualité : {title}\nFaits :\n{facts}\nImpact : {analysis.hypotheses.resume}\n"
-            f"Chaîne d'impact (hypothèses) :\n{chain or '- inconnu'}\nEntreprises :\n{firms}")
+    return _prompt(title, facts, analysis.hypotheses.resume, chain or "- inconnu", firms)
+
+
+def _prompt(title: str, facts: str, impact: str, chain: str | None, firms: str) -> str:
+    """Actualité, faits et hypothèses d'impact dérivent de l'article : encadrés comme données.
+    La liste des entreprises vient de notre base (jointure) : hors du bloc."""
+    article = f"Actualité : {title}\nFaits :\n{facts}\nImpact : {impact}"
+    if chain is not None:
+        article += f"\nChaîne d'impact (hypothèses) :\n{chain}"
+    return f"{as_data(article)}\nEntreprises :\n{firms}"
 
 
 def hypothesize(title: str, analysis: Analyse, companies: list[EntrepriseConcernee], reference: list[dict],
-                stats: LLMStats, rejects: list[str]) -> list[HypotheseOpportunite]:
+                stats: LLMStats, rejects: list[str],
+                types_cibles: frozenset[str] | None = None) -> list[HypotheseOpportunite]:
     if not companies or not analysis.faits:
         return []
     result = llm.generate(HypothesesOpportunites, _messages(SYSTEM, FEWSHOT, _user_prompt(title, analysis, companies)),
                           stats, label="5-opportunites", schema=_schema_enums(companies))
-    kept = validate(result.opportunites, companies, len(analysis.faits), reference, rejects)
+    kept = validate(result.opportunites, companies, len(analysis.faits), reference, rejects, types_cibles)
 
     # Garantie : au moins une hypothèse pour chaque entreprise de la jointure citée dans le titre.
     cited = mentioned(title, reference)
@@ -147,9 +172,13 @@ def hypothesize(title: str, analysis: Analyse, companies: list[EntrepriseConcern
         retry = llm.generate(HypothesesOpportunites,
                              _messages(SYSTEM + CITED_RULE, FEWSHOT, _user_prompt(title, analysis, missing)),
                              stats, label="5-opportunites-citees", schema=_schema_enums(missing, len(missing)))
-        extra = validate(retry.opportunites, missing, len(analysis.faits), reference, rejects)
+        extra = validate(retry.opportunites, missing, len(analysis.faits), reference, rejects, types_cibles)
         kept = extra + kept  # l'entreprise citée en premier, comme dans la jointure
         for company in missing:
             if company.nom not in {o.entreprise for o in extra}:
                 rejects.append(f"5 : aucune hypothèse valide pour l'entreprise citée dans le titre : {company.nom}")
     return kept
+
+
+# Les exemples suivent le même format que les vraies requêtes (contenu d'article encadré).
+FEWSHOT = [(_fewshot_as_data(q), a) for q, a in FEWSHOT]

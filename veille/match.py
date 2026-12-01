@@ -100,9 +100,13 @@ def _source_for(company: dict, categories: list[str]) -> str:
 
 def match(analysis: AnalyseImpact, companies: list[dict], limit: int | None = None,
           title: str | None = None, article_url: str | None = None,
-          famille: str | None = None) -> list[EntrepriseConcernee]:
+          famille: str | None = None, categories_ciblees: frozenset[str] | None = None) -> list[EntrepriseConcernee]:
+    """`categories_ciblees` : catégories des divisions ciblées par les profils actifs (None = toutes).
+    Une entreprise citée dans le titre reste rattachée même hors de ces catégories : la division
+    est alors jugée à la restitution, sur l'opportunité."""
     cited = mentioned(title, companies) if title else {}
-    wanted_cats = [c for c in analysis.categories_produits if c in vocab.categories()]
+    wanted_cats = [c for c in analysis.categories_produits if c in vocab.categories()
+                   and (categories_ciblees is None or c in categories_ciblees)]
     if not wanted_cats and not cited:
         return []
     origin_only = famille in FAMILIES_WITHOUT_MARKET_COUNTRY

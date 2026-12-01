@@ -52,6 +52,36 @@ def normalise_confiance(value: object) -> object:
 
 
 # ----------------------------------------------------------------------------------------
+# Profils de ciblage (commerciaux) : le pipeline tourne pour l'union des profils actifs,
+# la restitution filtre par profil. Liste vide = aucune restriction sur ce critère.
+# ----------------------------------------------------------------------------------------
+TypeCible = Literal["reformulation", "lancement", "substitution_ingredient", "expansion_geographique"]
+DivisionCible = Literal["Taste & Wellbeing", "Fragrance & Beauty"]
+
+
+class ProfilCiblageEntree(BaseModel):
+    """Corps de POST / PUT /profiles (aucune donnée personnelle : un profil = un ciblage métier)."""
+
+    model_config = ConfigDict(json_schema_extra={"examples": [{
+        "nom": "Réglementation boissons",
+        "familles": ["reglementation_sensorielle"],
+        "types_opportunite": ["reformulation", "substitution_ingredient"],
+        "divisions": ["Taste & Wellbeing"],
+        "actif": True,
+    }]})
+
+    nom: str = Field(min_length=1, max_length=80)
+    familles: list[Famille] = Field(default_factory=list, description="Vide = toutes les familles.")
+    types_opportunite: list[TypeCible] = Field(default_factory=list, description="Vide = tous les types.")
+    divisions: list[DivisionCible] = Field(default_factory=list, description="Vide = les deux divisions.")
+    actif: bool = Field(True, description="Un profil inactif n'élargit pas le pipeline.")
+
+
+class ProfilCiblage(ProfilCiblageEntree):
+    id: str
+
+
+# ----------------------------------------------------------------------------------------
 # Étape 1 : actualité collectée
 # ----------------------------------------------------------------------------------------
 class Actualite(BaseModel):
@@ -77,6 +107,8 @@ class ResultatFiltre(BaseModel):
     score: float = Field(description="Similarité cosinus maximale (0 à 1).")
     seuil: float
     scores_par_famille: dict[str, float] = Field(default_factory=dict)
+    visee: bool = Field(True, description="False : pertinente pour une famille, mais aucun profil actif "
+                                          "ne cible cette famille (non analysée).")
 
 
 # ----------------------------------------------------------------------------------------
@@ -180,6 +212,16 @@ class Source(BaseModel):
     url: str
 
 
+class GroupeEvenement(BaseModel):
+    """Articles du même événement (regroupement par similarité). À titre INFORMATIF : le nombre de
+    médias n'intervient pas dans la priorité (il défavoriserait les signaux faibles)."""
+
+    id: str = Field(description="Identifiant de l'article meneur (celui qui a été analysé).")
+    nb_articles: int
+    nb_medias: int = Field(description="Médias distincts ayant couvert l'événement (informatif).")
+    sources: list[Source] = Field(default_factory=list, description="Tous les articles du groupe.")
+
+
 class FicheOpportunite(BaseModel):
     """Fiche commerciale prête à l'emploi. Les sources sont toujours présentes."""
 
@@ -195,6 +237,7 @@ class FicheOpportunite(BaseModel):
     question_a_poser: str
     confiance: Confiance
     sources: list[Source] = Field(min_length=1)
+    groupe: GroupeEvenement | None = Field(None, description="Événement regroupant plusieurs articles (informatif).")
 
     @model_validator(mode="after")
     def _sources_obligatoires(self) -> "FicheOpportunite":
@@ -213,6 +256,10 @@ class Diagnostic(BaseModel):
     texte_analyse: Literal["article", "titre", "fourni"] | None = Field(
         None, description="Ce que le LLM a lu : texte de l'article, titre seul (confiance plafonnée à « moyen ») ou texte fourni.")
     duree_s: float | None = None
+    llm_fournisseurs: dict[str, int] = Field(
+        default_factory=dict, description="Appels LLM validés par fournisseur:modèle (traçabilité de la bascule).")
+    bascules_llm: list[str] = Field(
+        default_factory=list, description="Bascules vers un fournisseur de secours, et pourquoi.")
 
 
 # ----------------------------------------------------------------------------------------
@@ -264,6 +311,7 @@ class AnalyzeResponse(BaseModel):
 
 class OpportunitiesResponse(BaseModel):
     mode: Mode
+    profil_id: str | None = Field(None, description="Profil appliqué à la restitution (None = toutes les fiches).")
     requete: str | None
     periode: str
     langues: list[str]
@@ -272,6 +320,105 @@ class OpportunitiesResponse(BaseModel):
     nb_retenues: int
     fiches: list[FicheOpportunite]
     diagnostic: Diagnostic = Field(default_factory=Diagnostic)
+
+
+class ReportResponse(BaseModel):
+    """Rapport : fiches déjà calculées et stockées (collecte continue et traitements à la demande)."""
+
+    mode: Mode
+    profil_id: str | None = Field(None, description="Profil appliqué (None = toutes les fiches).")
+    debut: datetime | None = None
+    fin: datetime | None = None
+    genere_le: datetime
+    nb_fiches: int
+    articles_en_attente: int = Field(0, description="Actualités retenues encore dans la file d'analyse.")
+    fiches: list[FicheOpportunite]
+
+
+class RetourEntree(BaseModel):
+    """Corps de POST /opportunities/{id}/feedback. Aucune donnée personnelle : seul un identifiant de
+    profil (facultatif) est conservé. Le commentaire n'est JAMAIS envoyé au LLM."""
+
+    model_config = ConfigDict(json_schema_extra={"examples": [
+        {"utile": True, "commentaire": "Sujet déjà en discussion avec le client, bonne piste.", "profil_id": "tout"},
+        {"utile": False, "commentaire": "Entreprise hors de mon portefeuille."},
+    ]})
+
+    utile: bool
+    commentaire: str | None = Field(None, max_length=1000, description=(
+        "Texte libre, facultatif. Ne pas y saisir de nom ni de coordonnées (client, contact) : "
+        "il est stocké tel quel et n'est jamais transmis au LLM."))
+    profil_id: str | None = Field(None, description="Profil de ciblage du commercial (voir /profiles).")
+
+
+class RetourReponse(BaseModel):
+    id: int
+    fiche_id: str
+    utile: bool
+    profil_id: str | None
+    cree_le: datetime
+
+
+class AvisPaire(BaseModel):
+    model_config = ConfigDict(json_schema_extra={"examples": [{"cle": "3f1a…|9b2c…", "meme": True}]})
+
+    cle: str = Field(description="Clé de la paire (ids des deux articles, triés, séparés par « | »).")
+    meme: bool = Field(description="True : même événement ; False : événements différents.")
+
+
+class SeuilRegroupement(BaseModel):
+    model_config = ConfigDict(json_schema_extra={"examples": [{"seuil": 0.75}]})
+
+    seuil: float = Field(ge=0.0, le=1.0)
+
+
+class Doublon(BaseModel):
+    model_config = ConfigDict(json_schema_extra={"examples": [{"fiche_id": "9b2c4e…--nestle"}]})
+
+    fiche_id: str = Field(description="Fiche qui décrit le même événement que celle de l'URL.")
+
+
+class SanteCollecte(BaseModel):
+    """Santé de la collecte et de l'analyse sur la période."""
+
+    articles_par_source: dict[str, int] = Field(default_factory=dict, description="gdelt, googlenews, manuel…")
+    fiches_titre_seul_pct: float | None = Field(None, description="% de fiches dont le LLM n'a lu que le titre.")
+    gdelt_issues: dict[str, int] = Field(default_factory=dict,
+                                         description="Réponses GDELT (1re tentative) : articles / vide / refus.")
+    gdelt_secondes_tentatives: dict[str, int] = Field(
+        default_factory=dict, description="Requêtes refusées puis retentées en fin de passage : issue de la 2e tentative.")
+    bascules_llm: dict[str, int] = Field(default_factory=dict, description="Bascules, par fournisseur QUITTÉ.")
+    articles_regroupes: int = Field(0, description="Articles rattachés à un événement déjà analysé (analyse LLM évitée).")
+    appels_llm_par_fournisseur: dict[str, int] = Field(default_factory=dict,
+                                                       description="Appels validés, par fournisseur:modèle réellement utilisé.")
+
+
+class KpiPeriode(BaseModel):
+    jour: str | None = Field(None, description="AAAA-MM-JJ (UTC) ; None pour le total de la période.")
+    articles_collectes: int = 0
+    articles_pertinents: int = 0
+    taux_pertinence_pct: float | None = None
+    actualites_retenues_traitees: int = 0
+    actualites_avec_opportunite_division: int = 0
+    taux_correspondance_pct: float | None = Field(
+        None, description="% d'actualités retenues (et traitées) avec ≥ 1 opportunité validée rattachée à une division.")
+    entreprises_avec_opportunite: int = Field(0, description="Entreprises distinctes avec ≥ 1 opportunité justifiée.")
+    entreprises_sourcees_pct: float | None = Field(None, description="Garde-fou : 100 % par construction.")
+    fiches: int = 0
+    fiches_notees: int = 0
+    fiches_utiles: int = 0
+    taux_fiches_utiles_pct: float | None = None
+    sante: SanteCollecte = Field(default_factory=SanteCollecte)
+
+
+class KpiResponse(BaseModel):
+    debut: datetime
+    fin: datetime
+    genere_le: datetime
+    articles_en_attente: int = Field(0, description="File d'analyse, à l'instant de la requête.")
+    total: KpiPeriode
+    par_jour: list[KpiPeriode]
+    definitions: dict[str, str] = Field(default_factory=dict)
 
 
 class HealthResponse(BaseModel):

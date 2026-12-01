@@ -15,6 +15,9 @@ rag/chroma_db/
 # Cache réseau / LLM en mode live (le cache de démo, lui, est versionné)
 data/cache/
 
+# Base SQLite locale (profils, articles, résultats, retours) : propre à chaque installation
+data/veille.db*
+
 # Divers
 .DS_Store
 .idea/
