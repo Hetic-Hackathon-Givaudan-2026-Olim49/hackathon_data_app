@@ -529,16 +529,47 @@ Mesurés le 12/11/2026 sur les 20 actualités de `eval/reference_set.json` (13 p
 pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détail :
 `eval/results_v2_avant.json` et `eval/hypotheses_to_rate_v2_avant.csv` (58 hypothèses).
 
-| Critère | Résultat V2 |
-|---|---|
-| Précision du filtre | **92,3 %** (VP 12, FP 1) |
-| Rappel du filtre (information) | 92,3 % (FN 1, VN 6) |
-| Famille exacte (sur les vrais positifs) | **91,7 %** (11/12) |
-| Entreprises justifiées (raison + source URL) | **100 %** (60/60) |
-| Sorties JSON valides | **100 %** (38/38, 0 rejet) |
-| Entreprises attendues retrouvées | **36,7 %** |
-| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) |
-| Erreurs API | 0 |
+| Critère | Résultat V2 | V3 |
+|---|---|---|
+| Précision du filtre | **92,3 %** (VP 12, FP 1) | **100 %** (VP 11, FP 0) |
+| Rappel du filtre (information) | 92,3 % (FN 1, VN 6) | 84,6 % (FN 2, VN 7) |
+| Famille exacte (sur les vrais positifs) | **91,7 %** (11/12) | **90,9 %** (10/11) |
+| Entreprises justifiées (raison + source URL) | **100 %** (60/60) | **100 %** (55/55) |
+| Sorties JSON valides | **100 %** (38/38, 0 rejet) | **100 %** (33/33) |
+| Entreprises attendues retrouvées | **36,7 %** | **40,8 %** |
+| Hypothèses produites | 58 | 52 (54 proposées, 2 rejetées par les règles de l'étape 5) |
+| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) | à noter (`eval/hypotheses_to_rate.csv`) |
+| Erreurs API | 0 | 0 |
+
+**Colonne V3.** Mesurée le 01/12/2026 sur les mêmes 20 actualités, avec le code de la branche
+`veille-ciblage-continu` (règles de l'étape 5 comprises) et le modèle hébergé Groq
+(`openai/gpt-oss-120b`) **seul, sans bascule** : 33 appels, tous servis par Groq. Détail :
+`eval/results_v3.json`. Deux différences rendent la comparaison imparfaite :
+
+- **le LLM change** (`qwen3:8b` local en V2, `gpt-oss-120b` hébergé en V3) : l'écart sur les
+  entreprises et les hypothèses mêle effet du modèle et effet des règles ;
+- **les entrées du filtre changent**, pas le filtre : depuis la V3, `/analyze` relit le titre et le
+  texte sur la page au lieu d'utiliser le titre saisi. Certaines pages ont évolué depuis l'annotation :
+  n10 (récolte de cacao ivoirienne) affiche désormais « Cocoa Futures at Over 4-Month Low » (score
+  0,466, devient un faux négatif) ; le titre de n11 (Yuka) a changé et passe sous le seuil (0,493,
+  le faux positif disparaît). n05 (FDA) reste le second faux négatif. n08 garde la même erreur de
+  famille. Un jeu de référence figé (texte archivé) éviterait cette dérive.
+
+**Effet des règles de l'étape 5 (V3).** Part des 54 hypothèses proposées par le LLM :
+
+| Règle | Rejets | Part |
+|---|---|---|
+| Goût, odeur, formulation (jamais emballage ni communication) | 0 | 0 % |
+| Sens de variation repris des faits | 2 | 3,7 % |
+| Aucune prémisse absente (nombre absent des faits) | 0 | 0 % |
+| Fenêtre d'action datée par les faits (corrigée en « inconnu », hypothèse conservée) | 5 corrections | 9,3 % |
+
+Le contrôle des nombres n'a rien rejeté : il n'est pas trop strict sur ce jeu. Les **2 rejets du sens
+de variation sont des faux rejets** (n03, vanille) : le seul sens présent dans les faits est la baisse
+du prix du girofle, et l'hypothèse propose d'« augmenter l'utilisation du girofle ». Le contrôle
+confond une action de l'entreprise (augmenter un dosage) avec le sens d'un prix. Les 5 corrections de
+fenêtre (n06, Nutri-Score) sont conformes à la règle : le fait retenu ne contient aucune date, l'année
+« 2027 » venait du titre (« dès l'année prochaine »).
 
 **Les 3 erreurs du filtre**
 
@@ -588,7 +619,8 @@ Notes dans `eval/hypotheses_to_rate_v2_avant.csv` (LLM indépendant du pipeline,
 Les contrôles après coup ne détectent pas ces défauts : les faits cités sont valides, c'est le
 raisonnement qui est faux. Des règles de prompt ciblées (goût, odeur ou formulation uniquement ;
 sens de variation repris des faits ; aucune prémisse absente ; fenêtre calculée à partir des dates des
-faits) sont prévues mais **n'ont pas été appliquées faute de temps** avant l'échéance du hackathon.
+faits) n'avaient pas été appliquées avant l'échéance du hackathon ; elles le sont en V3
+(`veille/rules5.py`, un test par règle), avec l'effet mesuré dans la colonne V3 ci-dessus.
 
 ### Corrections : tableau avant / après
 
@@ -638,10 +670,11 @@ jeu de test séparé.
 ## 8. Limites et risques
 
 - **Qualité des hypothèses** : mesurée à 43 % d'hypothèses plausibles en V2 avec `qwen3:8b` local ;
-  pas encore remesurée avec le modèle hébergé. Les contrôles après coup limitent les inventions, pas
+  la V3 (modèle hébergé + règles de l'étape 5) est en cours de notation (section 7). Les contrôles après coup limitent les inventions, pas
   les hypothèses banales. Chaque hypothèse porte une `confiance` et doit être relue par un humain.
 - **Offres gratuites des fournisseurs LLM** : prévues pour tester, pas pour la production. Quotas
-  imprévisibles (Groq : attentes jusqu'à 270 s après quelques centaines d'appels dans la journée),
+  imprévisibles. Groq : quota de jetons glissant sur 24 h ; une fois épuisé, attentes de 15 à 27 min
+  entre deux appels (évaluation V3 : plus de 6 h pour 20 actualités),
   offre Mistral à activer explicitement. La bascule évite l'arrêt, au prix de la vitesse (Ollama
   local) et d'une qualité qui varie selon le fournisseur qui a répondu (tracé dans le diagnostic).
 - **Hallucinations** : réduites (sortie contrainte, faits cités, entreprises imposées, rejets
