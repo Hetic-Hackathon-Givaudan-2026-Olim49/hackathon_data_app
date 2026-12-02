@@ -149,3 +149,41 @@ semaine de collecte continue.
 | d. Pays | **Partiel** | Pays de commercialisation (section 4, sources ; section 7, correction a : pays d'origine des matières premières). Pays du média cité dans le tableau des sources. Rien sur les filtres GDELT par pays ni sur l'absence de critère pays dans les profils. |
 | f. Scalabilité | **Partiel** | Durée Ollama V2 (40–75 s), quotas Groq (section 8, Limites), 3 appels par article implicite. Pas de chiffres de jetons ni de débit de la file. |
 | g. Back-office | **Oui pour l'existant** | `/admin`, `/admin/kpis`, `/admin/clusters` décrits (sections 3 et 6). Les manques listés au point g ne sont pas signalés. |
+
+## h. Cas relevés par la notation des hypothèses V3 (02/12)
+
+Vérifications faites en rejouant les réponses LLM **en cache** (aucun nouvel appel), avec le code
+actuel, sur l'entrée exacte de `/analyze`.
+
+### n13 (Soft Drinks Industry Levy, Royaume-Uni) : pourquoi `qwen3:8b` ne produit aucune hypothèse
+
+| Étape | Ce qui se passe | Où |
+|---|---|---|
+| 3a, faits | `qwen3:8b` renvoie **les deux faits de l'exemple fictif du prompt** (« Les prix de la vanille ont augmenté de 40 % », « Un cyclone a frappé Madagascar ») au lieu d'extraire ceux du texte (policy paper en anglais, 6 000 caractères). | `veille/analyze.py`, `FEWSHOT_FAITS` |
+| Contrôle des citations | Les deux citations sont introuvables dans l'article : les deux faits sont **rejetés** (« 3a : fait rejeté (citation introuvable dans l'article) »). | `veille/analyze.py`, `extract_facts` (`overlap` < `CITATION_MIN_OVERLAP`) |
+| 3b, chaîne d'impact | Sans aucun fait, l'étape 3b n'est **pas appelée** : analyse vide (catégories et pays vides, confiance « inconnu »). | `veille/analyze.py`, `infer_impact` (`if not facts`) |
+| 4 et 5 | Aucune catégorie : la jointure ne renvoie aucune entreprise, l'étape 5 n'a rien à faire. 1 seul appel LLM sur cette actualité. | `veille/match.py`, `match` |
+
+Le contrôle a fonctionné (aucun fait inventé n'est passé) ; le défaut est le modèle local, qui
+recopie l'exemple sur un texte long en anglais. Groq extrait correctement les faits de n13.
+
+### n13 : pourquoi la jointure ne filtre pas sur le Royaume-Uni (version Groq)
+
+- L'étape 3 (Groq) renvoie `pays: ["UE"]` pour une mesure britannique. GB existe pourtant dans le
+  vocabulaire contrôlé (`data/vocab.json`).
+- La jointure développe « UE » en pays membres (`vocab.expand_countries`) et garde les entreprises
+  commercialisées dans l'un d'eux ; la raison affiche ces pays (« commercialisée en BE, DE, ES, FR… »).
+  Elle fait exactement ce qu'on lui demande.
+- Les 5 entreprises rattachées **ont GB** parmi leurs marchés dans `data/companies.json` : Unilever
+  (11 produits), Monster Beverage (11), The Coca-Cola Company (4), JDE Peet's (4), Lavazza (3). La
+  raison n'affiche que l'intersection avec les pays demandés, d'où l'impression qu'elles n'y sont pas.
+- Conclusion : erreur du LLM à l'étape 3 (le Royaume-Uni n'est plus dans l'UE), pas un code pays mal
+  écrit ni une jointure défaillante. Pas de correction simple sans nouvel appel LLM : documenté comme
+  limite (README sections 7 et 8).
+
+### n15 et n03 : contresens non détectés par la règle « sens de variation »
+
+Voir README section 7 et `test_rule_variation_known_limit_n15_n03` (`tests/test_rules5.py`) : la
+baisse du cacao n'est exprimée que par des chiffres, et le seul sens détecté dans les faits (« 4 %
+plus cher ») porte sur les friandises ; « maîtriser les coûts » n'affirme aucun sens.
+

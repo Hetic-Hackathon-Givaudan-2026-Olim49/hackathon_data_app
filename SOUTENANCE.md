@@ -124,11 +124,28 @@ Deux notions distinctes, souvent confondues.
 | Entreprises justifiées | 100 % (60/60) | 100 % (55/55) | 100 % (50/50) |
 | JSON valides | 100 % | 100 % (33/33) | 100 % (32/32) |
 | Entreprises attendues retrouvées | 36,7 % | **40,8 %** | 36,7 % |
-| Hypothèses plausibles | 43 % (25/58) | à noter (52) | à noter (50) |
+| Hypothèses plausibles | 43 % (25/58) | **59,6 %** (31/52) | 40 % (20/50) |
 
 À modèle identique (`qwen3:8b`), la V3 retrouve les mêmes entreprises que la V2 : le gain de la
 colonne Groq vient du modèle. Le filtre ne dépend pas du LLM : mêmes résultats dans les deux
 colonnes V3.
+
+**Hypothèses plausibles : le gain vient du modèle, pas des règles.**
+
+| V2 `qwen3:8b` | V3 `qwen3:8b` | V3 Groq |
+|---|---|---|
+| 43 % (25/58) | 40 % (20/50) | **60 %** (31/52) |
+
+- À modèle identique, les règles de l'étape 5 ne changent pas le taux : écart non significatif sur
+  ce petit échantillon (Fisher, p = 0,85). Groq gagne 20 points à code identique (p ≈ 0,07 : une
+  tendance nette, pas une preuve, avec environ 5 hypothèses par actualité sur 10 à 12 actualités).
+- Les règles changent **la nature des erreurs** : plus aucune hypothèse sur l'emballage (n06
+  Nutri-Score : 0/5 en V2, 4/5 en V3, la reformulation remplace l'emballage), mais des prémisses inventées sans nombre passent (n15 : « baisse de
+  qualité » du cacao ; n17 : « reformuler pour déclarer les allergènes »).
+- `qwen3:8b` ne produit aucune hypothèse sur n13 (Royaume-Uni) : il a recopié l'exemple fictif du
+  prompt au lieu d'extraire les faits ; le contrôle des citations les a rejetés (VERIFICATION.md).
+- Détail par actualité (Groq) : n01 5/5, n03 0/5, n06 5/5, n08 5/5, n12 1/2, n13 1/5, n14 5/5,
+  n15 0/5, n17 5/5, n18 1/5, n19 3/5.
 
 **Limites à dire d'emblée** :
 
@@ -140,6 +157,17 @@ colonnes V3.
    `qwen3:8b` (même modèle que la V2) isole l'effet du code.
 4. **Annotation sans expert métier**, et score mesuré sur le jeu qui a servi aux corrections
    (optimiste) ; un jeu de test séparé reste à constituer.
+5. **Sens de variation : contresens non détectés.** La règle ne rejette plus à tort, mais laisse
+   passer n15 (« hausse du coût du cacao » alors que le prix est retombé à environ 3 900 $/t : la
+   baisse n'est dite qu'en chiffres, et les faits contiennent « +4 % » sur les friandises) et n03
+   (« maîtriser les coûts de la vanille » sans hausse dans les faits). Limite figée par un test.
+6. **Fenêtre d'action** : la règle vérifie que la date figure dans les faits, pas qu'elle est à
+   venir. n01 : « 20 octobre », date de procédure déjà passée ; n17 : juillet 2026 au lieu de
+   juillet 2028 pour les produits existants.
+7. **Pays** : n13 (Royaume-Uni) classé « UE » par l'étape 3. La jointure fait ce qu'on lui demande
+   (pays de l'UE) ; les 5 entreprises ont pourtant GB dans la base. Erreur du LLM, pas du code.
+8. **Base d'entreprises datée** (Open Food Facts) : Unilever y a encore des glaces, activité dont il
+   est sorti ; les yaourts Nestlé en France sont produits par une coentreprise avec Lactalis.
 
 **Règles de l'étape 5** (V3) : 0 rejet pour « nombre absent des faits » avec les deux modèles
 (contrôle pas trop strict) ; 2 faux rejets du « sens de variation » avec Groq, corrigés (la règle
@@ -282,7 +310,8 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
    il faut comprendre et rédiger (3 appels par article retenu).
 4. **« Vos 20 actualités suffisent-elles ? »** — Non pour optimiser, oui pour détecter les défauts :
    elles ont révélé le contresens sur les prix, les hypothèses hors métier, les fenêtres d'action
-   fausses, que les règles de l'étape 5 corrigent. Un jeu de test séparé annoté par Givaudan est la
+   fausses. Les règles de l'étape 5 ont supprimé les hypothèses sur l'emballage ; le contresens sur
+   les prix et les échéances déjà passées restent (limites 5 et 6). Un jeu de test séparé annoté par Givaudan est la
    prochaine étape.
 5. **« Qui a annoté, et est-ce fiable ? »** — Un LLM indépendant du pipeline, sans expert métier :
    nous le disons dans le README. C'est un accord avec un généraliste ; les retours des commerciaux

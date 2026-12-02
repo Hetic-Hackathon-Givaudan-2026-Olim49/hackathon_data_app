@@ -596,7 +596,7 @@ pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détai
 | Sorties JSON valides | **100 %** (38/38, 0 rejet) | **100 %** (33/33) | **100 %** (32/32) |
 | Entreprises attendues retrouvées | **36,7 %** | **40,8 %** | **36,7 %** |
 | Hypothèses produites | 58 | 52 (54 examinées, 2 rejetées à tort, voir plus bas) | 50 (0 rejet ; 11 fenêtres corrigées) |
-| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) | à noter (`eval/hypotheses_to_rate.csv`) | à noter (`eval/hypotheses_to_rate_v3_ollama.csv`) |
+| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) | **59,6 %** (31/52) | **40 %** (20/50) |
 | Erreurs API | 0 | 0 | 0 |
 
 **Colonne V3 (`qwen3:8b`).** Mesurée le 02/12/2026 avec le même modèle local que la V2, Ollama seul
@@ -607,7 +607,8 @@ qu'en V2 (36,7 %) ; le gain de la colonne Groq (40,8 %) vient donc du modèle. L
 mêmes résultats dans les deux colonnes V3 (il ne dépend pas du LLM). Les règles n'ont rejeté aucune
 hypothèse ; la règle de fenêtre en a corrigé 11 (22 %) : n06 (« avant l'obligation en 2027 », année
 absente des faits), n08 (« 0-12 mois », aucune date dans les faits), n12 (« 2026-03-31 à
-2036-03-31 », dates absentes des faits extraits). La qualité des hypothèses reste à noter.
+2036-03-31 », dates absentes des faits extraits). Hypothèses plausibles : 40 % (20/50), voir la
+notation ci-dessous.
 
 **Colonne V3 (Groq).** Mesurée le 01/12/2026 sur les mêmes 20 actualités, avec le code de la branche
 `veille-ciblage-continu` (règles de l'étape 5 comprises) et le modèle hébergé Groq
@@ -649,6 +650,71 @@ nouvel appel (`eval/results_v3.json` → `eval/results_v3_sens_corrige.json`).
   hypothèse par entreprise (la première valide). Le CSV à noter est donc inchangé.
 - **Fenêtre d'action : 5 corrections conformes à la règle** (n06, Nutri-Score) : le fait retenu ne
   contient aucune date, l'année « 2027 » venait du titre (« dès l'année prochaine »).
+
+**Notation des hypothèses V3** (`eval/hypotheses_to_rate.csv`, Groq, et
+`eval/hypotheses_to_rate_v3_ollama.csv`, `qwen3:8b` ; même noteur qu'en V2 : un LLM indépendant du
+pipeline, sans expert métier ; chaque ligne porte la note et sa justification).
+
+| Actualité | V2 `qwen3:8b` | V3 `qwen3:8b` | V3 Groq |
+|---|---|---|---|
+| n01 Taxe soda étendue aux biscuits | 5/5 | 4/5 | 5/5 |
+| n03 Prix plancher de la vanille | 0/5 | 0/5 | 0/5 |
+| n06 Nutri-Score obligatoire | 0/5 | 4/5 | 5/5 |
+| n08 Taxe sucre : les industriels s'alarment | 5/5 | 5/5 | 5/5 |
+| n11 Yuka et le lobbying (faux positif en V2) | 0/5 | — | — |
+| n12 L'Oréal rachète Kering Beauté | 0/4 | 1/5 | 1/2 |
+| n13 Soft Drinks Industry Levy (R.-U.) | 3/5 | aucune hypothèse | 1/5 |
+| n14 « Taxe sucre » au budget 2027 | 3/5 | 3/5 | 5/5 |
+| n15 Cacao sous 3 900 $/t | 0/5 | 0/5 | 0/5 |
+| n17 Allergènes parfumés (UE) | 5/5 | 0/5 | 5/5 |
+| n18 Limonades et taxe soda | 1/5 | 0/5 | 1/5 |
+| n19 Nutri-Score : pourquoi la France ne peut pas l'imposer | 3/4 | 3/5 | 3/5 |
+| **Hypothèses plausibles** | **43 %** (25/58) | **40 %** (20/50) | **59,6 %** (31/52) |
+
+**Conclusion.** À modèle identique (`qwen3:8b`), les règles de l'étape 5 ne changent pas le taux
+d'hypothèses plausibles : 43 % → 40 %, écart non significatif sur ce petit échantillon (test exact de
+Fisher, p = 0,85). **Le gain vient du modèle** : 40 % → 59,6 % avec Groq à code identique. Cet écart
+reste lui-même juste au-dessus du seuil usuel (p ≈ 0,07), et les hypothèses ne sont pas
+indépendantes (environ 5 par actualité, sur 10 à 12 actualités) : c'est une tendance nette, pas une
+preuve. Les règles changent surtout **la nature des erreurs** :
+
+- plus aucune hypothèse hors métier sur l'emballage : n06 (Nutri-Score) passe de 0/5 en V2, où les
+  hypothèses portaient sur l'emballage, à 4/5 en V3 `qwen3:8b`, où elles portent sur la reformulation ;
+- mais des **prémisses inventées sans nombre** ne sont pas détectées : n15 (« baisse de qualité » du
+  cacao, absente des faits), n17 (« reformuler pour déclarer les allergènes » : on reformule pour
+  réduire les allergènes à déclarer ; la déclaration relève de l'étiquetage). Le contrôle des
+  prémisses ne porte que sur les nombres.
+
+**Défauts relevés par la notation V3 Groq (21 non plausibles sur 52)**
+
+- **a. Sens de variation : la règle laisse passer des contresens.** La correction du 02/12 supprime
+  les faux rejets, mais pas ces cas :
+  - n15 (0/5) : « compenser la hausse du coût du cacao », alors que le prix est retombé à environ
+    3 900 $/t contre un pic à 12 906 $/t. Le recul n'est exprimé que par des chiffres, sans mot de
+    baisse ; le seul sens que la règle détecte dans les faits est la hausse des friandises (« 4 % plus
+    cher »), sur un autre produit. L'hypothèse paraît donc cohérente ;
+  - n03 (0/5) : « maîtriser les coûts de la vanille », sans hausse dans les faits. L'hypothèse
+    n'affirme aucun sens : rien à comparer.
+
+  Les corriger demanderait de comparer des nombres et de rattacher chaque sens à son produit, ce
+  qu'une règle simple ne fait pas. La limite est figée par un test
+  (`test_rule_variation_known_limit_n15_n03`, `tests/test_rules5.py`).
+- **b. Fenêtre d'action : date présente, mais pas forcément future.** La règle vérifie que la date
+  figure dans les faits, pas qu'il s'agit d'une échéance à venir. n01 : « avant le 20 octobre 2026 »
+  est la date d'inscription dans le projet de loi, une étape de procédure déjà passée. n17 :
+  « juillet 2026 », déjà passé, au lieu du 31 juillet 2028 pour les produits existants, date pourtant
+  présente dans les faits. Non corrigé.
+- **c. Pays : l'étape 3 a classé le Royaume-Uni en « UE ».** Pour n13 (Soft Drinks Industry Levy,
+  Royaume-Uni), l'analyse renvoie `pays: ["UE"]`. La jointure fait donc correctement ce qu'on lui
+  demande : elle développe « UE » en pays membres et la raison affiche « commercialisée en BE, DE,
+  ES, FR… ». Les 5 entreprises rattachées ont pourtant bien GB parmi leurs marchés dans la base
+  (Unilever 11 produits, Monster Beverage 11, Coca-Cola 4, JDE Peet's 4, Lavazza 3) : avec « GB »,
+  elles auraient été retenues avec une raison juste. L'erreur vient du LLM (le Royaume-Uni n'est plus
+  dans l'UE), pas d'un code pays : pas de correction simple, défaut documenté (VERIFICATION.md).
+- **d. Base d'entreprises : informations datées.** Les catégories viennent d'Open Food Facts, base
+  collaborative qui garde des produits anciens : Unilever y a encore des glaces (activité cédée), et
+  les yaourts Nestlé vendus en France sont produits par une coentreprise avec Lactalis. La base dit
+  où une marque **a été vue**, pas qui la fabrique aujourd'hui.
 
 **Les 3 erreurs du filtre**
 
@@ -748,9 +814,15 @@ jeu de test séparé.
 
 ## 8. Limites et risques
 
-- **Qualité des hypothèses** : mesurée à 43 % d'hypothèses plausibles en V2 avec `qwen3:8b` local ;
-  la V3 (Groq et `qwen3:8b`, règles de l'étape 5) est à noter (section 7). Les contrôles après coup limitent les inventions, pas
-  les hypothèses banales. Chaque hypothèse porte une `confiance` et doit être relue par un humain.
+- **Qualité des hypothèses** : 59,6 % d'hypothèses plausibles en V3 avec Groq (31/52), contre 40 %
+  en V3 et 43 % en V2 avec `qwen3:8b` local (section 7). Le gain vient du modèle, pas des règles ; il
+  est mesuré sur 10 à 12 actualités seulement. Les contrôles après coup limitent les inventions, pas
+  les hypothèses banales, et laissent passer des contresens : sens de variation exprimé seulement par
+  des chiffres (n15 cacao), prémisses inventées sans nombre (« baisse de qualité »), fenêtre d'action
+  dont la date figure dans les faits mais est déjà passée (n01, n17).
+- **Pays mal identifié par l'étape 3** : une actualité britannique (n13) a été classée « UE » ; la
+  jointure, exacte sur son entrée, cherche alors des entreprises commercialisées dans l'UE et la
+  raison affiche des pays de l'UE. Aucun contrôle ne vérifie le pays choisi par le LLM. Chaque hypothèse porte une `confiance` et doit être relue par un humain.
 - **Offres gratuites des fournisseurs LLM** : prévues pour tester, pas pour la production. Quotas
   imprévisibles. Groq : quota de jetons glissant sur 24 h ; une fois épuisé, attentes de 15 à 27 min
   entre deux appels (évaluation V3 : plus de 6 h pour 20 actualités),
@@ -799,7 +871,10 @@ jeu de test séparé.
   catégorie exploitable (Reckitt, Shiseido : produits mal étiquetés sur OBF) et des marques historiques
   faussent parfois le profil (Procter & Gamble apparaît en snacks via d'anciens produits Pringles) ; Open Food/Beauty Facts est
   contributif, surtout européen (France très représentée) ; catégories et pays sont estimés sur un
-  échantillon de 100 produits par base ; une marque mal étiquetée fausse le profil.
+  échantillon de 100 produits par base ; une marque mal étiquetée fausse le profil. Les informations
+  sont datées : la base dit où une marque a été vue, pas qui la fabrique aujourd'hui (Unilever y a
+  encore des glaces, activité dont il est sorti ; les yaourts Nestlé vendus en France sont produits
+  par une coentreprise avec Lactalis).
 - **Vérité terrain non experte** : jeu de référence annoté et hypothèses notées par un LLM indépendant du pipeline (Claude), sans validation par un expert métier Givaudan, indisponible pendant le hackathon. Les scores mesurent donc l'accord avec un analyste sectoriel généraliste, pas avec la vérité terrain de Givaudan.
 - **Données synthétiques** : seuls le mode dummy (marqué `[DUMMY]`, domaine `example.org`) et les
   exemples few-shot (marqués « fictif ») sont inventés. Les actualités de la démo sont réelles et figées.
