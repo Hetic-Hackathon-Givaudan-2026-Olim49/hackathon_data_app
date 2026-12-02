@@ -407,6 +407,10 @@ de collecte réelle. `caffeinate -i` (macOS) empêche la mise en
 veille pendant la démo. Le mode démo renvoie 409 aux
 avis des commerciaux (fiches figées, non stockées) : le dire si on montre ce bouton.
 
+Démonstration du Swagger : plan pas à pas (routes, corps JSON, réponses attendues) dans
+`scripts/DEMO_SWAGGER.md`. Enregistrement automatique (Playwright, vrais appels à Groq, MP4 de 4 à
+6 min dans `demo_video/`) : `python scripts/demo_swagger_video.py --reinitialiser`.
+
 ---
 
 ## 14. Visite guidée du code (pour s'entraîner)

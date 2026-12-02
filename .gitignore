@@ -16,9 +16,12 @@ rag/chroma_db/
 data/cache/
 
 # Base SQLite locale (profils, articles, résultats, retours) : propre à chaque installation
-data/veille.db*
+data/*.db*
 
 # Divers
 .DS_Store
 .idea/
 .vscode/
+
+# Vidéos de démonstration (scripts/demo_swagger_video.py)
+demo_video/
