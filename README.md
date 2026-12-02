@@ -270,6 +270,26 @@ article, donc des doublons dans les rapports, et autant d'analyses LLM.
   promotions De'Longhi chez des enseignes différentes) et proposait 0,656, un seuil auquel ces
   promotions distinctes auraient été regroupées.
 
+### Back-office (équipe Data)
+
+Géré par le module Data, **jamais intégré à la plateforme des commerciaux**. Quatre pages autonomes
+(aucune ressource externe), reliées par un menu commun, chacune avec sa route JSON :
+
+| Page | Contenu | JSON |
+|---|---|---|
+| `/admin` | KPI : cartes, courbes par jour, tableau par jour, définitions. | `/admin/kpis` |
+| `/admin/sante` | Santé de la collecte : passages (fenêtre, collectés, nouveaux, retenus, réponses des sources, erreurs), sources, bascules et appels LLM. | `/admin/sante/data` |
+| `/admin/clusters` | Calibrage du regroupement : seuil appliqué et proposé, paires incertaines à annoter, doublons signalés par les commerciaux. | `/admin/clusters/data` |
+| `/admin/retours` | Retours des commerciaux : avis, commentaire, date, profil, fiche concernée. | `/admin/retours/data` |
+
+**Accès protégé par jeton**, puisque l'API peut être exposée via ngrok : `ADMIN_TOKEN` dans `.env`
+(vide = back-office fermé, 403). Dans un navigateur, ouvrir une fois
+`http://localhost:8001/admin?token=<jeton>` : un cookie (HttpOnly, 8 h) prend le relais et le jeton
+disparaît de l'adresse ; `/admin/deconnexion` l'efface. Par programme : en-tête
+`X-Admin-Token: <jeton>`. Sans jeton valide : 401. Ces pages n'affichent que des données déjà
+stockées ou calculées par les KPI ; elles n'ajoutent aucun calcul. Détail : [API.md](API.md),
+section 4.
+
 ### KPI du back-office
 
 `GET /admin/kpis?debut=&fin=` (JSON) et `GET /admin` (page HTML autonome : cartes, courbes par jour,
@@ -359,7 +379,7 @@ Tester le filtre sur des titres : `python -m veille.filter "Le prix du cacao s'e
 ### Lancement
 
 ```bash
-python -m veille.api                     # http://localhost:8001/docs · back-office : /admin
+python -m veille.api                     # http://localhost:8001/docs · back-office : /admin?token=<ADMIN_TOKEN>
 python -m pytest -q tests                # tests unitaires (sans réseau ni Ollama)
 
 # Collecte continue (toutes les 15 min) : dans l'API…
@@ -406,10 +426,17 @@ Les exemples de réponse du Swagger sont générés depuis le mode dummy, donc t
 | GET · PUT · DELETE | `/profiles/{id}` | Lit, remplace ou supprime un profil (« tout » : non supprimable, désactivable). |
 | POST | `/opportunities/{id}/feedback` | Avis d'un commercial sur une fiche : `{utile, commentaire, profil_id}`. |
 | POST | `/opportunities/{id}/doublon` | Signale deux fiches du même événement (paire annotée pour le calibrage). |
-| GET | `/admin/kpis` | KPI par jour et sur la période (JSON), avec définitions. |
-| GET | `/admin` | Page KPI (cartes, courbes, tableau). |
-| GET | `/admin/clusters` | Page de calibrage du regroupement (paires incertaines, seuil proposé). |
-| GET · POST | `/admin/clusters/data`, `/admin/clusters/avis`, `/admin/clusters/seuil` | Même contenu en JSON, avis humain sur une paire, application explicite d'un seuil. |
+| GET | `/admin/kpis` | KPI par jour et sur la période (JSON), avec définitions. **Jeton.** |
+| GET | `/admin` | Page KPI (cartes, courbes, tableau). **Jeton.** |
+| GET | `/admin/sante`, `/admin/sante/data` | Santé de la collecte : passages, sources, bascules LLM (page, JSON). **Jeton.** |
+| GET | `/admin/clusters` | Page de calibrage du regroupement (paires incertaines, seuil proposé, doublons signalés). **Jeton.** |
+| GET · POST | `/admin/clusters/data`, `/admin/clusters/avis`, `/admin/clusters/seuil` | Même contenu en JSON, avis humain sur une paire, application explicite d'un seuil. **Jeton.** |
+| GET | `/admin/retours`, `/admin/retours/data` | Retours des commerciaux (page, JSON). **Jeton.** |
+| GET | `/admin/deconnexion` | Efface le cookie du back-office. |
+
+Documentation complète pour l'équipe Tech (paramètres, schémas, codes d'erreur, exemples) :
+[API.md](API.md) ; usage côté commercial : [GUIDE_COMMERCIAL.md](GUIDE_COMMERCIAL.md) ; contrat :
+[docs/openapi.json](docs/openapi.json).
 
 Les endpoints de veille (`/analyze`, `/opportunities`, `/report`, `/feedback`) acceptent `?dummy=true`.
 Chaque endpoint a un exemple dans le Swagger.
@@ -437,7 +464,7 @@ curl -X POST "http://localhost:8001/opportunities/<fiche_id>/feedback" -H "Conte
   -d '{"utile": true, "profil_id": "<id>"}'
 
 # KPI du mois
-curl "http://localhost:8001/admin/kpis?debut=2026-11-01&fin=2026-11-30"
+curl -H "X-Admin-Token: $ADMIN_TOKEN" "http://localhost:8001/admin/kpis?debut=2026-11-01&fin=2026-11-30"
 ```
 
 Structure d'une fiche (`FicheOpportunite`) :

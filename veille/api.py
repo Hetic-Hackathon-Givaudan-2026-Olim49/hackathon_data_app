@@ -23,7 +23,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from datetime import datetime, timedelta, timezone
 
-from veille import __version__, admin_clusters, check_env, cluster, demo, dummy, kpi, profiles, repository, settings, worker
+from veille import __version__, admin_clusters, admin_pages, admin_ui, check_env, cluster, demo, dummy, kpi, profiles, repository, settings, worker
 from veille.models import (
     AnalyzeRequest,
     AnalyzeResponse,
@@ -85,13 +85,16 @@ app = FastAPI(
         {"name": "veille", "description": "Pipeline de veille par impact."},
         {"name": "profils", "description": "Profils de ciblage des commerciaux. Le pipeline tourne une seule "
                                             "fois sur l'union des profils actifs ; `profil_id` filtre la restitution."},
-        {"name": "back-office", "description": "KPI de la veille (lecture seule, base SQLite locale)."},
+        {"name": "back-office", "description": "Back-office Data (KPI, santé de la collecte, regroupement, retours). "
+                                               "Jeton obligatoire : en-tête `X-Admin-Token` (ou /admin?token=… dans un navigateur)."},
         {"name": "système", "description": "État du service."},
     ],
 )
 
 # Le front de l'équipe Tech peut être servi depuis n'importe quel domaine (ngrok, localhost…).
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+# Back-office : toutes les routes /admin… exigent le jeton ADMIN_TOKEN (voir veille/admin_ui.py).
+app.middleware("http")(admin_ui.guard)
 
 
 def _default_mode() -> Mode:
@@ -311,9 +314,10 @@ def admin_clusters_page():
 
 @app.get("/admin/clusters/data", tags=["back-office"])
 def admin_clusters_data():
-    """Même contenu que la page, en JSON : seuil appliqué, seuil proposé, paires à annoter."""
+    """Même contenu que la page, en JSON : seuil appliqué, seuil proposé, paires à annoter, doublons signalés."""
     return {"seuil_applique": cluster.threshold(), "seuil_defaut": settings.CLUSTER_THRESHOLD,
-            "proposition": cluster.best_threshold(cluster.labelled_pairs()), "paires": cluster.review_queue()}
+            "proposition": cluster.best_threshold(cluster.labelled_pairs()), "paires": cluster.review_queue(),
+            "doublons": cluster.duplicate_pairs()}
 
 
 @app.post("/admin/clusters/avis", status_code=204, tags=["back-office"])
@@ -331,6 +335,48 @@ def admin_clusters_seuil(body: SeuilRegroupement):
     return {"seuil_applique": cluster.threshold()}
 
 
+# ----------------------------------------------------------------------------------------
+# Back-office : santé de la collecte et retours des commerciaux (affichage de l'existant)
+# ----------------------------------------------------------------------------------------
+@app.get("/admin/sante/data", tags=["back-office"])
+def admin_sante_data(debut: datetime | None = Query(None, description="Début (ISO 8601). Défaut : fin − 30 jours."),
+                     fin: datetime | None = Query(None, description="Fin (ISO 8601). Défaut : maintenant."),
+                     limite: int = Query(100, ge=1, le=500, description="Passages renvoyés au plus.")):
+    """Santé de la collecte : totaux de la période (calculés par les KPI) et passages de collecte."""
+    k = kpi.compute(*_period(debut, fin))
+    return {"debut": k.debut, "fin": k.fin, "articles_en_attente": k.articles_en_attente, "sante": k.total.sante,
+            "passages": repository.list_passages(k.debut, k.fin, limite)}
+
+
+@app.get("/admin/sante", response_class=HTMLResponse, tags=["back-office"])
+def admin_sante_page(debut: datetime | None = Query(None), fin: datetime | None = Query(None)):
+    """Page HTML : passages de collecte, réponses des sources, bascules et appels LLM."""
+    k = kpi.compute(*_period(debut, fin))
+    return HTMLResponse(admin_pages.render_sante(k, repository.list_passages(k.debut, k.fin)))
+
+
+@app.get("/admin/retours/data", tags=["back-office"])
+def admin_retours_data(debut: datetime | None = Query(None, description="Retours à partir de cette date (ISO 8601)."),
+                       fin: datetime | None = Query(None, description="Retours jusqu'à cette date (ISO 8601)."),
+                       limite: int = Query(200, ge=1, le=1000)):
+    """Retours des commerciaux (avis, commentaire, date, profil, fiche concernée), les plus récents d'abord."""
+    rows = repository.list_feedback(*_period(debut, fin), limite)
+    return {"nb_retours": len(rows), "retours": rows}
+
+
+@app.get("/admin/retours", response_class=HTMLResponse, tags=["back-office"])
+def admin_retours_page(debut: datetime | None = Query(None), fin: datetime | None = Query(None)):
+    """Page HTML des retours des commerciaux."""
+    rows = repository.list_feedback(*_period(debut, fin))
+    return HTMLResponse(admin_pages.render_retours(rows, debut and f"{debut:%Y-%m-%d}", fin and f"{fin:%Y-%m-%d}"))
+
+
+@app.get(admin_ui.LOGOUT_PATH, response_class=HTMLResponse, tags=["back-office"])
+def admin_logout():
+    """Efface le cookie du back-office (traité par le contrôle d'accès)."""
+    return HTMLResponse("")
+
+
 @app.post("/opportunities/{fiche_id}/doublon", status_code=201, tags=["veille"],
           responses={404: {"description": "Fiche inconnue."}, 422: {"description": "Même article."}})
 def doublon(fiche_id: str, body: Doublon):
@@ -346,7 +392,7 @@ def doublon(fiche_id: str, body: Doublon):
 
         a["embedding"], b["embedding"] = rag_bridge.embed([a["titre"], b["titre"]])
     key = cluster.record_pair(a, b, cluster.cosine(a["embedding"], b["embedding"]), "doublon")
-    cluster.annotate(key, True, "humain", "Signalé comme doublon par un commercial.")
+    cluster.annotate(key, True, "humain", cluster.DOUBLON_NOTE)
     return {"cle": key}
 
 

@@ -399,7 +399,7 @@
                                     "langues": [
                                         "french"
                                     ],
-                                    "genere_le": "2026-12-02T01:19:09.740003Z",
+                                    "genere_le": "2026-12-02T01:27:03.721895Z",
                                     "nb_collectees": 42,
                                     "nb_retenues": 1,
                                     "fiches": [
@@ -865,7 +865,7 @@
                     "back-office"
                 ],
                 "summary": "Admin Clusters Data",
-                "description": "Même contenu que la page, en JSON : seuil appliqué, seuil proposé, paires à annoter.",
+                "description": "Même contenu que la page, en JSON : seuil appliqué, seuil proposé, paires à annoter, doublons signalés.",
                 "operationId": "admin_clusters_data_admin_clusters_data_get",
                 "responses": {
                     "200": {
@@ -947,6 +947,330 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/sante/data": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Sante Data",
+                "description": "Santé de la collecte : totaux de la période (calculés par les KPI) et passages de collecte.",
+                "operationId": "admin_sante_data_admin_sante_data_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Début (ISO 8601). Défaut : fin − 30 jours.",
+                            "title": "Debut"
+                        },
+                        "description": "Début (ISO 8601). Défaut : fin − 30 jours."
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Fin (ISO 8601). Défaut : maintenant.",
+                            "title": "Fin"
+                        },
+                        "description": "Fin (ISO 8601). Défaut : maintenant."
+                    },
+                    {
+                        "name": "limite",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 500,
+                            "minimum": 1,
+                            "description": "Passages renvoyés au plus.",
+                            "default": 100,
+                            "title": "Limite"
+                        },
+                        "description": "Passages renvoyés au plus."
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/sante": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Sante Page",
+                "description": "Page HTML : passages de collecte, réponses des sources, bascules et appels LLM.",
+                "operationId": "admin_sante_page_admin_sante_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Debut"
+                        }
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Fin"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "text/html": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/retours/data": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Retours Data",
+                "description": "Retours des commerciaux (avis, commentaire, date, profil, fiche concernée), les plus récents d'abord.",
+                "operationId": "admin_retours_data_admin_retours_data_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Retours à partir de cette date (ISO 8601).",
+                            "title": "Debut"
+                        },
+                        "description": "Retours à partir de cette date (ISO 8601)."
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Retours jusqu'à cette date (ISO 8601).",
+                            "title": "Fin"
+                        },
+                        "description": "Retours jusqu'à cette date (ISO 8601)."
+                    },
+                    {
+                        "name": "limite",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 1000,
+                            "minimum": 1,
+                            "default": 200,
+                            "title": "Limite"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/retours": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Retours Page",
+                "description": "Page HTML des retours des commerciaux.",
+                "operationId": "admin_retours_page_admin_retours_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Debut"
+                        }
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Fin"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "text/html": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/deconnexion": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Logout",
+                "description": "Efface le cookie du back-office (traité par le contrôle d'accès).",
+                "operationId": "admin_logout_admin_deconnexion_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "text/html": {
+                                "schema": {
+                                    "type": "string"
                                 }
                             }
                         }
@@ -2859,7 +3183,7 @@
         },
         {
             "name": "back-office",
-            "description": "KPI de la veille (lecture seule, base SQLite locale)."
+            "description": "Back-office Data (KPI, santé de la collecte, regroupement, retours). Jeton obligatoire : en-tête `X-Admin-Token` (ou /admin?token=… dans un navigateur)."
         },
         {
             "name": "système",

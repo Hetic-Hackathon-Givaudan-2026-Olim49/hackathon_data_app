@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 import pytest
 from fastapi.testclient import TestClient
 
+from tests.conftest import ADMIN_HEADERS
+
 from veille import kpi, repository, settings, store
 from veille.models import (
     Actualite,
@@ -97,7 +99,7 @@ def test_admin_endpoints_and_date_only_end_covers_the_day():
     from veille.api import app
 
     _feed()
-    client = TestClient(app)
+    client = TestClient(app, headers=ADMIN_HEADERS)
     r = client.get("/admin/kpis", params={"debut": "2026-12-01", "fin": "2026-12-01"}).json()
     assert r["total"]["articles_collectes"] == 1 and "taux_correspondance_pct" in r["definitions"]
     page = client.get("/admin", params={"debut": "2026-11-30", "fin": "2026-12-01"})

@@ -143,6 +143,8 @@ MAX_COMPANIES_PER_NEWS = int(os.getenv("MAX_COMPANIES_PER_NEWS", "5"))
 API_HOST = os.getenv("API_HOST", "0.0.0.0")
 API_PORT = int(os.getenv("API_PORT", "8001"))  # 8000 reste au RAG histoire (rag/api.py)
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO").upper()
+# Back-office (/admin…) : jeton obligatoire ; vide = back-office fermé (403). Jamais affiché ni journalisé.
+ADMIN_TOKEN = os.getenv("ADMIN_TOKEN", "").strip() or None
 
 
 def summary() -> dict:

@@ -13,7 +13,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
-from veille import repository, store
+from veille import admin_ui, repository, store
 from veille.models import INCONNU, FicheOpportunite, KpiPeriode, KpiResponse, SanteCollecte
 
 DEFINITIONS = {
@@ -140,14 +140,7 @@ def compute(debut: datetime | None = None, fin: datetime | None = None) -> KpiRe
 # ----------------------------------------------------------------------------------------
 # Page HTML (aucune dépendance externe : SVG généré côté serveur)
 # ----------------------------------------------------------------------------------------
-def _fmt(v) -> str:
-    if v is None:
-        return "–"
-    if isinstance(v, float):
-        return f"{v:.1f}".replace(".", ",") + " %"
-    if isinstance(v, dict):
-        return ", ".join(f"{k} {n}" for k, n in v.items()) or "–"
-    return str(v)
+_fmt = admin_ui.fmt
 
 
 def _chart(title: str, days: list[str], series: list[tuple[str, list[float | None], str]], unit: str = "") -> str:
@@ -183,11 +176,17 @@ def _chart(title: str, days: list[str], series: list[tuple[str, list[float | Non
 def render_html(k: KpiResponse) -> str:
     days = [d.jour for d in k.par_jour]
     t = k.total
-    cards = [("Articles collectés", t.articles_collectes), ("Taux de pertinence", t.taux_pertinence_pct),
+    ratio = (lambda a, b: f"{a} / {b}")
+    cards = [("Articles collectés", t.articles_collectes),
+             ("Articles pertinents", t.articles_pertinents), ("Taux de pertinence", t.taux_pertinence_pct),
              ("Taux de correspondance", t.taux_correspondance_pct),
+             ("Actualités avec opportunité / retenues traitées",
+              ratio(t.actualites_avec_opportunite_division, t.actualites_retenues_traitees)),
              ("Entreprises avec opportunité", t.entreprises_avec_opportunite),
-             ("Entreprises sourcées", t.entreprises_sourcees_pct), ("Fiches utiles", t.taux_fiches_utiles_pct),
-             ("En attente (file)", k.articles_en_attente), ("Fiches sur titre seul", t.sante.fiches_titre_seul_pct)]
+             ("Entreprises sourcées", t.entreprises_sourcees_pct), ("Fiches", t.fiches),
+             ("Fiches utiles", t.taux_fiches_utiles_pct), ("Fiches utiles / notées", ratio(t.fiches_utiles, t.fiches_notees)),
+             ("En attente (file)", k.articles_en_attente), ("Articles regroupés", t.sante.articles_regroupes),
+             ("Fiches sur titre seul", t.sante.fiches_titre_seul_pct)]
     rows = "".join(
         f"<tr><td>{d.jour}</td><td>{d.articles_collectes}</td><td>{d.articles_pertinents}</td>"
         f"<td>{_fmt(d.taux_pertinence_pct)}</td><td>{_fmt(d.taux_correspondance_pct)}</td>"
@@ -209,31 +208,10 @@ def render_html(k: KpiResponse) -> str:
                       ("vides", [d.sante.gdelt_issues.get("vide", 0) for d in k.par_jour], "var(--c2)"),
                       ("avec articles", [d.sante.gdelt_issues.get("articles", 0) for d in k.par_jour], "var(--c1)")]))
     defs = "".join(f"<dt>{html.escape(n)}</dt><dd>{html.escape(v)}</dd>" for n, v in k.definitions.items())
-    return f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>Veille — KPI</title>
-<style>
-:root {{ --bg:#fff; --fg:#1d1d1f; --mute:#6e6e73; --line:#e5e5ea; --card:#f5f5f7;
-  --c1:#2563eb; --c2:#16a34a; --c3:#d97706; --c4:#dc2626; }}
-@media (prefers-color-scheme: dark) {{ :root {{ --bg:#111113; --fg:#f2f2f7; --mute:#a1a1aa; --line:#2c2c30;
-  --card:#1c1c1f; --c1:#60a5fa; --c2:#4ade80; --c3:#fbbf24; --c4:#f87171; }} }}
-body {{ font: 14px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--fg); margin: 0 auto;
-  padding: 16px; max-width: 1100px; }}
-h1 {{ font-size: 20px; margin: 0 0 4px; }} .sub {{ color: var(--mute); margin-bottom: 16px; }}
-form {{ display: flex; gap: 8px; flex-wrap: wrap; align-items: end; margin-bottom: 16px; }}
-input, button {{ font: inherit; padding: 4px 8px; }}
-.cards {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-bottom: 16px; }}
-.card {{ background: var(--card); border-radius: 8px; padding: 10px; }}
-.card b {{ display: block; font-size: 20px; }} .card span {{ color: var(--mute); font-size: 12px; }}
-.charts {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }}
-svg {{ width: 100%; height: auto; }} svg .t {{ font-weight: 600; fill: var(--fg); font-size: 15px; }}
-svg .g {{ stroke: var(--line); }} svg .a {{ fill: var(--mute); font-size: 12px; }} svg .l {{ font-size: 13px; }}
-.wrap {{ overflow-x: auto; }} table {{ border-collapse: collapse; width: 100%; font-size: 12px; margin-top: 16px; }}
-th, td {{ border-bottom: 1px solid var(--line); padding: 6px; text-align: left; vertical-align: top; }}
-dt {{ font-weight: 600; margin-top: 8px; }} dd {{ margin: 0; color: var(--mute); }}
-</style></head><body>
-<h1>Veille par impact — KPI</h1>
+    body = f"""<h1>Veille par impact — KPI</h1>
 <div class="sub">Du {k.debut:%Y-%m-%d} au {k.fin:%Y-%m-%d} (UTC) · généré le {k.genere_le:%Y-%m-%d %H:%M} ·
-<a href="/admin/kpis?debut={k.debut:%Y-%m-%d}&amp;fin={k.fin:%Y-%m-%d}">JSON</a></div>
+<a href="/admin/kpis?debut={k.debut:%Y-%m-%d}&amp;fin={k.fin:%Y-%m-%d}">JSON</a> ·
+santé détaillée : <a href="/admin/sante?debut={k.debut:%Y-%m-%d}&amp;fin={k.fin:%Y-%m-%d}">Santé de la collecte</a></div>
 <form method="get" action="/admin"><label>Début<br><input type="date" name="debut" value="{k.debut:%Y-%m-%d}"></label>
 <label>Fin<br><input type="date" name="fin" value="{k.fin:%Y-%m-%d}"></label><button>Afficher</button></form>
 <div class="cards">{"".join(f'<div class="card"><b>{_fmt(v)}</b><span>{html.escape(n)}</span></div>' for n, v in cards)}</div>
@@ -241,5 +219,5 @@ dt {{ font-weight: 600; margin-top: 8px; }} dd {{ margin: 0; color: var(--mute);
 <div class="wrap"><table><thead><tr><th>Jour</th><th>Collectés</th><th>Pertinents</th><th>Pertinence</th>
 <th>Correspondance</th><th>Entreprises</th><th>Fiches</th><th>Utiles</th><th>Sources</th><th>GDELT</th>
 <th>Bascules LLM</th><th>Appels LLM</th></tr></thead><tbody>{rows}</tbody></table></div>
-<h2 style="font-size:16px;margin-top:24px">Définitions et limites</h2><dl>{defs}</dl>
-</body></html>"""
+<h2>Définitions et limites</h2><dl>{defs}</dl>"""
+    return admin_ui.page("Veille — KPI", "/admin", body)

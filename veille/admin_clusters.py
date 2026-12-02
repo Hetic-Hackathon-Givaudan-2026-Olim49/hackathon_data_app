@@ -8,7 +8,7 @@ from __future__ import annotations
 import html
 import json
 
-from veille import cluster, settings
+from veille import admin_ui, cluster, settings
 
 
 def _link(title: str, media: str | None, url: str | None) -> str:
@@ -42,39 +42,36 @@ def render() -> str:
     table = ("<table><thead><tr><th>Similarité</th><th>Article A</th><th>Article B</th><th>Proposition du LLM</th>"
              f"<th>Votre avis</th></tr></thead><tbody>{''.join(rows)}</tbody></table>" if rows
              else "<p>Aucune paire incertaine à annoter pour l'instant.</p>")
-    return f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>Veille — regroupement</title>
-<style>
-:root {{ --bg:#fff; --fg:#1d1d1f; --mute:#6e6e73; --line:#e5e5ea; --card:#f5f5f7; --acc:#2563eb; }}
-@media (prefers-color-scheme: dark) {{ :root {{ --bg:#111113; --fg:#f2f2f7; --mute:#a1a1aa; --line:#2c2c30;
-  --card:#1c1c1f; --acc:#60a5fa; }} }}
-body {{ font: 14px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--fg); margin: 0 auto;
-  padding: 16px; max-width: 1100px; }}
-h1 {{ font-size: 20px; margin: 0 0 4px; }} .m {{ color: var(--mute); font-size: 12px; }}
-.card {{ background: var(--card); border-radius: 8px; padding: 12px; margin: 12px 0; }}
-button {{ font: inherit; padding: 4px 10px; margin: 2px; cursor: pointer; }}
-.wrap {{ overflow-x: auto; }} table {{ border-collapse: collapse; width: 100%; font-size: 13px; }}
-th, td {{ border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }}
-td.b {{ white-space: nowrap; }} a {{ color: var(--acc); }} tr.done {{ opacity: .35; }}
-</style></head><body>
-<h1>Regroupement par événement — calibrage</h1>
+    dups = cluster.duplicate_pairs()
+    dup_rows = "".join(
+        f"<tr><td>{html.escape((d['signale_le'] or '')[:16].replace('T', ' '))}</td><td>{d['similarite']:.3f}</td>"
+        f"<td>{_link(d['titre_a'], d['media_a'], d['url_a'])}</td><td>{_link(d['titre_b'], d['media_b'], d['url_b'])}</td>"
+        f"<td>{'au-dessus' if d['similarite'] >= current else 'sous le seuil'}</td></tr>" for d in dups)
+    dup_table = ("<table><thead><tr><th>Signalé le</th><th>Similarité</th><th>Article A</th><th>Article B</th>"
+                 f"<th>Position / seuil appliqué</th></tr></thead><tbody>{dup_rows}</tbody></table>" if dups
+                 else "<p>Aucun doublon signalé par les commerciaux.</p>")
+    body = f"""<h1>Regroupement par événement — calibrage</h1>
 <div class="m">Deux articles du même événement sont regroupés si la similarité de leurs titres (bge-m3)
 dépasse le seuil, sur une fenêtre de {settings.CLUSTER_WINDOW_HOURS:.0f} h. Ce jugement ne demande pas
-d'expertise métier : chaque avis améliore le seuil. · <a href="/admin">KPI</a></div>
-<div class="card">Seuil appliqué : <b>{current:.3f}</b> (défaut {settings.CLUSTER_THRESHOLD:.2f})<br>
+d'expertise métier : chaque avis améliore le seuil. · <a href="/admin/clusters/data">JSON</a></div>
+<div class="card" style="margin:12px 0">Seuil appliqué : <b>{current:.3f}</b> (défaut {settings.CLUSTER_THRESHOLD:.2f})<br>
 Seuil proposé : {prop_html}<br><span class="m">Le seuil n'est jamais modifié automatiquement.</span></div>
-<h2 style="font-size:16px">Paires incertaines (similarité {settings.CLUSTER_REVIEW_MIN:.2f} – {settings.CLUSTER_REVIEW_MAX:.2f}), sans avis humain</h2>
+<h2>Paires incertaines (similarité {settings.CLUSTER_REVIEW_MIN:.2f} – {settings.CLUSTER_REVIEW_MAX:.2f}), sans avis humain</h2>
 <div class="wrap">{table}</div>
-<script>
-async function avis(cle, meme) {{
-  const r = await fetch('/admin/clusters/avis', {{method: 'POST', headers: {{'Content-Type': 'application/json'}},
-    body: JSON.stringify({{cle: cle, meme: meme}})}});
-  if (r.ok) {{ document.getElementById('r' + cle).classList.add('done'); }} else {{ alert('Échec : ' + r.status); }}
-}}
-async function appliquer(seuil) {{
+<h2>Doublons signalés par les commerciaux ({len(dups)})</h2>
+<div class="m">Chaque signalement compte comme un avis humain « même événement » dans le seuil proposé.
+Un doublon « sous le seuil » est un regroupement manqué au seuil appliqué.</div>
+<div class="wrap">{dup_table}</div>"""
+    script = """
+async function avis(cle, meme) {
+  const r = await fetch('/admin/clusters/avis', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({cle: cle, meme: meme})});
+  if (r.ok) { document.getElementById('r' + cle).classList.add('done'); } else { alert('Échec : ' + r.status); }
+}
+async function appliquer(seuil) {
   if (!confirm('Appliquer le seuil ' + seuil + ' au regroupement ?')) return;
-  const r = await fetch('/admin/clusters/seuil', {{method: 'POST', headers: {{'Content-Type': 'application/json'}},
-    body: JSON.stringify({{seuil: seuil}})}});
-  if (r.ok) {{ location.reload(); }} else {{ alert('Échec : ' + r.status); }}
-}}
-</script></body></html>"""
+  const r = await fetch('/admin/clusters/seuil', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({seuil: seuil})});
+  if (r.ok) { location.reload(); } else { alert('Échec : ' + r.status); }
+}"""
+    return admin_ui.page("Veille — regroupement", "/admin/clusters", body, script)

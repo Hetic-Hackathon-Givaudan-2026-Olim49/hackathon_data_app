@@ -203,6 +203,21 @@ def one_per_event(rows: list[tuple[FicheOpportunite, str, str | None]]) -> list[
 # ----------------------------------------------------------------------------------------
 # Calibrage
 # ----------------------------------------------------------------------------------------
+DOUBLON_NOTE = "Signalé comme doublon par un commercial."
+
+
+def duplicate_pairs(limit: int = 200) -> list[dict]:
+    """Paires signalées comme doublons par les commerciaux (POST /opportunities/{id}/doublon),
+    les plus récentes d'abord. Déjà comptées (avis humain) dans la proposition de seuil."""
+    with store.connect() as conn:
+        rows = conn.execute(
+            """SELECT p.*, h.cree_le AS signale_le, l.meme AS avis_llm, l.justification AS justification_llm
+               FROM paires p JOIN avis_paires h ON h.cle = p.cle AND h.source = 'humain' AND h.justification = ?
+               LEFT JOIN avis_paires l ON l.cle = p.cle AND l.source = 'llm'
+               ORDER BY h.cree_le DESC LIMIT ?""", (DOUBLON_NOTE, limit)).fetchall()
+    return [dict(r) for r in rows]
+
+
 def labelled_pairs() -> list[dict]:
     """Paires annotées, avis humain prioritaire sur l'avis du LLM."""
     with store.connect() as conn:

@@ -379,7 +379,7 @@ Réponse 200 :
 | `seuil_defaut` | nombre | `CLUSTER_THRESHOLD` (`.env`). |
 | `proposition` | objet ou null | Seuil qui minimise les erreurs sur les paires annotées : `{seuil, erreurs, paires, humaines}`. Jamais appliqué automatiquement. |
 | `paires` | liste de `Paire` | Paires incertaines (similarité 0,62–0,88) sans avis humain, les plus proches du seuil d'abord (50 au plus). |
-| `doublons` | liste de `Paire` | Paires signalées comme doublons par les commerciaux, les plus récentes d'abord. |
+| `doublons` | liste de `Paire` + `signale_le` | Paires signalées comme doublons par les commerciaux (date du signalement dans `signale_le`), les plus récentes d'abord. |
 
 `Paire` : `cle` (`<id A>|<id B>`), `id_a`, `id_b`, `titre_a`, `titre_b`, `media_a`, `media_b`, `url_a`,
 `url_b`, `similarite` (cosinus des titres, 0–1), `origine` (`collecte`, `demo`, `doublon`), `cree_le`,

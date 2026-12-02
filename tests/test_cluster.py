@@ -5,6 +5,8 @@ from datetime import datetime, timedelta, timezone
 import pytest
 from fastapi.testclient import TestClient
 
+from tests.conftest import ADMIN_HEADERS
+
 import veille.match
 from veille import cluster, pipeline, profiles, repository, settings
 from veille.models import (
@@ -163,7 +165,7 @@ def test_best_threshold_minimises_errors_and_prefers_human():
 def test_admin_cluster_endpoints_and_duplicate_signal():
     from veille.api import app
 
-    client = TestClient(app)
+    client = TestClient(app, headers=ADMIN_HEADERS)
     a1, a2 = _item(1), _item(2, "autre.fr")
     _stored(a1, V_CACAO)
     _stored(a2, V_PROCHE)

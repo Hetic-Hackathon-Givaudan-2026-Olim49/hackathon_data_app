@@ -186,3 +186,60 @@ def article_of_fiche(fiche_id: str) -> dict | None:
     out = dict(row)
     out["embedding"] = json.loads(row["embedding"]) if row["embedding"] else None
     return out
+
+
+# ----------------------------------------------------------------------------------------
+# Back-office (lecture seule)
+# ----------------------------------------------------------------------------------------
+def list_passages(debut: datetime | None = None, fin: datetime | None = None, limite: int = 100) -> list[dict]:
+    """Passages de collecte (continus et à la demande), les plus récents d'abord."""
+    clauses, params = [], []
+    if debut:
+        clauses.append("debut >= ?")
+        params.append(iso(debut))
+    if fin:
+        clauses.append("debut <= ?")
+        params.append(iso(fin))
+    where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+    with store.connect() as conn:
+        rows = conn.execute(f"SELECT * FROM passages {where} ORDER BY debut DESC LIMIT ?", (*params, limite)).fetchall()
+    out = []
+    for r in rows:
+        row = dict(r)
+        row["issues"] = json.loads(row["issues"] or "[]")
+        row["erreurs"] = json.loads(row["erreurs"] or "[]")
+        row["type"] = row.get("type") or "continu"
+        out.append(row)
+    return out
+
+
+def list_feedback(debut: datetime | None = None, fin: datetime | None = None, limite: int = 200) -> list[dict]:
+    """Retours des commerciaux avec la fiche concernée, les plus récents d'abord. `dernier` : avis
+    retenu par le KPI « fiches utiles » (le plus récent de la fiche)."""
+    clauses, params = [], []
+    if debut:
+        clauses.append("r.cree_le >= ?")
+        params.append(iso(debut))
+    if fin:
+        clauses.append("r.cree_le <= ?")
+        params.append(iso(fin))
+    where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+    with store.connect() as conn:
+        rows = conn.execute(
+            f"""SELECT r.id, r.cree_le, r.utile, r.commentaire, r.profil_id, r.fiche_id, f.data,
+                       r.id = (SELECT r2.id FROM retours r2 WHERE r2.fiche_id = r.fiche_id
+                               ORDER BY r2.cree_le DESC, r2.id DESC LIMIT 1) AS dernier
+                FROM retours r LEFT JOIN fiches f ON f.id = r.fiche_id {where}
+                ORDER BY r.cree_le DESC, r.id DESC LIMIT ?""", (*params, limite)).fetchall()
+    out = []
+    for r in rows:
+        fiche = FicheOpportunite.model_validate_json(r["data"]) if r["data"] else None
+        out.append({
+            "id": r["id"], "cree_le": r["cree_le"], "utile": bool(r["utile"]), "commentaire": r["commentaire"],
+            "profil_id": r["profil_id"], "dernier": bool(r["dernier"]), "fiche_id": r["fiche_id"],
+            "entreprise": fiche.entreprise.nom if fiche else None,
+            "titre_signal": fiche.signal.titre if fiche else None,
+            "url_signal": fiche.signal.url if fiche else None,
+            "date_signal": fiche.signal.date.isoformat() if fiche and fiche.signal.date else None,
+        })
+    return out
