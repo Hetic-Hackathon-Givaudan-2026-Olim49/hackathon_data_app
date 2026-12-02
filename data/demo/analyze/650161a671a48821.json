@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "650161a671a48821",
+  "titre": "Vervins : Mondelez, l’usine pourrait être rachetée par un autre groupe,",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TTVKbGwzWWFJc3N0cTdpN25zM1h3eHJOYnRBYkFvQ0Y5S3VoNGV0Y251ZjJoTUI4V2VrSk5vTjA3Ykx6S055WkNiZUxxMXhEZ2dsOFQ4aEdsUnM?oc=5",
+  "media": "la-thierache.fr",
+  "date": "2026-11-28T06:54:07Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5235,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3026,
+   "matieres_premieres_aromatiques": 0.3737,
+   "tendances_gout_odorat": 0.3637,
+   "mouvements_entreprises_ff": 0.5235,
+   "hors_perimetre": 0.4211
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

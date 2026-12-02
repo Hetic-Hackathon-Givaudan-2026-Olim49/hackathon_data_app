@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "996cc92b5a2bbfa1",
+  "titre": "Prix du café Vietnam FOB, 1 Dec 2026: EUR 4.52/kg",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0FPdm14Ukh6NXpZYV9PWE9XVTdGM01ZRFdVcGpIcFlScEthM295bm1QM2JMOFdiRHJIaFZSWDRNSUd6dnF6MDFhUWMyWWlYbXJULTU4STRWcXhfSkY2VGhuaXRkZzlYRVl0NmFZMHZXT1RhM3BwOGVhRjUzRnl4X0xpdE1JMTAzQTAyT1N3NkxGZDZxdUhQVFFnYVhzOUdoa3d6T2lnZGNudVFzUTgwZ0Zrdy1VdFMwV1VlRFlRaG5vbUpiY2c?oc=5",
+  "media": "commodity-board.com",
+  "date": "2026-12-01T07:04:59Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5191,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3819,
+   "matieres_premieres_aromatiques": 0.5191,
+   "tendances_gout_odorat": 0.3673,
+   "mouvements_entreprises_ff": 0.3423,
+   "hors_perimetre": 0.4745
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

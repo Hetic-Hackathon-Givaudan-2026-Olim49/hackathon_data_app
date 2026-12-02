@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "2534a0feb2f70d9f",
+  "titre": "La Grande foire des Saveurs 2027 : deux journées pour rencontrer consommateurs et acheteurs en Estrie",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVzM2RFRGUUV5WnVBbm50UDNNSWZ1SFdHd3ZEREFmbWtHTnF0VHhqMFB2V1hRbGlIRmJxWnItNi1xdXV0UEozdFJFOGV4Ym91em93d1JQRDZZYWU3NnlhRl9MSlBYbFJGMURTYXZjd1pJRE1FR3lFRjRVc2h6eU5FN3MtRHBneW9BR1hUbXJIUFJoMXFHdkdfZ285ZFVuVHVnUHVjMVNsWUxMYUxGYkp4Y19kX0daQlozLTJvOXdPaTJ2YkIwN3dJdA?oc=5",
+  "media": "baronmag.com",
+  "date": "2026-11-26T12:54:56Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.494,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3856,
+   "matieres_premieres_aromatiques": 0.3536,
+   "tendances_gout_odorat": 0.494,
+   "mouvements_entreprises_ff": 0.4311,
+   "hors_perimetre": 0.3701
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

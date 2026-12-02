@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9dd869864a0c4d3d",
+  "titre": "Marché de l'huile de palme en Inde en France : taille, tendances et prévisions jusqu’en 2035",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFo0U2lpSHNjYnpKa18zQXJ5QS1PV1JXd2JqdTgxeVNLVnRoWUFZUUNxang4ZnEzaGw5WDBuWmtlYzVHbTdRSWVwLVJOWUZUcjZxUDM2Z3F3cmlXZ0lSYzFnbnpqTU9icklCSnV5bldhUFU1M3RYVGZHX0huRjFCWFozU2dvMkJkVERwQXFOc04xdWdMaTdaeTRyM0FkNm92aWVra2JJZWxZQQ?oc=5",
+  "media": "indexbox.io",
+  "date": "2026-11-27T08:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4733,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3432,
+   "matieres_premieres_aromatiques": 0.4733,
+   "tendances_gout_odorat": 0.3761,
+   "mouvements_entreprises_ff": 0.3476,
+   "hors_perimetre": 0.3676
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9fe64423fc6d6c80",
+  "titre": "\"Beaucoup de salariés n'arrivent plus à mettre de l'essence dans leur voiture\", la grève se poursuit à l'usine LU pour de meilleurs salaires",
+  "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOaEVBNFZuV0UzaTFMaWtjZ1RIVUxkZWlmUGZMUlk2WXpZVURoQmtVSkE1MVJyVzlmNGlta25QZUxjZDJaX3Y2emNGdTVaLVRwdGl4THRwYzRxRVJEZ1M2NjlPczVWUUIyMkY3eVB6NTY3cnY0QXZhMlJ0eXJiN1Y2Z0pEcS05VU1NM09pWTBKdGRoeC1iSWstVGNvT1NCUHJENjFQMWZLc3FTdnJDRzQ3X0tRQjZKQnRDMVlCTHhQbG1YYWkwbEwzMzU0eEVuX3c0cWZva0F1dG83LW1pZXB1TElSTmotb3dWR24wc29TNEYzdHJ4dHZkekV3dmRETk5mb0JhWUU5VHJGVmFHTGNJRGNjVGZWMUhka1BYTktoX3owd3Q1Wkpqd0NZdmFXT3JwVEFCNW0zOVBQcjZGYmM1WG5XeU5USnd0Rk5jMkxB?oc=5",
+  "media": "france3-regions.franceinfo.fr",
+  "date": "2026-12-01T10:34:26Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4088,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.35,
+   "matieres_premieres_aromatiques": 0.4088,
+   "tendances_gout_odorat": 0.3847,
+   "mouvements_entreprises_ff": 0.4064,
+   "hors_perimetre": 0.438
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

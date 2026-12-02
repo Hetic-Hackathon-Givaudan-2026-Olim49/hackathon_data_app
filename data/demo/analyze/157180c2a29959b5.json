@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "157180c2a29959b5",
+  "titre": "Chlorophylle liquide : bienfaits, danger, détox, acné, odeurs et chlorophylline cuivrique E 141 : ce que dit la loi et ce que risquent vendeurs et influenceurs (2026)",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWHM2S0thVENjR25MYWpoUGZvOHZON1MxVlZkT2hURXR5Z1VtWGhicWZfVmQzbWsxd1dOYmpoU3R3WjUzZVc4RzVCZGU1cnlEYXdBLWxIRXJLbzJtajJyNDJsSVdfN2pock9BTTFjVGNIU19CUDlaN1paSVhPaVVRVzJJMnpVaER2S0JoLW9DT3J5czc1ckwwUVFTMWYyc3dOUmR5TkpyRTR1S2tFRnJBbzVTdWRtWk9pak5EdUxfZTdRZmF1ekpXRE16eWl2Z0k0WFNPcjdSV214RUplQS1US3JVaXU4cjVaS3BFaw?oc=5",
+  "media": "kohenavocats.com",
+  "date": "2026-11-29T12:26:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4736,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4736,
+   "matieres_premieres_aromatiques": 0.3696,
+   "tendances_gout_odorat": 0.3999,
+   "mouvements_entreprises_ff": 0.3784,
+   "hors_perimetre": 0.3872
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

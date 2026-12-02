@@ -5,7 +5,7 @@
   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
   "media": "boursorama.com",
-  "date": "2026-11-09T08:00:00Z",
+  "date": "2026-11-29T08:00:00Z",
   "langue": "french",
   "pays_media": "inconnu",
   "description": null,
@@ -22,7 +22,8 @@
    "tendances_gout_odorat": 0.2827,
    "mouvements_entreprises_ff": 0.3861,
    "hors_perimetre": 0.3767
-  }
+  },
+  "visee": true
  },
  "analyse": null,
  "entreprises": [],
@@ -33,6 +34,8 @@
   "rejets_validation": [],
   "erreurs": [],
   "texte_analyse": null,
-  "duree_s": null
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
  }
 }

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "d682df340d883eb5",
+  "titre": "Vendredi 27 novembre : Carrefour atomise le prix de ces 3 machines à café pour le Black Friday",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbEh5cDIzelkyUEM5d1NRN203SWVrQnd4Q0V0SmlCem5JTDJENkdNRlBDVFpJMjNuOFFWbE5iRktGZUF3NFBrY1NDdVNFYU55OXdRaklMQjdEQWdJSnpleG9JNEd6TV8tc0I3WVJEOGs0WjhYTXI4N3RTYnBvTVFkQ18yOENnaF9jOS1sdFpmWXVmYnItVkF5OWRMTzlTenJyOFNtUk4tTmlHNUVQMlBxM3pHTUlxMXBhTkk1cnctMmN5UWVVNldRck1LWjhfTW9uQThyeTZvSTltdw?oc=5",
+  "media": "parismatch.com",
+  "date": "2026-11-26T21:00:13Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4733,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.383,
+   "matieres_premieres_aromatiques": 0.4733,
+   "tendances_gout_odorat": 0.3713,
+   "mouvements_entreprises_ff": 0.4126,
+   "hors_perimetre": 0.3981
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

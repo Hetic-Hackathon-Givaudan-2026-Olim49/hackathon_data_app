@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c3c4619c16d6831d",
+  "titre": "Cette bougie pour l'intérieur \"transforme votre salon en chambre à gaz\" : 60 Millions de consommateurs alerte sur un risque de cancer",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR2FjZGRpVllkMlkzeDFCalRLTVBmclB0OUUtbzRwWEtkdTZUSGhIWVQxaEJvWjJ6YkEtenpnU2VDNjRXRjJVckpWR1k0MkRKNlZvejhFWGJqWkJ3bkNkY3A0ckJsR2t0YTNWRVMzMzlxbmxSaHMydmVyUG5Bck14b2FPWTJNWUJwc2drcEhEN2ljTWRCX1B4UnNvMVM3ejEwRFI1Z0QtYWFWT0ozUllKQ21MVUJpcWxEdnJ4dU9ad2EzWFYxUU16ajJFWjF5M3pNSTA0VGxFdkNYVWRBTW1VaUdNZ1ZjdW04VHZwT2xnR2c3LVFkQ1VEMG5LLVVoS2RLcFFyczdB?oc=5",
+  "media": "topsante.com",
+  "date": "2026-11-29T00:44:41Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4539,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4539,
+   "matieres_premieres_aromatiques": 0.3992,
+   "tendances_gout_odorat": 0.4281,
+   "mouvements_entreprises_ff": 0.3807,
+   "hors_perimetre": 0.3655
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

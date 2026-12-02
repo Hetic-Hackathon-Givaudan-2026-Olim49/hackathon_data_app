@@ -1,0 +1,267 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9bec189c40ee067f",
+  "titre": "De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+  "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5",
+  "media": "leparisien.fr",
+  "date": "2026-11-27T06:30:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.6012,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3389,
+   "matieres_premieres_aromatiques": 0.6012,
+   "tendances_gout_odorat": 0.458,
+   "mouvements_entreprises_ff": 0.4488,
+   "hors_perimetre": 0.4484
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "De’Longhi souhaite se débarrasser de ses stocks.",
+    "citation": "De’Longhi veut se débarrasser de ses stocks ?",
+    "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+   },
+   {
+    "enonce": "Les trois machines à café premium de De’Longhi atteignent des prix rarement vus.",
+    "citation": "Les 3 machines à café premium atteignent des prix rarement vus",
+    "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "La stratégie de De’Longhi pour vendre ses machines à café premium pourrait influencer la demande pour des arômes associés à la caféiculture.",
+   "chaine_impact": [
+    {
+     "fait": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "consequence": "Augmentation de la disponibilité de machines à café premium sur le marché.",
+     "impact_sensoriel": "Aucun impact direct sur les arômes, mais potentiel lien avec des produits caféinés ou associés à la caféiculture."
+    }
+   ],
+   "categories_produits": [
+    "boissons_alcoolisees",
+    "cafe_the"
+   ],
+   "pays": [
+    "MONDE"
+   ],
+   "ingredients_notes": [
+    "café"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Heineken",
+   "raison": "Catégories communes : Boissons alcoolisées (bières, spiritueux, vins) (78 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/heineken",
+   "categories": [
+    "boissons_alcoolisees"
+   ],
+   "pays": [],
+   "score": 2.15
+  },
+  {
+   "nom": "AB InBev",
+   "raison": "Catégories communes : Boissons alcoolisées (bières, spiritueux, vins) (56 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/ab-inbev",
+   "categories": [
+    "boissons_alcoolisees"
+   ],
+   "pays": [],
+   "score": 1.967
+  },
+  {
+   "nom": "Lavazza",
+   "raison": "Catégories communes : Café et thé (52 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/lavazza",
+   "categories": [
+    "cafe_the"
+   ],
+   "pays": [],
+   "score": 1.933
+  },
+  {
+   "nom": "JDE Peet's",
+   "raison": "Catégories communes : Café et thé (46 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/jacobs",
+   "categories": [
+    "cafe_the"
+   ],
+   "pays": [],
+   "score": 1.883
+  },
+  {
+   "nom": "Pernod Ricard",
+   "raison": "Catégories communes : Boissons alcoolisées (bières, spiritueux, vins) (45 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/pernod-ricard",
+   "categories": [
+    "boissons_alcoolisees"
+   ],
+   "pays": [],
+   "score": 1.875
+  }
+ ],
+ "fiches": [
+  {
+   "id": "9bec189c40ee067f--lavazza",
+   "signal": {
+    "titre": "De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+    "media": "leparisien.fr",
+    "date": "2026-11-27T06:30:00Z",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.6012,
+   "ce_que_ca_implique": "La stratégie de De’Longhi pour vendre ses machines à café premium pourrait influencer la demande pour des arômes associés à la caféiculture.",
+   "faits": [
+    {
+     "enonce": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "citation": "De’Longhi veut se débarrasser de ses stocks ?",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "enonce": "Les trois machines à café premium de De’Longhi atteignent des prix rarement vus.",
+     "citation": "Les 3 machines à café premium atteignent des prix rarement vus",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "consequence": "Augmentation de la disponibilité de machines à café premium sur le marché.",
+     "impact_sensoriel": "Aucun impact direct sur les arômes, mais potentiel lien avec des produits caféinés ou associés à la caféiculture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lavazza",
+    "raison": "Catégories communes : Café et thé (52 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/lavazza",
+    "categories": [
+     "cafe_the"
+    ],
+    "pays": [],
+    "score": 1.933
+   },
+   "opportunite": {
+    "entreprise": "Lavazza",
+    "type_opportunite": "expansion_geographique",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lavazza pourrait profiter de la disponibilité accrue de machines à café premium pour exporter davantage de ses arômes de café vers des marchés où la consommation de café est en croissance.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "leparisien.fr — De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lavazza (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lavazza"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "9bec189c40ee067f--jde-peet-s",
+   "signal": {
+    "titre": "De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+    "media": "leparisien.fr",
+    "date": "2026-11-27T06:30:00Z",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.6012,
+   "ce_que_ca_implique": "La stratégie de De’Longhi pour vendre ses machines à café premium pourrait influencer la demande pour des arômes associés à la caféiculture.",
+   "faits": [
+    {
+     "enonce": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "citation": "De’Longhi veut se débarrasser de ses stocks ?",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "enonce": "Les trois machines à café premium de De’Longhi atteignent des prix rarement vus.",
+     "citation": "Les 3 machines à café premium atteignent des prix rarement vus",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "consequence": "Augmentation de la disponibilité de machines à café premium sur le marché.",
+     "impact_sensoriel": "Aucun impact direct sur les arômes, mais potentiel lien avec des produits caféinés ou associés à la caféiculture."
+    }
+   ],
+   "entreprise": {
+    "nom": "JDE Peet's",
+    "raison": "Catégories communes : Café et thé (46 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/jacobs",
+    "categories": [
+     "cafe_the"
+    ],
+    "pays": [],
+    "score": 1.883
+   },
+   "opportunite": {
+    "entreprise": "JDE Peet's",
+    "type_opportunite": "expansion_geographique",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "JDE Peet's pourrait exploiter la hausse de la demande pour des machines à café premium pour renforcer sa présence dans des marchés où la consommation de café est en expansion.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "leparisien.fr — De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence JDE Peet's (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/jacobs"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 3
+  },
+  "bascules_llm": []
+ }
+}

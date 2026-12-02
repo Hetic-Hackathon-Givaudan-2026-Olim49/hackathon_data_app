@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "184a3beb0007bfcb",
+  "titre": "Agroalimentaire : 95 départs volontaires à l’usine Vittel-Contrexéville de Nestlé Waters (presse)",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenlPZVZwVnlaRmJkRmVyTFhBck9QZ2R1clJXREdwRlI5X2Z4RE1QdGtPdVBpUXNJdnE2czJGeWlhUHJVV3U3eVRKMjVEYldZRTFTbjQwV1hLcjJweHlWazJMcGFzRm5KYXVqRWpKQjFXOU5XRmFIWHNqbERIU3BhVGpTTWFUYTJyWDNSaVNmaG40emVSVF9FUklBZEktQzhpZm9tVGRyMlN0YTFhbS1ZN1A2OWlxWTg?oc=5",
+  "media": "agra.fr",
+  "date": "2026-11-27T12:41:59Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4638,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4384,
+   "matieres_premieres_aromatiques": 0.4003,
+   "tendances_gout_odorat": 0.4266,
+   "mouvements_entreprises_ff": 0.4638,
+   "hors_perimetre": 0.364
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

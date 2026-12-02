@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c5f50ce3cbb7d754",
+  "titre": "Rappel conso : les snacks fromage Prix Mini retirés des magasins Coopérative U",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEJxUnJkbU5NelJkM1dMVDViQzlWTVMwUHRsbnhlVkNGTjZOblU3LUdaanZSampYTFRYT2licEZISzJQTl9neF9LdDFZV3N5eG1BblQyc2ZOVEt0TUJrWG40dXBkTkpiRzBveHVrMGV0ZkcxUC1zVndQa0xQdW0xS216WQ?oc=5",
+  "media": "mcetv.ouest-france.fr",
+  "date": "2026-11-30T18:09:22Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4378,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4309,
+   "matieres_premieres_aromatiques": 0.3711,
+   "tendances_gout_odorat": 0.3438,
+   "mouvements_entreprises_ff": 0.4378,
+   "hors_perimetre": 0.3387
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

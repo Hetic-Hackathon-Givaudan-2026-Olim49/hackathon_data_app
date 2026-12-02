@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "19f6c9e2c7115eff",
+  "titre": "Auchan : 3 machines à café à prix canon pour le Black Friday 2026",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHR6YVlsakdvNnlRQ0dJcjJ4Ukd4RzFiMndySmc5N3JJd1ZKbkY2RkUtYmpIUXdSWFVfaWc1aVhIS2pjeEpHVjlkMHRTbWZBenkzOGEwYWxzMzlMQ0hmSDAycFlYaktPM21oajJMcFNhN2dPZ3ZYWUkybTAzR1ExdnZQV3RQVktvOFVQanRjcFJqempHYXJvZ1ZSeWtLelMtcmhrSnFzSnFQOVA5VjllRmdNU1FYbVFybGhTTG1n?oc=5",
+  "media": "parismatch.com",
+  "date": "2026-11-25T06:30:07Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4793,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.355,
+   "matieres_premieres_aromatiques": 0.4793,
+   "tendances_gout_odorat": 0.366,
+   "mouvements_entreprises_ff": 0.3933,
+   "hors_perimetre": 0.3854
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

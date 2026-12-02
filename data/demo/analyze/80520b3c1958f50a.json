@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "80520b3c1958f50a",
+  "titre": "Elle produit 30% des laits végétaux du groupe Danone : entre décarbonation et hausse de la production, l’usine Alpro d’Issenheim s’adapte pour suivre la croissance de son marché",
+  "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQQmRJcHpfWHJWeDJkdldLVGM3LWp4bDU3aXpmeno4aXp6Tkd5aTkwY3ZTQy1qbnIzbV9mN1FyTkpWWHpfOTJkanhlYzI4amRIakZkT0IxV25Pb2d0YW9kN3hfc3NVcllseWF5T21pYkRwamUzRlIzVnpob0p4TzRUVkk4d1BGUTNnVWkxWVNxUHBqUVFPTmNiYlJjU3RYZ3dQU1FOUF80Qkp0Q3d5eDVPWFlyQWJEZXZFM2RaVlRwcW1WY1o2WG9UdjRjMjVrX1lpalE1MTZPSU81VXdaaGJJZW5OSFlkSFR1czg0MThGdm5SbEowVFAydDlILTZZLWgtYkZTT0VoNWdodnpSOTNYTVh5ZnBjX09BVHM3ak9HeUtiZmtLS2NRTl90aExyZVZlazMyV1JXUHJnejNRcDNjM2R0RThBejE2QzFKSWEybzJaZjFfYzNMdTR5aEdDSHFiYTVWQU9sM1k0MXU1cWc?oc=5",
+  "media": "usinenouvelle.com",
+  "date": "2026-11-25T14:41:36Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4724,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3621,
+   "matieres_premieres_aromatiques": 0.401,
+   "tendances_gout_odorat": 0.4606,
+   "mouvements_entreprises_ff": 0.4724,
+   "hors_perimetre": 0.3685
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

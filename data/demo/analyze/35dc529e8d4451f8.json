@@ -1,0 +1,234 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "35dc529e8d4451f8",
+  "titre": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5",
+  "media": "usinenouvelle.com",
+  "date": "2026-11-28T13:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5766,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.437,
+   "matieres_premieres_aromatiques": 0.4035,
+   "tendances_gout_odorat": 0.54,
+   "mouvements_entreprises_ff": 0.5766,
+   "hors_perimetre": 0.3904
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+    "citation": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+    "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Sitpa s'oriente vers des produits pour « grands bébés », ce qui pourrait influencer la demande en aliments pour enfants.",
+   "chaine_impact": [
+    {
+     "fait": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "consequence": "Redistribution des ressources et de la capacité de production vers les segments de « grands bébés ».",
+     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible adaptation des formulations pour répondre aux besoins nutritionnels spécifiques."
+    }
+   ],
+   "categories_produits": [
+    "nutrition_infantile_sante"
+   ],
+   "pays": [
+    "FR",
+    "UE"
+   ],
+   "ingredients_notes": [
+    "aliments pour bébés"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Danone",
+   "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT.",
+   "source": "https://world.openfoodfacts.org/brand/danone",
+   "categories": [
+    "nutrition_infantile_sante"
+   ],
+   "pays": [
+    "BE",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "score": 2.025
+  },
+  {
+   "nom": "Pierre Fabre",
+   "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openbeautyfacts.org/brand/avene",
+   "categories": [
+    "nutrition_infantile_sante"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 2.025
+  }
+ ],
+ "fiches": [
+  {
+   "id": "35dc529e8d4451f8--danone",
+   "signal": {
+    "titre": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+    "media": "usinenouvelle.com",
+    "date": "2026-11-28T13:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5766,
+   "ce_que_ca_implique": "Sitpa s'oriente vers des produits pour « grands bébés », ce qui pourrait influencer la demande en aliments pour enfants.",
+   "faits": [
+    {
+     "enonce": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "citation": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "consequence": "Redistribution des ressources et de la capacité de production vers les segments de « grands bébés ».",
+     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible adaptation des formulations pour répondre aux besoins nutritionnels spécifiques."
+    }
+   ],
+   "entreprise": {
+    "nom": "Danone",
+    "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT.",
+    "source": "https://world.openfoodfacts.org/brand/danone",
+    "categories": [
+     "nutrition_infantile_sante"
+    ],
+    "pays": [
+     "BE",
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "score": 2.025
+   },
+   "opportunite": {
+    "entreprise": "Danone",
+    "type_opportunite": "expansion_geographique",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Danone pourrait profiter de la redistribution des ressources de Sitpa vers les « grands bébés » pour étendre sa présence dans les marchés de l'UE.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment Sitpa ajuste-t-elle sa stratégie de production pour les « grands bébés » ? Quels marchés cible-t-elle ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment Sitpa ajuste-t-elle sa stratégie de production pour les « grands bébés » ? Quels marchés cible-t-elle ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "usinenouvelle.com — Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Danone (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/danone"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "35dc529e8d4451f8--pierre-fabre",
+   "signal": {
+    "titre": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+    "media": "usinenouvelle.com",
+    "date": "2026-11-28T13:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5766,
+   "ce_que_ca_implique": "Sitpa s'oriente vers des produits pour « grands bébés », ce qui pourrait influencer la demande en aliments pour enfants.",
+   "faits": [
+    {
+     "enonce": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "citation": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "consequence": "Redistribution des ressources et de la capacité de production vers les segments de « grands bébés ».",
+     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible adaptation des formulations pour répondre aux besoins nutritionnels spécifiques."
+    }
+   ],
+   "entreprise": {
+    "nom": "Pierre Fabre",
+    "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openbeautyfacts.org/brand/avene",
+    "categories": [
+     "nutrition_infantile_sante"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 2.025
+   },
+   "opportunite": {
+    "entreprise": "Pierre Fabre",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Pierre Fabre pourrait adapter ses formulations pour les « grands bébés » afin de répondre aux besoins nutritionnels spécifiques.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont vos besoins en termes de formulations pour les « grands bébés » ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "spéculatif"
+   },
+   "question_a_poser": "Quels sont vos besoins en termes de formulations pour les « grands bébés » ?",
+   "confiance": "spéculatif",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "usinenouvelle.com — Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Pierre Fabre (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/avene"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 3
+  },
+  "bascules_llm": []
+ }
+}

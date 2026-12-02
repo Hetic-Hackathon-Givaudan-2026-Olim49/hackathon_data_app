@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f9634ff22fea2861",
+  "titre": "Culture des agrumes en Argentine : offre en hausse au Brésil et prix influencés par l'Afrique du Sud et l'Égypte",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMDRYZ2lzaG9DMnhHY1RYaDJxVEhGVE9weTJ0bElaWWVCMEFxUVZMUDBuaTNSMk1TdkVHT0Zfak44Z1h5ZEhlamN0OHVSWllWY1RneEhEb1N6NmhMOVhqZzVMYXV1RGtpSGcxWWE0bjZINE11TVpwODM2Rzk4QzVTTEpwSmtPVWNDMW5Xb2MxeDk2ZE13REYzLWl5UTR1eGVyVVVkc3ZqdWxpak1lN2N4TzBSdFpwTGpodnRZQWRGem9kRGxfTEtsMEIxTko2NzRYY2VOdm5vSWVUVHN4cGd3ZFFIM2VzZHR4?oc=5",
+  "media": "freshplaza.fr",
+  "date": "2026-11-27T13:55:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4979,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3894,
+   "matieres_premieres_aromatiques": 0.4909,
+   "tendances_gout_odorat": 0.4979,
+   "mouvements_entreprises_ff": 0.3752,
+   "hors_perimetre": 0.3984
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "57a134307057429b",
+  "titre": "Black Friday : 3 outils pour démasquer les fausses promos",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1hNQ2FrRmhJU3lsaWpPcHNsSzN0bFpIYmx0UmNFX08yM01ISVNIZEliNklYcWlGVlMyVVlIa0ZrSjI0UXYxeURGVUp5QzhmcWxBMGt3cUoyR0R3V3JUa3RpMmtnTlRYQTZpRGpVQlFBaS1YR1hSekYyOUZTVTNwcy12NmJNTlZhVF9xTVZReDdRTlRnZkpVY0FBZERyNFRfcVNQMFI1OWNwbzRHTzVkdDR4UQ?oc=5",
+  "media": "60millions-mag.com",
+  "date": "2026-11-26T04:55:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.3981,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3834,
+   "matieres_premieres_aromatiques": 0.3409,
+   "tendances_gout_odorat": 0.3981,
+   "mouvements_entreprises_ff": 0.3826,
+   "hors_perimetre": 0.4754
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

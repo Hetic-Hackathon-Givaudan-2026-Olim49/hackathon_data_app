@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c679530b896b3205",
+  "titre": "Perturbateurs endocriniens, ingrédients controversés : faut-il se méfier de nos cosmétiques ?",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNW9WQWtYd3dZcEdUa05TVWJ1VnVtZDVGakZSWDZ1X1Fxb1hVRUxFcTl2ODdmWDZJVUNZZGpGQmcxbUZqVEJMUWR5OVhjdGljS2gtajVkZ2J1NWZxcTY2ck8tVVZ3ZUgtbldRbFctd2F4Uy1kckJraWRQTnVZUzJ2bF9IclhEWFlWTTVVNl9UOGpNVll1cHpxNUlLOVVQb01TRDlmVnFoNll6M1ZVNHNsTVhXUWVzOWdReTJSMEhKQXlRRFhPSDhqajlfVE5FTVVpY3ZHVTl3?oc=5",
+  "media": "femina.fr",
+  "date": "2026-11-29T17:00:14Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5877,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5708,
+   "matieres_premieres_aromatiques": 0.5877,
+   "tendances_gout_odorat": 0.4374,
+   "mouvements_entreprises_ff": 0.4683,
+   "hors_perimetre": 0.3325
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

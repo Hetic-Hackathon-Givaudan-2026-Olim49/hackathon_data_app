@@ -63,13 +63,15 @@ def replay_opportunities(query: str | None, timespan: str, languages: list[str])
 # Construction (live)
 # ----------------------------------------------------------------------------------------
 def build(query: str | None, timespan: str, languages: list[str], max_articles: int, max_actualites: int) -> None:
-    from veille import match as step4
+    from veille import cluster, match as step4
     from veille.collect import collect
     from veille.filter import get_filter
     from veille.pipeline import _filter_languages, run_on_item, select_diverse
 
     diag = Diagnostic()
     items, errors = collect(query, languages, timespan, max_articles)
+    if not items:  # le jeu figé précédent est conservé
+        raise SystemExit(f"Aucune actualité collectée ({'; '.join(errors) or 'sources vides'}) : démo inchangée.")
     diag.erreurs.extend(errors)
     NEWS_PATH.write_text(json.dumps({
         "_doc": f"Actualités réelles collectées le {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC "
@@ -78,19 +80,38 @@ def build(query: str | None, timespan: str, languages: list[str], max_articles: 
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     log.info("%d actualités figées dans %s", len(items), NEWS_PATH)
 
-    results = get_filter(_filter_languages(languages)).apply(items)
-    ranked = sorted(zip(items, results), key=lambda x: -x[1].score)
-    to_analyze = {i.id for i, _ in select_diverse([x for x in ranked if x[1].retenue], max_actualites)}
+    # Mêmes règles que /opportunities : filtre, regroupement par événement (une analyse par groupe,
+    # sur son article le mieux noté), sélection alternée par famille.
+    filt = get_filter(_filter_languages(languages))
+    vectors = filt.embedder([filt.text_of(i) for i in items]) if items else []
+    results = filt.apply(items, vectors=vectors)
+    ranked = sorted(range(len(items)), key=lambda k: -results[k].score)
+    kept = [k for k in ranked if results[k].retenue]
+    groups = [[kept[j] for j in g] for g in cluster.group_in_memory([items[k] for k in kept],
+                                                                    [vectors[k] for k in kept])]
+    group_of = {g[0]: g for g in groups}
+    leaders = [(items[g[0]], results[g[0]]) for g in groups]
+    to_analyze = {i.id for i, _ in select_diverse(leaders, max_actualites)}
+    log.info("Filtre : %d/%d retenues, %d événements ; analyse de %d.", len(kept), len(items), len(groups),
+             len(to_analyze))
+    # Le dossier ne contient que les actualités de ce jeu (pas de fichier orphelin d'un jeu précédent).
+    for old in ANALYZE_DIR.glob("*.json"):
+        old.unlink()
     done = 0
     reference = step4.load_reference()
     fiches = []
-    for item, filtre in ranked:
+    for k in ranked:
+        item, filtre = items[k], results[k]
         item_diag = Diagnostic()
         response = AnalyzeResponse(mode="demo", actualite=item, filtre=filtre, diagnostic=item_diag)
         if item.id in to_analyze:
             done += 1
             log.info("Analyse (%d/%d) [%s] : %s", done, len(to_analyze), filtre.famille, item.titre[:80])
             analysis, companies, item_fiches = run_on_item(item, filtre, None, reference, item_diag)
+            members = group_of.get(k, [k])
+            if len(members) > 1:  # informatif : n'intervient pas dans l'ordre des fiches
+                groupe = cluster.groupe_of([items[m] for m in members])
+                item_fiches = [f.model_copy(update={"groupe": groupe}) for f in item_fiches]
             response.analyse, response.entreprises, response.fiches = analysis, companies, item_fiches
             fiches.extend(item_fiches)
             diag.json_valides += item_diag.json_valides

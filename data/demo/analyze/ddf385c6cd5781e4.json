@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "ddf385c6cd5781e4",
+  "titre": "Boulangerie Elements : Claire, le goût du pain au levain naturel, encore et toujours",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOEY0clJzRW94ekVFU1liUWZSdU5JNGg2djdIeWNwbUVmU1hUcWd6YzlPUTR6QVJFVE5qOXhCeC1ZRWJJbGo4RVJHNG10Mkt6TUpvOXdtazlQSFNhcVFSa0gtY0JQbmtFT2Uxd3JIbDh1cXoyTG00cVE2dFFWYlZrTmlKZkN1VzVHV3h1RHF2TV9FbS1mS0ZTMVY1SkNSdFJsdG1fb29QWXA?oc=5",
+  "media": "monpetit20e.com",
+  "date": "2026-12-01T07:52:21Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5135,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3791,
+   "matieres_premieres_aromatiques": 0.3663,
+   "tendances_gout_odorat": 0.5135,
+   "mouvements_entreprises_ff": 0.4204,
+   "hors_perimetre": 0.3515
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

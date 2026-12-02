@@ -1,0 +1,77 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "fd39bd08d76f9ce2",
+  "titre": "Cosmétiques non conformes aux normes CGMP-ASEAN : quelles sanctions encourent les entreprises ?",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFhKMHhCQmI1U0E4Vk0xSG9fTzJXeV9DeGtwM1lRNHBaMVp2cTJoeV9VazB3TDRKZFZYbDJrLUR6YzVlQXhuT0tyc1hwdFF2UUJRdzVTVlU5bjhNSkoybHZ4aHBjOExTbmtlOERXbTctTlJWNkVzd2xRVnBqOU5rN3lzS1V3ZFAzaVhobU85RTlGaVNLVHdz?oc=5",
+  "media": "vietnam.vn",
+  "date": "2026-11-30T11:46:01Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.6102,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.6102,
+   "matieres_premieres_aromatiques": 0.5224,
+   "tendances_gout_odorat": 0.4609,
+   "mouvements_entreprises_ff": 0.5535,
+   "hors_perimetre": 0.4271
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "L'article traite des sanctions encourues par les entreprises dont les cosmétiques ne sont pas conformes aux normes CGMP-ASEAN.",
+    "citation": "Cosmétiques non conformes aux normes CGMP-ASEAN : quelles sanctions encourent les entreprises ?",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFhKMHhCQmI1U0E4Vk0xSG9fTzJXeV9DeGtwM1lRNHBaMVp2cTJoeV9VazB3TDRKZFZYbDJrLUR6YzVlQXhuT0tyc1hwdFF2UUJRdzVTVlU5bjhNSkoybHZ4aHBjOExTbmtlOERXbTctTlJWNkVzd2xRVnBqOU5rN3lzS1V3ZFAzaVhobU85RTlGaVNLVHdz?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les fabricants de cosmétiques exportant vers l'ASEAN doivent s'assurer de la conformité aux normes CGMP pour éviter des sanctions.",
+   "chaine_impact": [
+    {
+     "fait": "L'article traite des sanctions encourues par les entreprises dont les cosmétiques ne sont pas conformes aux normes CGMP-ASEAN.",
+     "consequence": "Risque de sanctions pour les produits non conformes aux normes CGMP-ASEAN exportés vers l'ASEAN.",
+     "impact_sensoriel": "Aucun impact direct sur le profil sensoriel, mais risque de non-conformité dans la formulation et la sécurité."
+    }
+   ],
+   "categories_produits": [
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "AE",
+    "IN",
+    "ID",
+    "PH",
+    "TH",
+    "VN"
+   ],
+   "ingredients_notes": [
+    "normes CGMP"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 2,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 2
+  },
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "56e7a1cc6e8ff27f",
+  "titre": "L'Oréal indique n'être \"pas intéressé\" par le rachat de la totalité du suisse Galderma",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWFZaE1SSXFWT2dNSDFhWU12ZVlCb1FnVHVSTUZYbU9GcXMtbmpJMEtlODhvYUljU0hKbkRtSHBUcl9zS0hLd0tpcWtWY2FGckUwdTRfZ2Noa251NG5BOFRsU1I4LXR6TjB2TGtuaGNnZlg4VTJVWW5JU3RtcTJKYXU1d0J0UWsycUxpUHRWcVpRb2xId0o2ZWtRamlHd3NOQmhEcGFQQkYzcU1tTXY0NFNSSnE5ejRPR1RubXRZMmVpRjc4SHZ1amxjZGo?oc=5",
+  "media": "tn.fashionnetwork.com",
+  "date": "2026-12-01T15:57:20Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4165,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4165,
+   "matieres_premieres_aromatiques": 0.3617,
+   "tendances_gout_odorat": 0.3698,
+   "mouvements_entreprises_ff": 0.4114,
+   "hors_perimetre": 0.3277
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

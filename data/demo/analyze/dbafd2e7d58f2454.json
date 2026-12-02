@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "dbafd2e7d58f2454",
+  "titre": "L’Oréal, parce que je le v’eau bien !",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LRXhUcUZTcmVzbERjcU9NM3FoR2FEVHVNTjNoWnltd1ZpS2JCZzhYaG1FNXVHS2I3anNQT3F5aGwzMFItTXU0WXYwdDZRQ1Bma2JGdUJFRExhZEpRRVlVQi1Wb01EbUpiQ2R0VU9KemxkZWU4TmVFRlctbHYyZw?oc=5",
+  "media": "lecourrierdesentreprises.fr",
+  "date": "2026-11-26T10:49:38Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4899,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3888,
+   "matieres_premieres_aromatiques": 0.437,
+   "tendances_gout_odorat": 0.4899,
+   "mouvements_entreprises_ff": 0.462,
+   "hors_perimetre": 0.3971
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

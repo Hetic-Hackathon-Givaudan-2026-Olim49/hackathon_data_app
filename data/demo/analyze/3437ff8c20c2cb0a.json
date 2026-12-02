@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "3437ff8c20c2cb0a",
+  "titre": "PFAS : l’UE se rapproche d’une restriction générale des polluants éternels",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEhfR3hxTDVrQk1uVTBTUFRpOEV4QUdIY21nbkg2LWdHcFlNVjRJYndjLXJyS2FBdVdPOXBETFZMa2JTdTE1Y1pWaEpNR21JZ250ZjR2Z2duamNKUWZmOGdtcDdhMmFTRUlCU05KNzEwNDVCUnFkT2t2cVJ2Z0tzYTZZQXEwRkVyU1NPb3JfMnlzVjlCeGl2MUxOUUtFSXU4bkRqYw?oc=5",
+  "media": "lasantepublique.fr",
+  "date": "2026-11-26T11:50:54Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5466,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5466,
+   "matieres_premieres_aromatiques": 0.3688,
+   "tendances_gout_odorat": 0.4366,
+   "mouvements_entreprises_ff": 0.3954,
+   "hors_perimetre": 0.3439
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

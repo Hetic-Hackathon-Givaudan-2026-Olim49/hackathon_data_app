@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "1a78fda3b1fb8626",
+  "titre": "Pourquoi payer le prix fort ? Cette incontournable machine à café Senseo s’affiche à prix cassé",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcGdFOWhDaGp0RF82VzVBQzRSZU5HYkRVSDRQLXg2Z3NNRHo2aG5tZ1JrMUo3bUMzU0VmWExOYnNYRlllampfUWZLOEZZRm1BLWpISXN4MXR1elFoa1pTemZxWlZxUTUxTDNVM2x6dEJVMFBJbkswWkxNQ0lURWg2eUFfNHVMYXdmY1lyaDBJT1NwU3IxQmtOR21ULWp2TnNXVG8waDVuV3QzVGpBTGJGWlMxQmFnX0NGek9hNDBHSFN6ekpaRmZPNTJxa00zVHVSQU4wX3BJMG52TWRFbGdBWjdwZHVBWG5ramZtdS1vbTQwelgzUnc?oc=5",
+  "media": "20minutes.fr",
+  "date": "2026-11-28T06:12:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4923,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3251,
+   "matieres_premieres_aromatiques": 0.4923,
+   "tendances_gout_odorat": 0.384,
+   "mouvements_entreprises_ff": 0.3774,
+   "hors_perimetre": 0.4271
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

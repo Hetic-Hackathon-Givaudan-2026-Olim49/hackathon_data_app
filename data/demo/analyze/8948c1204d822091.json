@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8948c1204d822091",
+  "titre": "L'Oréal et EssilorLuxottica en négociations pour entrer au capital d'Armani",
+  "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYmU4M2NObzRHWjVUblg1dnpaRkgtOXVrLXdHckxkU0ZTaWwzS3UyMXA4eEF6eUJpNmlzVktwYk9Fcmc3TGkybWI2QzgxXzRvYVp5ajdHYTVwMjF2aER2NkZwS1Z3bWV5WFJ4d1h2LXAyNEt4Z2VXM0Jwd0RBeG1vS0VRSHZIUTUzRzFOQU1kX3hYQnlGaVdfcVh2eUdLeDI0X092cldSU0E0X2hRRkNtdWlzeUtQeW9vSnFxei1nLVdfaUZxUG5qVXpXS1JVQ1k2aURZVDRuaGF0TzBaS05uMFpsTjBzOVRWTkQwMlBaSGhqcGlhbnowYmhYSWZqVDFfNm5wa2Q4RGdsLW9uelBVZF9XeUdXZXJKRzltdnFEMk5EREF4a2c2Z3VXdnMxeElvZmJPdGZCMXUyNENHcVhYRTNfcWwtc21FZ1RGU2JkWTRpb3c?oc=5",
+  "media": "boursedirect.fr",
+  "date": "2026-11-30T07:16:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4968,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4188,
+   "matieres_premieres_aromatiques": 0.4714,
+   "tendances_gout_odorat": 0.4508,
+   "mouvements_entreprises_ff": 0.4968,
+   "hors_perimetre": 0.3811
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

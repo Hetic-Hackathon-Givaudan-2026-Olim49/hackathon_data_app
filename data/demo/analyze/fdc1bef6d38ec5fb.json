@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "fdc1bef6d38ec5fb",
+  "titre": "Black Friday : Nespresso casse le prix de cette machine à café qui passe de 149 à 49 € ce mercredi 25 novembre",
+  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOU2VDekQ1eEF4aG94X0VUX285SnE5Uk5MUHNfVVNRUkNySm16WmhFeTdReWNnZ09HYnh6Nkstdmx6ZnJaY3BtQXZLZjhDSmhQUXFtRlBLZmhDSkt2Yi15djc2aE5qQjREaW5acEdOdE5MZXBnZkFlXzFING1heWowNC1ERkZQWlM0ZnZVOG1CWXIzWjNCSjZycDkzS2FZZkhlRnlpN0FqWHJnWUxEaU1EMmt2a25BYndkb3VBbXk5UHV4ZWRlRE5OLWVmQXBDcDdtTHBkQjdSYkNBRVVMS28zTThTWWlmZWFDNV9nUzZRajBaWm1jWUNLWUJKWVFleUd5Q2tlYWxOY2lTbDBsS3Y5WC0wanZYVEp5NnlWanBQYkNYNWdtVnc?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-25T04:49:01Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4771,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3537,
+   "matieres_premieres_aromatiques": 0.4771,
+   "tendances_gout_odorat": 0.3583,
+   "mouvements_entreprises_ff": 0.399,
+   "hors_perimetre": 0.394
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

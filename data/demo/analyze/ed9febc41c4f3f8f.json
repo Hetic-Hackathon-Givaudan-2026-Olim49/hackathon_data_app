@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "ed9febc41c4f3f8f",
+  "titre": "Noël 2026 : les parfums à offrir à un homme",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1AwY3FFSE5HWjhRMGdXalpfeVh2RzZtN0hyczFZNlJULVVhanFQZVk0SDlubmNNSWtTdjczU1hNYkdGbDdkbkVRLTI5SjBhcWp5bUV6S3NpRGc5Q2dDT0JoVlYtUmdCNUFoRWNjXy1vUThrTEw1REd6cGhDYzlKS1pfZlNTUjRhVUplRjdqSDFsaE9qSS1JVVB2bkExNTFrSDUySUh6SWRoQ3Q2dE9FOHI2ajRKS0FkWlZDSFdtVllpeS1q?oc=5",
+  "media": "magazine-avantages.fr",
+  "date": "2026-11-26T15:59:50Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5829,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5019,
+   "matieres_premieres_aromatiques": 0.4627,
+   "tendances_gout_odorat": 0.5829,
+   "mouvements_entreprises_ff": 0.5747,
+   "hors_perimetre": 0.3626
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

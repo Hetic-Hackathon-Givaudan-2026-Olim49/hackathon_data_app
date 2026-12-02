@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f2ccd4cb0222a367",
+  "titre": "Un distributeur multicomposant pour les soins des mains Pocki",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2Yyam1VcEFSRzFZMDhrTlNORW1ZRXh0NEltRW1Yb0tJQVFsY2ZqSTVJV2gxY0c2OXRGNDhXbHFsekNsYlZqdnc1MTB5djhhaE12aE91Z3FKalVKYkpBLWtidTQ2Z0dQYVhNQkdNU0Q5NTFGUW91YnFxNkFOWE9ydTRmTTlPMkZVU3JubWRJS0ZDSko2aFNMcVlLb1d0LWRZOEE?oc=5",
+  "media": "industries-cosmetiques.fr",
+  "date": "2026-11-25T06:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4933,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4132,
+   "matieres_premieres_aromatiques": 0.3902,
+   "tendances_gout_odorat": 0.4378,
+   "mouvements_entreprises_ff": 0.4933,
+   "hors_perimetre": 0.4163
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

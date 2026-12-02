@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f6aa6a6c134f6c24",
+  "titre": "Black Friday : Cette machine à café Krups à prix détruit cartonne chez Lidl",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2JzM0lFSk9fMGZ0R3dyajBDemFDV21vZmtfNTRPZk1hNmNJM3VHWlBiWHhkdzhLQ3VscXMxdVpkUlNaVzRWTFYzOXNKQzI1THR2UTJMemxva1pOU2ZNZURyZWRQS1JFRGhIcmN3N0U2MmR1TEhUM09vY0U3eUV2OVA3QmhKcjhfd3Q2QTFtMWdEUU5meG1FTUtFajZWTHpuZGpUN1BPUGEzQWFpOEJ4c2FlTHNfZXNLd29EeHdaMA?oc=5",
+  "media": "ladepeche.fr",
+  "date": "2026-11-28T06:15:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4696,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3827,
+   "matieres_premieres_aromatiques": 0.4696,
+   "tendances_gout_odorat": 0.386,
+   "mouvements_entreprises_ff": 0.416,
+   "hors_perimetre": 0.4329
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

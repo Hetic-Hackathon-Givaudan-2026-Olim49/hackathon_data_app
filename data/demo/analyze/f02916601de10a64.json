@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f02916601de10a64",
+  "titre": "Danone rachète les 49 % restants de sa coentreprise de produits laitiers frais en Australie",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLTVpQjUyanplYXJyZkk0NUlFR0c5LTl0eXdsVmxQaFhZLUdnMVRsVUNETUc0cTZLTkxkc0tYYWVHSWtvZ0JocU5VcndTYmR5QXlCSEhOMkh0ZXFGbjZqV3JEYmhzc01SOWxLUERzdWFzdVc2TUtxbmwyTzBZblNxeEF3eHNJTGdTdjBnNnB0OWcyUDhoWXVQdTdkelBnM1F3amFvTnA2N01LQW5RU3RBV2VRYUFKVnFUTl9zWUZkOEFKS05HZHYtUWVjRG90U3dmemhWRGNpNnFNNHVn?oc=5",
+  "media": "ideal-investisseur.fr",
+  "date": "2026-12-01T09:21:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4916,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3641,
+   "matieres_premieres_aromatiques": 0.3841,
+   "tendances_gout_odorat": 0.4108,
+   "mouvements_entreprises_ff": 0.4916,
+   "hors_perimetre": 0.3304
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

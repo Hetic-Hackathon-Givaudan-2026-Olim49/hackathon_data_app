@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "3fad467fa9e2fb5a",
+  "titre": "« Le Smic nous rattrape » : en pleine négociation salariale, les ouvriers de l’usine Lu restent en grève, près de Nantes",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdVl3RHFLWEo4MVdodlllcnN5Nm9iajZzRll6X0hnUGNkNFQwWjZXX0tUYUZjajBpRXRzWlo3RXkzRHZXaW8zSkdqYWpjY25GTnZmcUNFQmxWQmhNVDhwc0ZTdUFuOGNib3A5akpDYmt4NTNwcDBJTkEwTDhHclRCTzZCdnoweUJMbzl2WHVaZi1VYW95TUdxRDg5XzZkVWVndHNHaERBeDIwd2pkNWhTQ1JiYXA4Rjc0a3ExdWhZMDdJZjd4dnNHSE9GU1VMckZxN1dFZ3RReTBZYlk0SFNCZXBHTEJxMVMzNTJfc01aNlE5V1RqOFRIS2VYUk1wODhJbnJIaWtTTWY2YUFaNTJOc1hxZFAxQWdPaHNOLTdmQmNXVFU5OFVYRA?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-25T18:20:22Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.3913,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3128,
+   "matieres_premieres_aromatiques": 0.3568,
+   "tendances_gout_odorat": 0.3494,
+   "mouvements_entreprises_ff": 0.3913,
+   "hors_perimetre": 0.4135
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

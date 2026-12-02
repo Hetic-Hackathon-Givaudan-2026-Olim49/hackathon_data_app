@@ -1,1537 +1,1221 @@
 {
  "mode": "demo",
+ "profil_id": null,
  "requete": null,
  "periode": "7d",
  "langues": [
   "french"
  ],
- "genere_le": "2026-11-12T13:45:59.910689Z",
- "nb_collectees": 58,
- "nb_retenues": 31,
+ "genere_le": "2026-12-02T01:32:06.365270Z",
+ "nb_collectees": 116,
+ "nb_retenues": 46,
  "fiches": [
   {
-   "id": "ecc8beec68edafd0--unilever",
+   "id": "d445eb891a87c4fb--lvmh-parfums-et-cosmetiques",
    "signal": {
-    "titre": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-    "media": "agro-media.fr",
-    "date": "2026-11-09T11:31:50Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
    },
    "famille": "tendances_gout_odorat",
-   "score_filtre": 0.6535,
-   "ce_que_ca_implique": "Les clients doivent anticiper des changements de formulation pour répondre aux attentes en matière de goût et de performance.",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
    "faits": [
     {
-     "enonce": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "citation": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "consequence": "Besoin de réévaluer les formulations pour s'adapter aux nouvelles tendances sensorielles.",
-     "impact_sensoriel": "Possibilité de nouveaux profils de goût et d'arômes plus naturels ou innovants."
-    }
-   ],
-   "entreprise": {
-    "nom": "Unilever",
-    "raison": "Catégories communes : Glaces et desserts (33 produits sur 200 échantillonnés), Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Soins du visage et du corps, maquillage (6 produits sur 200 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/unilever",
-    "categories": [
-     "glaces_desserts",
-     "boissons_sans_alcool",
-     "soins_visage_corps"
-    ],
-    "pays": [],
-    "score": 3.705
-   },
-   "opportunite": {
-    "entreprise": "Unilever",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Unilever pourrait réévaluer ses formulations de glaces et de boissons sans alcool pour intégrer des arômes innovants tout en maintenant la performance industrielle.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme de glaces et de boissons sans alcool qui pourraient bénéficier d'une réinvention aromatique ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme de glaces et de boissons sans alcool qui pourraient bénéficier d'une réinvention aromatique ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "agro-media.fr — Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/unilever"
-    }
-   ]
-  },
-  {
-   "id": "ecc8beec68edafd0--andros",
-   "signal": {
-    "titre": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-    "media": "agro-media.fr",
-    "date": "2026-11-09T11:31:50Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-   },
-   "famille": "tendances_gout_odorat",
-   "score_filtre": 0.6535,
-   "ce_que_ca_implique": "Les clients doivent anticiper des changements de formulation pour répondre aux attentes en matière de goût et de performance.",
-   "faits": [
-    {
-     "enonce": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "citation": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "consequence": "Besoin de réévaluer les formulations pour s'adapter aux nouvelles tendances sensorielles.",
-     "impact_sensoriel": "Possibilité de nouveaux profils de goût et d'arômes plus naturels ou innovants."
-    }
-   ],
-   "entreprise": {
-    "nom": "Andros",
-    "raison": "Catégories communes : Glaces et desserts (54 produits sur 100 échantillonnés), Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/andros",
-    "categories": [
-     "glaces_desserts",
-     "boissons_sans_alcool"
-    ],
-    "pays": [],
-    "score": 3.042
-   },
-   "opportunite": {
-    "entreprise": "Andros",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Andros pourrait explorer des alternatives aux arômes traditionnels pour ses glaces et boissons sans alcool, en alignant ses produits avec les tendances sensorielles actuelles.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme de glaces et de boissons sans alcool qui pourraient être réformulés pour intégrer des arômes plus naturels ou innovants ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme de glaces et de boissons sans alcool qui pourraient être réformulés pour intégrer des arômes plus naturels ou innovants ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "agro-media.fr — Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Andros (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/andros"
-    }
-   ]
-  },
-  {
-   "id": "ecc8beec68edafd0--coty",
-   "signal": {
-    "titre": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-    "media": "agro-media.fr",
-    "date": "2026-11-09T11:31:50Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-   },
-   "famille": "tendances_gout_odorat",
-   "score_filtre": 0.6535,
-   "ce_que_ca_implique": "Les clients doivent anticiper des changements de formulation pour répondre aux attentes en matière de goût et de performance.",
-   "faits": [
-    {
-     "enonce": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "citation": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "consequence": "Besoin de réévaluer les formulations pour s'adapter aux nouvelles tendances sensorielles.",
-     "impact_sensoriel": "Possibilité de nouveaux profils de goût et d'arômes plus naturels ou innovants."
-    }
-   ],
-   "entreprise": {
-    "nom": "Coty",
-    "raison": "Catégories communes : Soins du visage et du corps, maquillage (23 produits sur 48 échantillonnés), Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openbeautyfacts.org/brand/coty",
-    "categories": [
-     "soins_visage_corps",
-     "parfumerie_fine"
-    ],
-    "pays": [],
-    "score": 2.926
-   },
-   "opportunite": {
-    "entreprise": "Coty",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Fragrance & Beauty",
-    "hypothese": "Coty pourrait réévaluer ses parfums et cosmétiques pour intégrer des notes aromatiques plus naturelles ou innovantes, tout en maintenant la performance sensorielle.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient bénéficier d'une réinvention aromatique ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient bénéficier d'une réinvention aromatique ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "agro-media.fr — Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Coty (Open Food/Beauty Facts)",
-     "url": "https://world.openbeautyfacts.org/brand/coty"
-    }
-   ]
-  },
-  {
-   "id": "ecc8beec68edafd0--lvmh-parfums-et-cosmetiques",
-   "signal": {
-    "titre": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-    "media": "agro-media.fr",
-    "date": "2026-11-09T11:31:50Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-   },
-   "famille": "tendances_gout_odorat",
-   "score_filtre": 0.6535,
-   "ce_que_ca_implique": "Les clients doivent anticiper des changements de formulation pour répondre aux attentes en matière de goût et de performance.",
-   "faits": [
-    {
-     "enonce": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "citation": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "consequence": "Besoin de réévaluer les formulations pour s'adapter aux nouvelles tendances sensorielles.",
-     "impact_sensoriel": "Possibilité de nouveaux profils de goût et d'arômes plus naturels ou innovants."
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
     }
    ],
    "entreprise": {
     "nom": "LVMH (parfums et cosmétiques)",
-    "raison": "Catégories communes : Soins du visage et du corps, maquillage (9 produits sur 60 échantillonnés), Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
     "source": "https://world.openbeautyfacts.org/brand/dior",
     "categories": [
-     "soins_visage_corps",
      "parfumerie_fine"
     ],
     "pays": [],
-    "score": 2.8
+    "score": 1.688
    },
    "opportunite": {
     "entreprise": "LVMH (parfums et cosmétiques)",
     "type_opportunite": "reformulation",
     "division_givaudan": "Fragrance & Beauty",
-    "hypothese": "LVMH pourrait explorer des alternatives aux arômes traditionnels pour ses parfums et cosmétiques, en alignant ses produits avec les tendances sensorielles actuelles.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient être réformulés pour intégrer des arômes plus naturels ou innovants ?",
+    "hypothese": "LVMH pourrait devoir rééquilibrer les notes olfactivées de ses parfums pour compenser l'absence d'alcool dans les formulations adaptées aux sprays.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment l'absence d'alcool dans les formulations de sprays influence-t-elle vos stratégies olfactivées ?",
     "faits_utilises": [
      0
     ],
     "confiance": "moyen"
    },
-   "question_a_poser": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient être réformulés pour intégrer des arômes plus naturels ou innovants ?",
+   "question_a_poser": "Comment l'absence d'alcool dans les formulations de sprays influence-t-elle vos stratégies olfactivées ?",
    "confiance": "moyen",
    "sources": [
     {
      "type": "article",
-     "libelle": "agro-media.fr — Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
     },
     {
      "type": "base_entreprises",
      "libelle": "Référence LVMH (parfums et cosmétiques) (Open Food/Beauty Facts)",
      "url": "https://world.openbeautyfacts.org/brand/dior"
     }
-   ]
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
   },
   {
-   "id": "ecc8beec68edafd0--chanel",
+   "id": "d445eb891a87c4fb--puig",
    "signal": {
-    "titre": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-    "media": "agro-media.fr",
-    "date": "2026-11-09T11:31:50Z",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
    },
    "famille": "tendances_gout_odorat",
-   "score_filtre": 0.6535,
-   "ce_que_ca_implique": "Les clients doivent anticiper des changements de formulation pour répondre aux attentes en matière de goût et de performance.",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
    "faits": [
     {
-     "enonce": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "citation": "Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "L'article aborde les alternatives aux arômes alimentaires pour réinventer le goût tout en maintenant la performance industrielle.",
-     "consequence": "Besoin de réévaluer les formulations pour s'adapter aux nouvelles tendances sensorielles.",
-     "impact_sensoriel": "Possibilité de nouveaux profils de goût et d'arômes plus naturels ou innovants."
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
     }
    ],
    "entreprise": {
-    "nom": "Chanel",
-    "raison": "Catégories communes : Soins du visage et du corps, maquillage (5 produits sur 26 échantillonnés), Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openbeautyfacts.org/brand/chanel",
+    "nom": "Puig",
+    "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/puig",
     "categories": [
-     "soins_visage_corps",
      "parfumerie_fine"
     ],
     "pays": [],
-    "score": 2.739
+    "score": 1.661
    },
    "opportunite": {
-    "entreprise": "Chanel",
+    "entreprise": "Puig",
     "type_opportunite": "reformulation",
     "division_givaudan": "Fragrance & Beauty",
-    "hypothese": "Chanel pourrait réévaluer ses parfums et cosmétiques pour intégrer des notes aromatiques plus naturelles ou innovantes, tout en maintenant la performance sensorielle.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient bénéficier d'une réinvention aromatique ?",
+    "hypothese": "Puig pourrait avoir besoin de modifier la diffusion olfactive de ses parfums pour s'adapter aux technologies de sprays sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
     "faits_utilises": [
      0
     ],
     "confiance": "moyen"
    },
-   "question_a_poser": "Quels sont les produits de votre gamme de parfumerie et de soins qui pourraient bénéficier d'une réinvention aromatique ?",
+   "question_a_poser": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
    "confiance": "moyen",
    "sources": [
     {
      "type": "article",
-     "libelle": "agro-media.fr — Arômes alimentaires : Quelles alternatives pour réinventer le goût sans sacrifier la performance industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZabW1hSGRGZFpXblB5TWNOakcxa3JLMHBjVnd2MFRfbDctcUllZDJMejBJVXp1RTctSlBzdDZ6bkNRZDlNMFVBMlk5akVnaDg3ODBjOU1rUHZ6Mkl6UGp6eGlPaGFaTk5VdU9OMDVPNk40bGRBY3lNaE94NFY0cFRIZ1ZxTGd4VGdIb01zbWlENVA3a1Bta3NsWERLWlNoMzlyNWpBeVhreWp4QXNHOUJkU3c3VGtha2hfeFROelR4c1QxZG82RkxqQmlqXzg0dzdkRFlRRUZCdGd1bVcyVS1TbERhNmc?oc=5"
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Puig (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/puig"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--chanel",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Chanel",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/chanel",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.63
+   },
+   "opportunite": {
+    "entreprise": "Chanel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Chanel pourrait devoir ajuster la tenue olfactive de ses parfums pour s'adapter aux formulations sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment la transition vers des formulations sans alcool affecte-t-elle la tenue de vos parfums ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment la transition vers des formulations sans alcool affecte-t-elle la tenue de vos parfums ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
     },
     {
      "type": "base_entreprises",
      "libelle": "Référence Chanel (Open Food/Beauty Facts)",
      "url": "https://world.openbeautyfacts.org/brand/chanel"
     }
-   ]
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
   },
   {
-   "id": "b7d3feb5a1b94598--unilever",
+   "id": "d445eb891a87c4fb--coty",
    "signal": {
-    "titre": "Le café de spécialité, nouvel or noir",
-    "media": "lesechos.fr",
-    "date": "2026-11-06T08:00:39Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
    },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6011,
-   "ce_que_ca_implique": "Le café de spécialité devient une matière première clé pour les produits aromatisés et les boissons, poussant les clients à revoir leurs formulations.",
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
    "faits": [
     {
-     "enonce": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "citation": "Le café de spécialité, nouvel or noir",
-     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "consequence": "Augmentation de la demande pour des produits aromatisés à base de café de spécialité.",
-     "impact_sensoriel": "Renforce le profil aromatique et la complexité des boissons et desserts."
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
     }
    ],
    "entreprise": {
-    "nom": "Unilever",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Glaces et desserts (33 produits sur 200 échantillonnés), Café et thé (9 produits sur 200 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/unilever",
+    "nom": "Coty",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
     "categories": [
-     "boissons_sans_alcool",
-     "glaces_desserts",
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.588
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait avoir besoin de rééquilibrer les notes olfactivées de ses parfums pour compenser l'absence d'alcool dans les sprays.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels ajustements olfactivés pourriez-vous envisager pour vos parfums sans alcool ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels ajustements olfactivés pourriez-vous envisager pour vos parfums sans alcool ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--natura-co",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.525
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait devoir modifier la diffusion olfactive de ses parfums pour s'adapter aux technologies de sprays sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9bec189c40ee067f--lavazza",
+   "signal": {
+    "titre": "De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+    "media": "leparisien.fr",
+    "date": "2026-11-27T06:30:00Z",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.6012,
+   "ce_que_ca_implique": "La stratégie de De’Longhi pour vendre ses machines à café premium pourrait influencer la demande pour des arômes associés à la caféiculture.",
+   "faits": [
+    {
+     "enonce": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "citation": "De’Longhi veut se débarrasser de ses stocks ?",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "enonce": "Les trois machines à café premium de De’Longhi atteignent des prix rarement vus.",
+     "citation": "Les 3 machines à café premium atteignent des prix rarement vus",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "consequence": "Augmentation de la disponibilité de machines à café premium sur le marché.",
+     "impact_sensoriel": "Aucun impact direct sur les arômes, mais potentiel lien avec des produits caféinés ou associés à la caféiculture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lavazza",
+    "raison": "Catégories communes : Café et thé (52 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/lavazza",
+    "categories": [
      "cafe_the"
     ],
     "pays": [],
-    "score": 3.718
+    "score": 1.933
    },
    "opportunite": {
-    "entreprise": "Unilever",
-    "type_opportunite": "lancement",
+    "entreprise": "Lavazza",
+    "type_opportunite": "expansion_geographique",
     "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Unilever pourrait lancer des produits aromatisés à base de café de spécialité pour répondre à la demande croissante.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de boissons et desserts ?",
+    "hypothese": "Lavazza pourrait profiter de la disponibilité accrue de machines à café premium pour exporter davantage de ses arômes de café vers des marchés où la consommation de café est en croissance.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
     "faits_utilises": [
-     0
+     0,
+     1
     ],
     "confiance": "moyen"
    },
-   "question_a_poser": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de boissons et desserts ?",
+   "question_a_poser": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
    "confiance": "moyen",
    "sources": [
     {
      "type": "article",
-     "libelle": "lesechos.fr — Le café de spécialité, nouvel or noir",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+     "libelle": "leparisien.fr — De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
     },
     {
      "type": "base_entreprises",
-     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/unilever"
+     "libelle": "Référence Lavazza (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lavazza"
     }
-   ]
+   ],
+   "groupe": null
   },
   {
-   "id": "b7d3feb5a1b94598--andros",
+   "id": "9bec189c40ee067f--jde-peet-s",
    "signal": {
-    "titre": "Le café de spécialité, nouvel or noir",
-    "media": "lesechos.fr",
-    "date": "2026-11-06T08:00:39Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+    "titre": "De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+    "media": "leparisien.fr",
+    "date": "2026-11-27T06:30:00Z",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
    },
    "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6011,
-   "ce_que_ca_implique": "Le café de spécialité devient une matière première clé pour les produits aromatisés et les boissons, poussant les clients à revoir leurs formulations.",
+   "score_filtre": 0.6012,
+   "ce_que_ca_implique": "La stratégie de De’Longhi pour vendre ses machines à café premium pourrait influencer la demande pour des arômes associés à la caféiculture.",
    "faits": [
     {
-     "enonce": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "citation": "Le café de spécialité, nouvel or noir",
-     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+     "enonce": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "citation": "De’Longhi veut se débarrasser de ses stocks ?",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "enonce": "Les trois machines à café premium de De’Longhi atteignent des prix rarement vus.",
+     "citation": "Les 3 machines à café premium atteignent des prix rarement vus",
+     "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "consequence": "Augmentation de la demande pour des produits aromatisés à base de café de spécialité.",
-     "impact_sensoriel": "Renforce le profil aromatique et la complexité des boissons et desserts."
+     "fait": "De’Longhi souhaite se débarrasser de ses stocks.",
+     "consequence": "Augmentation de la disponibilité de machines à café premium sur le marché.",
+     "impact_sensoriel": "Aucun impact direct sur les arômes, mais potentiel lien avec des produits caféinés ou associés à la caféiculture."
     }
    ],
    "entreprise": {
-    "nom": "Andros",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés), Glaces et desserts (54 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/andros",
+    "nom": "JDE Peet's",
+    "raison": "Catégories communes : Café et thé (46 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/jacobs",
     "categories": [
-     "boissons_sans_alcool",
-     "glaces_desserts"
-    ],
-    "pays": [],
-    "score": 3.042
-   },
-   "opportunite": {
-    "entreprise": "Andros",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Andros pourrait lancer des boissons et desserts aromatisés à base de café de spécialité pour s'aligner sur la tendance.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets pour intégrer le café de spécialité dans vos gammes de boissons et desserts ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets pour intégrer le café de spécialité dans vos gammes de boissons et desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "lesechos.fr — Le café de spécialité, nouvel or noir",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Andros (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/andros"
-    }
-   ]
-  },
-  {
-   "id": "b7d3feb5a1b94598--nestle",
-   "signal": {
-    "titre": "Le café de spécialité, nouvel or noir",
-    "media": "lesechos.fr",
-    "date": "2026-11-06T08:00:39Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6011,
-   "ce_que_ca_implique": "Le café de spécialité devient une matière première clé pour les produits aromatisés et les boissons, poussant les clients à revoir leurs formulations.",
-   "faits": [
-    {
-     "enonce": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "citation": "Le café de spécialité, nouvel or noir",
-     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "consequence": "Augmentation de la demande pour des produits aromatisés à base de café de spécialité.",
-     "impact_sensoriel": "Renforce le profil aromatique et la complexité des boissons et desserts."
-    }
-   ],
-   "entreprise": {
-    "nom": "Nestlé",
-    "raison": "Catégories communes : Glaces et desserts (26 produits sur 105 échantillonnés), Café et thé (7 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/nestle",
-    "categories": [
-     "glaces_desserts",
      "cafe_the"
     ],
     "pays": [],
-    "score": 2.764
+    "score": 1.883
    },
    "opportunite": {
-    "entreprise": "Nestlé",
-    "type_opportunite": "lancement",
+    "entreprise": "JDE Peet's",
+    "type_opportunite": "expansion_geographique",
     "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Nestlé pourrait lancer des produits à base de café de spécialité pour renforcer la complexité aromatique de ses boissons et desserts.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de glaces et boissons ?",
+    "hypothese": "JDE Peet's pourrait exploiter la hausse de la demande pour des machines à café premium pour renforcer sa présence dans des marchés où la consommation de café est en expansion.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels marchés émergents pourriez-vous cibler pour vos arômes de café, et comment évolue votre demande en ce moment ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "leparisien.fr — De’Longhi veut se débarrasser de ses stocks ? Les 3 machines à café premium atteignent des prix rarement vus",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPS2hhLU03a3VkVHE5RUhfQmRZdUtXZmpuT2JsNHJZS2NXN0VoY1ZLX2Foa3FDUHplS0U0X0RSOW1mc21jcGpoRGVGek5oOENtX0tWZmxrTExsMW9MeGU5Xy1vSTREZ2tEc1lMR0NMYTdXUTFuNW0zaWR1aTFWcDZ6eTJaWnowWGlkYzBheXFuS25qYjFhbWdyNGs0eVBwZFA5OGhsRkE1Zzl6Q0dLazVGVVZIeWQ4MENyNUx3X3NoTDZGRDlmLVNaUjBOeVBmYnYtOG0wQlJnQTlwNXozSHo0dmNOci1oNzg4b1RJMGxYM2VCY2hOV0dHLXRONEo3bUZvLUgtejBxT3kyRkJjeXo3QzgtOGpyeWdfYlR3aktOYmJBdVFadXNCaEU0Vl9mMmRYLUxiUXRNQ1RvNWVI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence JDE Peet's (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/jacobs"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--lvmh-parfums-et-cosmetiques",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "LVMH (parfums et cosmétiques)",
+    "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/dior",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.688
+   },
+   "opportunite": {
+    "entreprise": "LVMH (parfums et cosmétiques)",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "LVMH pourrait devoir ajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
     "faits_utilises": [
      0
     ],
     "confiance": "moyen"
    },
-   "question_a_poser": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de glaces et boissons ?",
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
    "confiance": "moyen",
    "sources": [
     {
      "type": "article",
-     "libelle": "lesechos.fr — Le café de spécialité, nouvel or noir",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
     },
     {
      "type": "base_entreprises",
-     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/nestle"
+     "libelle": "Référence LVMH (parfums et cosmétiques) (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/dior"
     }
-   ]
+   ],
+   "groupe": null
   },
   {
-   "id": "b7d3feb5a1b94598--danone",
+   "id": "183c5c1384b43eb8--puig",
    "signal": {
-    "titre": "Le café de spécialité, nouvel or noir",
-    "media": "lesechos.fr",
-    "date": "2026-11-06T08:00:39Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
    },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6011,
-   "ce_que_ca_implique": "Le café de spécialité devient une matière première clé pour les produits aromatisés et les boissons, poussant les clients à revoir leurs formulations.",
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
    "faits": [
     {
-     "enonce": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "citation": "Le café de spécialité, nouvel or noir",
-     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "consequence": "Augmentation de la demande pour des produits aromatisés à base de café de spécialité.",
-     "impact_sensoriel": "Renforce le profil aromatique et la complexité des boissons et desserts."
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Puig",
+    "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/puig",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.661
+   },
+   "opportunite": {
+    "entreprise": "Puig",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Puig pourrait devoir réajuster les formulations de ses parfums féminins pour suivre les tendances olfactives 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Puig (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/puig"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--chanel",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Chanel",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/chanel",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.63
+   },
+   "opportunite": {
+    "entreprise": "Chanel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Chanel pourrait devoir réajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Chanel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/chanel"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--coty",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.588
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait devoir réajuster les formulations de ses parfums féminins pour suivre les tendances olfactives 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--natura-co",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.525
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait devoir réajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--coty",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 48 échantillonnés), Parfumerie fine (6 produits sur 48 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "hygiene_capillaire",
+     "parfumerie_fine"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 3.132
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait devoir reformuler certains de ses produits hygiène ou parfumerie fine en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--natura-co",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (7 produits sur 100 échantillonnés), Parfumerie fine (3 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "hygiene_capillaire",
+     "parfumerie_fine"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 3.083
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait être amenée à modifier la formulation de certains produits hygiène ou parfumerie fine en Espagne en cas d'interdiction des arômes.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--henkel",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Henkel",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (37 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/henkel",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.308
+   },
+   "opportunite": {
+    "entreprise": "Henkel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Henkel pourrait devoir ajuster la formulation de certains produits hygiène en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Henkel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/henkel"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--colgate-palmolive",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Colgate-Palmolive",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (29 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/colgate",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.242
+   },
+   "opportunite": {
+    "entreprise": "Colgate-Palmolive",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Colgate-Palmolive pourrait être amenée à reformuler certains produits hygiène en Espagne en cas d'interdiction des arômes.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Colgate-Palmolive (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/colgate"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--l-oreal",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "L'Oréal",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (19 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/l-oreal",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.158
+   },
+   "opportunite": {
+    "entreprise": "L'Oréal",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "L'Oréal pourrait devoir ajuster la formulation de certains produits hygiène en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence L'Oréal (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/l-oreal"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "35dc529e8d4451f8--danone",
+   "signal": {
+    "titre": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+    "media": "usinenouvelle.com",
+    "date": "2026-11-28T13:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5766,
+   "ce_que_ca_implique": "Sitpa s'oriente vers des produits pour « grands bébés », ce qui pourrait influencer la demande en aliments pour enfants.",
+   "faits": [
+    {
+     "enonce": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "citation": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "consequence": "Redistribution des ressources et de la capacité de production vers les segments de « grands bébés ».",
+     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible adaptation des formulations pour répondre aux besoins nutritionnels spécifiques."
     }
    ],
    "entreprise": {
     "nom": "Danone",
-    "raison": "Catégories communes : Glaces et desserts (88 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT.",
     "source": "https://world.openfoodfacts.org/brand/danone",
     "categories": [
-     "glaces_desserts"
-    ],
-    "pays": [],
-    "score": 2.233
-   },
-   "opportunite": {
-    "entreprise": "Danone",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Danone pourrait lancer des desserts aromatisés à base de café de spécialité pour s'adapter à la demande croissante.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets pour intégrer le café de spécialité dans vos gammes de desserts ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets pour intégrer le café de spécialité dans vos gammes de desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "lesechos.fr — Le café de spécialité, nouvel or noir",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Danone (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/danone"
-    }
-   ]
-  },
-  {
-   "id": "b7d3feb5a1b94598--general-mills",
-   "signal": {
-    "titre": "Le café de spécialité, nouvel or noir",
-    "media": "lesechos.fr",
-    "date": "2026-11-06T08:00:39Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6011,
-   "ce_que_ca_implique": "Le café de spécialité devient une matière première clé pour les produits aromatisés et les boissons, poussant les clients à revoir leurs formulations.",
-   "faits": [
-    {
-     "enonce": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "citation": "Le café de spécialité, nouvel or noir",
-     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Le café de spécialité est désormais considéré comme un nouveau trésor.",
-     "consequence": "Augmentation de la demande pour des produits aromatisés à base de café de spécialité.",
-     "impact_sensoriel": "Renforce le profil aromatique et la complexité des boissons et desserts."
-    }
-   ],
-   "entreprise": {
-    "nom": "General Mills",
-    "raison": "Catégories communes : Glaces et desserts (81 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/general-mills",
-    "categories": [
-     "glaces_desserts"
-    ],
-    "pays": [],
-    "score": 2.175
-   },
-   "opportunite": {
-    "entreprise": "General Mills",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "General Mills pourrait lancer des produits à base de café de spécialité pour répondre à la tendance des boissons et desserts aromatisés.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de desserts ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets pour intégrer le café de spécialité dans vos formulations de desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "lesechos.fr — Le café de spécialité, nouvel or noir",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtISVlPRTVRTkVvczNwNEhWX1hvTTlzZEExSzZRNXU4WHJ0VVhJWWxsQlRFUWo5dnZBTHZQelBlZWpPbU9JNnp2Z1JIMEk4VjJrZHdzUWJ2YjdueXNzbUhJZ3VSajZlRGkwOGYxRWtXdjFaaS1xSTRka2NSckdWcHB2UzFIQWdmTHN4SlYwNW9KOW83MWk4WQ?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence General Mills (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/general-mills"
-    }
-   ]
-  },
-  {
-   "id": "7c6495ad7a2aca78--nestle",
-   "signal": {
-    "titre": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-    "media": "capital.fr",
-    "date": "2026-11-07T11:39:01Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6007,
-   "ce_que_ca_implique": "Les hausses du café et du chocolat pourraient pousser les clients à chercher des alternatives ou à réduire les coûts de formulation.",
-   "faits": [
-    {
-     "enonce": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "citation": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "consequence": "Pression sur les coûts de formulation pour les produits contenant ces matières premières.",
-     "impact_sensoriel": "Risque de modification du profil aromatique ou de texture si des substituts sont utilisés."
-    }
-   ],
-   "entreprise": {
-    "nom": "Nestlé",
-    "raison": "Catégories communes : Café et thé (7 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/nestle",
-    "categories": [
-     "cafe_the",
-     "confiserie_chocolat"
-    ],
-    "pays": [],
-    "score": 2.692
-   },
-   "opportunite": {
-    "entreprise": "Nestlé",
-    "type_opportunite": "substitution_ingredient",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Nestlé pourrait être amenée à substituer une partie de son café ou de son chocolat pour réduire les coûts de formulation.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont les produits de votre gamme contenant du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme contenant du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "capital.fr — Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/nestle"
-    }
-   ]
-  },
-  {
-   "id": "7c6495ad7a2aca78--unilever",
-   "signal": {
-    "titre": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-    "media": "capital.fr",
-    "date": "2026-11-07T11:39:01Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6007,
-   "ce_que_ca_implique": "Les hausses du café et du chocolat pourraient pousser les clients à chercher des alternatives ou à réduire les coûts de formulation.",
-   "faits": [
-    {
-     "enonce": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "citation": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "consequence": "Pression sur les coûts de formulation pour les produits contenant ces matières premières.",
-     "impact_sensoriel": "Risque de modification du profil aromatique ou de texture si des substituts sont utilisés."
-    }
-   ],
-   "entreprise": {
-    "nom": "Unilever",
-    "raison": "Catégories communes : Café et thé (9 produits sur 200 échantillonnés), Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/unilever",
-    "categories": [
-     "cafe_the",
-     "boissons_sans_alcool"
-    ],
-    "pays": [],
-    "score": 2.568
-   },
-   "opportunite": {
-    "entreprise": "Unilever",
-    "type_opportunite": "substitution_ingredient",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Unilever pourrait chercher des alternatives au café ou au chocolat pour atténuer l'impact des hausses de coûts.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur exposition aux hausses ? ",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur exposition aux hausses ? ",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "capital.fr — Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/unilever"
-    }
-   ]
-  },
-  {
-   "id": "7c6495ad7a2aca78--monster-beverage",
-   "signal": {
-    "titre": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-    "media": "capital.fr",
-    "date": "2026-11-07T11:39:01Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6007,
-   "ce_que_ca_implique": "Les hausses du café et du chocolat pourraient pousser les clients à chercher des alternatives ou à réduire les coûts de formulation.",
-   "faits": [
-    {
-     "enonce": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "citation": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "consequence": "Pression sur les coûts de formulation pour les produits contenant ces matières premières.",
-     "impact_sensoriel": "Risque de modification du profil aromatique ou de texture si des substituts sont utilisés."
-    }
-   ],
-   "entreprise": {
-    "nom": "Monster Beverage",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/monster-energy",
-    "categories": [
-     "boissons_sans_alcool"
-    ],
-    "pays": [],
-    "score": 2.117
-   },
-   "opportunite": {
-    "entreprise": "Monster Beverage",
-    "type_opportunite": "substitution_ingredient",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Monster Beverage pourrait être amenée à substituer une partie de son café ou de son chocolat pour réduire les coûts de formulation.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "capital.fr — Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Monster Beverage (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/monster-energy"
-    }
-   ]
-  },
-  {
-   "id": "7c6495ad7a2aca78--lindt-sprungli",
-   "signal": {
-    "titre": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-    "media": "capital.fr",
-    "date": "2026-11-07T11:39:01Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6007,
-   "ce_que_ca_implique": "Les hausses du café et du chocolat pourraient pousser les clients à chercher des alternatives ou à réduire les coûts de formulation.",
-   "faits": [
-    {
-     "enonce": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "citation": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "consequence": "Pression sur les coûts de formulation pour les produits contenant ces matières premières.",
-     "impact_sensoriel": "Risque de modification du profil aromatique ou de texture si des substituts sont utilisés."
-    }
-   ],
-   "entreprise": {
-    "nom": "Lindt & Sprüngli",
-    "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/lindt",
-    "categories": [
-     "confiserie_chocolat"
-    ],
-    "pays": [],
-    "score": 2.1
-   },
-   "opportunite": {
-    "entreprise": "Lindt & Sprüngli",
-    "type_opportunite": "substitution_ingredient",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Lindt & Sprüngli pourrait être amenée à substituer une partie de son café ou de son chocolat pour atténuer l'impact des hausses de coûts.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur exposition aux hausses ? ",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur exposition aux hausses ? ",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "capital.fr — Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Lindt & Sprüngli (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/lindt"
-    }
-   ]
-  },
-  {
-   "id": "7c6495ad7a2aca78--the-coca-cola-company",
-   "signal": {
-    "titre": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-    "media": "capital.fr",
-    "date": "2026-11-07T11:39:01Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-   },
-   "famille": "matieres_premieres_aromatiques",
-   "score_filtre": 0.6007,
-   "ce_que_ca_implique": "Les hausses du café et du chocolat pourraient pousser les clients à chercher des alternatives ou à réduire les coûts de formulation.",
-   "faits": [
-    {
-     "enonce": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "citation": "Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Thierry Cotillard alerte sur des hausses «délirantes» de café et de chocolat.",
-     "consequence": "Pression sur les coûts de formulation pour les produits contenant ces matières premières.",
-     "impact_sensoriel": "Risque de modification du profil aromatique ou de texture si des substituts sont utilisés."
-    }
-   ],
-   "entreprise": {
-    "nom": "The Coca-Cola Company",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
-    "source": "https://world.openfoodfacts.org/brand/coca-cola",
-    "categories": [
-     "boissons_sans_alcool"
-    ],
-    "pays": [],
-    "score": 1.983
-   },
-   "opportunite": {
-    "entreprise": "The Coca-Cola Company",
-    "type_opportunite": "substitution_ingredient",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "The Coca-Cola Company pourrait être amenée à substituer une partie de son café ou de son chocolat pour réduire les coûts de formulation.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre gamme contiennent du café ou du chocolat, et comment évaluez-vous leur vulnérabilité aux hausses ? ",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "capital.fr — Café, chocolat, des hausses «délirantes» réclamées sur vos courses, alerte Thierry Cotillard, patron d’Intermarché",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRaYVpRSFNHb2F2Q25fWVhKWWZ6amJNaDF5M0Z4aE1veWFKNjd5c1FDa1lHbVJGV1NmMVNVVHJWWTJZOFY5WWhUSnVoR3dlWFlHbEhCLXNwMEtQdGdYT1hjOFZRVTNtMDhGNW5LVzVCdDhQVllZZ1ZrQ0NISmhrS2gwMWZrVnlBYnF4QnJXcTdpVTNpd3ktSkVENkRHaHVvSzZDVmdNZE1tYU1YZDJSWERndm9TQnNsZHV5RlVYMGJGdXFyY2ljdFRVeEhmUEpYb3IzdWl4Z1ZVV2k2?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence The Coca-Cola Company (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/coca-cola"
-    }
-   ]
-  },
-  {
-   "id": "e33c998eb217a600--andros",
-   "signal": {
-    "titre": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-    "media": "newsdeconso.fr",
-    "date": "2026-11-11T09:11:57Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-   },
-   "famille": "reglementation_sensorielle",
-   "score_filtre": 0.5749,
-   "ce_que_ca_implique": "Les colorants et arômes pourraient être évalués plus strictement dans le cadre des étiquetages nutritionnels, pouvant influencer les formulations et les stratégies marketing.",
-   "faits": [
-    {
-     "enonce": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "citation": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "consequence": "Renforcement des exigences réglementaires sur les additifs, pouvant affecter les formulations et les étiquetages.",
-     "impact_sensoriel": "Possibilité de réduction de l'utilisation de certains colorants/arômes, impactant la couleur, l'odeur et le goût des produits."
-    }
-   ],
-   "entreprise": {
-    "nom": "Andros",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Glaces et desserts (54 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/andros",
-    "categories": [
-     "boissons_sans_alcool",
-     "produits_laitiers",
-     "glaces_desserts"
-    ],
-    "pays": [],
-    "score": 4.067
-   },
-   "opportunite": {
-    "entreprise": "Andros",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Andros pourrait être amené à reformuler certains de ses produits pour s'adapter aux nouvelles exigences réglementaires liées aux arômes et colorants.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "newsdeconso.fr — L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Andros (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/andros"
-    }
-   ]
-  },
-  {
-   "id": "e33c998eb217a600--nestle",
-   "signal": {
-    "titre": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-    "media": "newsdeconso.fr",
-    "date": "2026-11-11T09:11:57Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-   },
-   "famille": "reglementation_sensorielle",
-   "score_filtre": 0.5749,
-   "ce_que_ca_implique": "Les colorants et arômes pourraient être évalués plus strictement dans le cadre des étiquetages nutritionnels, pouvant influencer les formulations et les stratégies marketing.",
-   "faits": [
-    {
-     "enonce": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "citation": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "consequence": "Renforcement des exigences réglementaires sur les additifs, pouvant affecter les formulations et les étiquetages.",
-     "impact_sensoriel": "Possibilité de réduction de l'utilisation de certains colorants/arômes, impactant la couleur, l'odeur et le goût des produits."
-    }
-   ],
-   "entreprise": {
-    "nom": "Nestlé",
-    "raison": "Catégories communes : Produits laitiers (yaourts, fromages, laits) (19 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/nestle",
-    "categories": [
-     "produits_laitiers",
-     "glaces_desserts",
-     "confiserie_chocolat"
-    ],
-    "pays": [],
-    "score": 3.996
-   },
-   "opportunite": {
-    "entreprise": "Nestlé",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Nestlé pourrait être contraint de réviser ses formulations pour répondre aux critères de profilage nutritionnel plus stricts.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels produits de votre portefeuille contiennent des arômes ou colorants, et comment prévoyez-vous de les ajuster ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre portefeuille contiennent des arômes ou colorants, et comment prévoyez-vous de les ajuster ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "newsdeconso.fr — L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/nestle"
-    }
-   ]
-  },
-  {
-   "id": "e33c998eb217a600--danone",
-   "signal": {
-    "titre": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-    "media": "newsdeconso.fr",
-    "date": "2026-11-11T09:11:57Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-   },
-   "famille": "reglementation_sensorielle",
-   "score_filtre": 0.5749,
-   "ce_que_ca_implique": "Les colorants et arômes pourraient être évalués plus strictement dans le cadre des étiquetages nutritionnels, pouvant influencer les formulations et les stratégies marketing.",
-   "faits": [
-    {
-     "enonce": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "citation": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "consequence": "Renforcement des exigences réglementaires sur les additifs, pouvant affecter les formulations et les étiquetages.",
-     "impact_sensoriel": "Possibilité de réduction de l'utilisation de certains colorants/arômes, impactant la couleur, l'odeur et le goût des produits."
-    }
-   ],
-   "entreprise": {
-    "nom": "Danone",
-    "raison": "Catégories communes : Produits laitiers (yaourts, fromages, laits) (87 produits sur 100 échantillonnés), Glaces et desserts (88 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/danone",
-    "categories": [
-     "produits_laitiers",
-     "glaces_desserts"
-    ],
-    "pays": [],
-    "score": 3.958
-   },
-   "opportunite": {
-    "entreprise": "Danone",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Danone pourrait être amené à réévaluer l'utilisation de certains arômes et colorants dans ses produits laitiers et desserts.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "newsdeconso.fr — L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Danone (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/danone"
-    }
-   ]
-  },
-  {
-   "id": "e33c998eb217a600--mondelez-international",
-   "signal": {
-    "titre": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-    "media": "newsdeconso.fr",
-    "date": "2026-11-11T09:11:57Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-   },
-   "famille": "reglementation_sensorielle",
-   "score_filtre": 0.5749,
-   "ce_que_ca_implique": "Les colorants et arômes pourraient être évalués plus strictement dans le cadre des étiquetages nutritionnels, pouvant influencer les formulations et les stratégies marketing.",
-   "faits": [
-    {
-     "enonce": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "citation": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "consequence": "Renforcement des exigences réglementaires sur les additifs, pouvant affecter les formulations et les étiquetages.",
-     "impact_sensoriel": "Possibilité de réduction de l'utilisation de certains colorants/arômes, impactant la couleur, l'odeur et le goût des produits."
-    }
-   ],
-   "entreprise": {
-    "nom": "Mondelēz International",
-    "raison": "Catégories communes : Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Glaces et desserts (7 produits sur 100 échantillonnés), Confiserie et chocolat (27 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/mondelez",
-    "categories": [
-     "produits_laitiers",
-     "glaces_desserts",
-     "confiserie_chocolat"
-    ],
-    "pays": [],
-    "score": 3.808
-   },
-   "opportunite": {
-    "entreprise": "Mondelēz International",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Mondelēz International pourrait devoir réviser ses formulations de confiserie et desserts pour s'aligner sur les nouvelles normes de profilage nutritionnel.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels produits de votre gamme contiennent des arômes ou colorants, et comment prévoyez-vous de les ajuster ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels produits de votre gamme contiennent des arômes ou colorants, et comment prévoyez-vous de les ajuster ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "newsdeconso.fr — L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/mondelez"
-    }
-   ]
-  },
-  {
-   "id": "e33c998eb217a600--unilever",
-   "signal": {
-    "titre": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-    "media": "newsdeconso.fr",
-    "date": "2026-11-11T09:11:57Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-   },
-   "famille": "reglementation_sensorielle",
-   "score_filtre": 0.5749,
-   "ce_que_ca_implique": "Les colorants et arômes pourraient être évalués plus strictement dans le cadre des étiquetages nutritionnels, pouvant influencer les formulations et les stratégies marketing.",
-   "faits": [
-    {
-     "enonce": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "citation": "L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "L'OMS souhaite inclure les colorants et arômes alimentaires dans ses critères de profilage nutritionnel.",
-     "consequence": "Renforcement des exigences réglementaires sur les additifs, pouvant affecter les formulations et les étiquetages.",
-     "impact_sensoriel": "Possibilité de réduction de l'utilisation de certains colorants/arômes, impactant la couleur, l'odeur et le goût des produits."
-    }
-   ],
-   "entreprise": {
-    "nom": "Unilever",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Glaces et desserts (33 produits sur 200 échantillonnés), Soins du visage et du corps, maquillage (6 produits sur 200 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
-    "source": "https://world.openfoodfacts.org/brand/unilever",
-    "categories": [
-     "boissons_sans_alcool",
-     "glaces_desserts",
-     "soins_visage_corps"
-    ],
-    "pays": [],
-    "score": 3.705
-   },
-   "opportunite": {
-    "entreprise": "Unilever",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Unilever pourrait être contraint de réviser l'utilisation de certains arômes et colorants dans ses produits laitiers et desserts.",
-    "fenetre_action": "0-12 mois",
-    "question_client": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme qui utilisent des arômes ou colorants, et comment envisagez-vous leur adaptation ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "newsdeconso.fr — L’OMS veut intégrer les colorants et arômes alimentaires dans ses critères de profilage nutritionnel",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25xU3loLUdVbExqNGd2ZWlkRnQ2UkdaTjVrRkEyUTZkRXdlUDg5RVJnSjYyME9YdEFRZkhpU2t0aWdxNnc4SGdHaWFVYU1qemxpbkJrenAwaWRJVG11cElIT1hKem1Ba3JSTjB0Rk5UUDUybGZFaHpMMTdZYS12QTJfVWo0Y282d1p4Tk1FUGxqeEduOHFiMDQ0RWFBYzVxVU02RUh2dXlXNFVHYUFRY0lmcGNXRHo3OXZneHdlTXNjbEc5NldQb1JWdEdKT0E?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/unilever"
-    }
-   ]
-  },
-  {
-   "id": "694bcce955752fbb--mars",
-   "signal": {
-    "titre": "Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-    "media": "sciencesetavenir.fr",
-    "date": "2026-11-06T16:02:29Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-   },
-   "famille": "mouvements_entreprises_ff",
-   "score_filtre": 0.5548,
-   "ce_que_ca_implique": "Les marques devront identifier les produits ultra-transformés via un logo, ce qui pourrait influencer les stratégies de communication et de formulation.",
-   "faits": [
-    {
-     "enonce": "Les produits ultra-transformés sont très présents dans les supermarchés.",
-     "citation": "Produits ultra-transformés : omniprésents dans les supermarchés",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "enonce": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "citation": "bientôt signalés par un logo ?",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "consequence": "Nouvelle obligation de labellisation pour les fabricants, impact sur la communication et la formulation.",
-     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible influence sur les choix de formulation pour s'adapter aux normes."
-    }
-   ],
-   "entreprise": {
-    "nom": "Mars",
-    "raison": "Catégories communes : Plats préparés, soupes, sauces et condiments (8 produits sur 100 échantillonnés), Glaces et desserts (6 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR.",
-    "source": "https://world.openfoodfacts.org/brand/mars",
-    "categories": [
-     "plats_prepares_sauces",
-     "glaces_desserts",
-     "biscuits_snacks"
-    ],
-    "pays": [
-     "DE",
-     "ES",
-     "FR"
-    ],
-    "score": 4.517
-   },
-   "opportunite": {
-    "entreprise": "Mars",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Mars pourrait lancer des produits ultra-transformés avec un logo distinctif pour répondre à la réglementation et attirer des consommateurs sensibles.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de snacks et desserts ?",
-    "faits_utilises": [
-     0,
-     1
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de snacks et desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "sciencesetavenir.fr — Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Mars (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/mars"
-    }
-   ]
-  },
-  {
-   "id": "694bcce955752fbb--nestle",
-   "signal": {
-    "titre": "Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-    "media": "sciencesetavenir.fr",
-    "date": "2026-11-06T16:02:29Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-   },
-   "famille": "mouvements_entreprises_ff",
-   "score_filtre": 0.5548,
-   "ce_que_ca_implique": "Les marques devront identifier les produits ultra-transformés via un logo, ce qui pourrait influencer les stratégies de communication et de formulation.",
-   "faits": [
-    {
-     "enonce": "Les produits ultra-transformés sont très présents dans les supermarchés.",
-     "citation": "Produits ultra-transformés : omniprésents dans les supermarchés",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "enonce": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "citation": "bientôt signalés par un logo ?",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "consequence": "Nouvelle obligation de labellisation pour les fabricants, impact sur la communication et la formulation.",
-     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible influence sur les choix de formulation pour s'adapter aux normes."
-    }
-   ],
-   "entreprise": {
-    "nom": "Nestlé",
-    "raison": "Catégories communes : Plats préparés, soupes, sauces et condiments (8 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés) ; commercialisée en ES, FR.",
-    "source": "https://world.openfoodfacts.org/brand/nestle",
-    "categories": [
-     "plats_prepares_sauces",
-     "glaces_desserts",
-     "biscuits_snacks"
-    ],
-    "pays": [
-     "ES",
-     "FR"
-    ],
-    "score": 4.424
-   },
-   "opportunite": {
-    "entreprise": "Nestlé",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Nestlé pourrait lancer des produits ultra-transformés avec un logo spécifique pour s'aligner sur la réglementation et améliorer sa communication.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos plans pour identifier les produits ultra-transformés dans vos gammes de plats préparés et desserts ?",
-    "faits_utilises": [
-     0,
-     1
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos plans pour identifier les produits ultra-transformés dans vos gammes de plats préparés et desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "sciencesetavenir.fr — Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/nestle"
-    }
-   ]
-  },
-  {
-   "id": "694bcce955752fbb--unilever",
-   "signal": {
-    "titre": "Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-    "media": "sciencesetavenir.fr",
-    "date": "2026-11-06T16:02:29Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-   },
-   "famille": "mouvements_entreprises_ff",
-   "score_filtre": 0.5548,
-   "ce_que_ca_implique": "Les marques devront identifier les produits ultra-transformés via un logo, ce qui pourrait influencer les stratégies de communication et de formulation.",
-   "faits": [
-    {
-     "enonce": "Les produits ultra-transformés sont très présents dans les supermarchés.",
-     "citation": "Produits ultra-transformés : omniprésents dans les supermarchés",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "enonce": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "citation": "bientôt signalés par un logo ?",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "consequence": "Nouvelle obligation de labellisation pour les fabricants, impact sur la communication et la formulation.",
-     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible influence sur les choix de formulation pour s'adapter aux normes."
-    }
-   ],
-   "entreprise": {
-    "nom": "Unilever",
-    "raison": "Catégories communes : Plats préparés, soupes, sauces et condiments (42 produits sur 200 échantillonnés), Glaces et desserts (33 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (7 produits sur 200 échantillonnés) ; commercialisée en BE, DE, ES, FR, GR, NL.",
-    "source": "https://world.openfoodfacts.org/brand/unilever",
-    "categories": [
-     "plats_prepares_sauces",
-     "glaces_desserts",
-     "biscuits_snacks"
-    ],
-    "pays": [
-     "BE",
-     "DE",
-     "ES",
-     "FR",
-     "GR",
-     "NL"
-    ],
-    "score": 4.373
-   },
-   "opportunite": {
-    "entreprise": "Unilever",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Unilever pourrait lancer des produits ultra-transformés avec un logo clair pour répondre aux nouvelles normes et renforcer sa position de marque.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de sauces et snacks ?",
-    "faits_utilises": [
-     0,
-     1
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de sauces et snacks ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "sciencesetavenir.fr — Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/unilever"
-    }
-   ]
-  },
-  {
-   "id": "694bcce955752fbb--carrefour-marques-propres",
-   "signal": {
-    "titre": "Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-    "media": "sciencesetavenir.fr",
-    "date": "2026-11-06T16:02:29Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-   },
-   "famille": "mouvements_entreprises_ff",
-   "score_filtre": 0.5548,
-   "ce_que_ca_implique": "Les marques devront identifier les produits ultra-transformés via un logo, ce qui pourrait influencer les stratégies de communication et de formulation.",
-   "faits": [
-    {
-     "enonce": "Les produits ultra-transformés sont très présents dans les supermarchés.",
-     "citation": "Produits ultra-transformés : omniprésents dans les supermarchés",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "enonce": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "citation": "bientôt signalés par un logo ?",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "consequence": "Nouvelle obligation de labellisation pour les fabricants, impact sur la communication et la formulation.",
-     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible influence sur les choix de formulation pour s'adapter aux normes."
-    }
-   ],
-   "entreprise": {
-    "nom": "Carrefour (marques propres)",
-    "raison": "Catégories communes : Plats préparés, soupes, sauces et condiments (18 produits sur 200 échantillonnés), Glaces et desserts (10 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (18 produits sur 200 échantillonnés) ; commercialisée en BE, ES, FR, IT.",
-    "source": "https://world.openfoodfacts.org/brand/carrefour",
-    "categories": [
-     "plats_prepares_sauces",
-     "glaces_desserts",
-     "biscuits_snacks"
+     "nutrition_infantile_sante"
     ],
     "pays": [
      "BE",
@@ -1539,256 +1223,112 @@
      "FR",
      "IT"
     ],
-    "score": 4.209
+    "score": 2.025
    },
    "opportunite": {
-    "entreprise": "Carrefour (marques propres)",
-    "type_opportunite": "lancement",
+    "entreprise": "Danone",
+    "type_opportunite": "expansion_geographique",
     "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Carrefour pourrait lancer des produits ultra-transformés avec un logo distinctif pour répondre aux attentes réglementaires et renforcer sa gamme de produits propres.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de plats préparés et snacks ?",
+    "hypothese": "Danone pourrait profiter de la redistribution des ressources de Sitpa vers les « grands bébés » pour étendre sa présence dans les marchés de l'UE.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment Sitpa ajuste-t-elle sa stratégie de production pour les « grands bébés » ? Quels marchés cible-t-elle ?",
     "faits_utilises": [
-     0,
-     1
+     0
     ],
     "confiance": "moyen"
    },
-   "question_a_poser": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de plats préparés et snacks ?",
+   "question_a_poser": "Comment Sitpa ajuste-t-elle sa stratégie de production pour les « grands bébés » ? Quels marchés cible-t-elle ?",
    "confiance": "moyen",
    "sources": [
     {
      "type": "article",
-     "libelle": "sciencesetavenir.fr — Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
+     "libelle": "usinenouvelle.com — Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
     },
     {
      "type": "base_entreprises",
-     "libelle": "Référence Carrefour (marques propres) (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/carrefour"
+     "libelle": "Référence Danone (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/danone"
     }
-   ]
+   ],
+   "groupe": null
   },
   {
-   "id": "694bcce955752fbb--mondelez-international",
+   "id": "35dc529e8d4451f8--pierre-fabre",
    "signal": {
-    "titre": "Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-    "media": "sciencesetavenir.fr",
-    "date": "2026-11-06T16:02:29Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
+    "titre": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+    "media": "usinenouvelle.com",
+    "date": "2026-11-28T13:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
    },
    "famille": "mouvements_entreprises_ff",
-   "score_filtre": 0.5548,
-   "ce_que_ca_implique": "Les marques devront identifier les produits ultra-transformés via un logo, ce qui pourrait influencer les stratégies de communication et de formulation.",
+   "score_filtre": 0.5766,
+   "ce_que_ca_implique": "Sitpa s'oriente vers des produits pour « grands bébés », ce qui pourrait influencer la demande en aliments pour enfants.",
    "faits": [
     {
-     "enonce": "Les produits ultra-transformés sont très présents dans les supermarchés.",
-     "citation": "Produits ultra-transformés : omniprésents dans les supermarchés",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "enonce": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "citation": "bientôt signalés par un logo ?",
-     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
+     "enonce": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "citation": "Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
     }
    ],
    "chaine_impact": [
     {
-     "fait": "Un logo pourrait bientôt identifier les produits ultra-transformés.",
-     "consequence": "Nouvelle obligation de labellisation pour les fabricants, impact sur la communication et la formulation.",
-     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible influence sur les choix de formulation pour s'adapter aux normes."
+     "fait": "Sitpa lance une nouvelle marque d’aliments pour « grands bébés » en raison d’un recul de la demande.",
+     "consequence": "Redistribution des ressources et de la capacité de production vers les segments de « grands bébés ».",
+     "impact_sensoriel": "Aucun impact direct sur le goût, l'odeur ou la texture, mais possible adaptation des formulations pour répondre aux besoins nutritionnels spécifiques."
     }
    ],
    "entreprise": {
-    "nom": "Mondelēz International",
-    "raison": "Catégories communes : Glaces et desserts (7 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR, IT.",
-    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "nom": "Pierre Fabre",
+    "raison": "Catégories communes : Nutrition infantile, médicale et compléments (3 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openbeautyfacts.org/brand/avene",
     "categories": [
-     "glaces_desserts",
-     "biscuits_snacks"
+     "nutrition_infantile_sante"
     ],
     "pays": [
-     "BE",
-     "DE",
-     "ES",
-     "FR",
-     "IT"
-    ],
-    "score": 3.783
-   },
-   "opportunite": {
-    "entreprise": "Mondelēz International",
-    "type_opportunite": "lancement",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Mondelēz International pourrait lancer des produits ultra-transformés avec un logo clair pour s'adapter à la réglementation et améliorer sa communication.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de biscuits et desserts ?",
-    "faits_utilises": [
-     0,
-     1
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont vos projets de labellisation pour les produits ultra-transformés dans vos gammes de biscuits et desserts ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "sciencesetavenir.fr — Produits ultra-transformés : omniprésents dans les supermarchés, bientôt signalés par un logo ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2xucS1teU9kZ3hGa1EtRTJVYXVQcUVyLWEtYXFpU0JxRHVPZ3FudlJtVFNndmxPaTd5cWVRNXdlU0FmMm5rNVNtVHQxLUtPNmlFbG1UN2ZqeTVPejU4TDRYQVM4T1VnaTNEWUtCdjBSTlk0ZkNENzJXQ3NVYjNHTS0tT1NsOHFpLUpoaFpLOWh2alVZQno0X2ZIOHAtZC1fWjNCWjBUdUhQdGxQakZlYnVJZ3Y2Q0ltZFk3YjJjcWdmMHpFVlNN?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/mondelez"
-    }
-   ]
-  },
-  {
-   "id": "742731637bdffd5a--monster-beverage",
-   "signal": {
-    "titre": "Interdire les boissons énergisantes aux moins de 16 ans",
-    "media": "univadis.fr",
-    "date": "2026-11-10T15:13:28Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
-   },
-   "famille": "tendances_gout_odorat",
-   "score_filtre": 0.5364,
-   "ce_que_ca_implique": "Les marques de boissons énergisantes doivent reformuler ou adapter leur ciblage pour les moins de 16 ans.",
-   "faits": [
-    {
-     "enonce": "Les boissons énergisantes sont interdites aux moins de 16 ans.",
-     "citation": "Interdire les boissons énergisantes aux moins de 16 ans",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Les boissons énergisantes sont interdites aux moins de 16 ans.",
-     "consequence": "Restriction de la commercialisation aux moins de 16 ans, nécessitant une reformulation ou un changement de positionnement.",
-     "impact_sensoriel": "Aucun impact direct sur le goût ou l'odeur, mais possible adaptation de la formulation pour répondre aux normes de sécurité."
-    }
-   ],
-   "entreprise": {
-    "nom": "Monster Beverage",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, SE.",
-    "source": "https://world.openfoodfacts.org/brand/monster-energy",
-    "categories": [
-     "boissons_sans_alcool"
-    ],
-    "pays": [
-     "DE",
-     "ES",
-     "FR",
-     "IE",
-     "SE"
-    ],
-    "score": 2.617
-   },
-   "opportunite": {
-    "entreprise": "Monster Beverage",
-    "type_opportunite": "reformulation",
-    "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "Monster Beverage pourrait être amenée à reformuler certains de ses produits sans alcool pour s'adapter à la réglementation sur les boissons énergisantes.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont les produits de votre gamme sans alcool qui pourraient être affectés par cette réglementation ?",
-    "faits_utilises": [
-     0
-    ],
-    "confiance": "moyen"
-   },
-   "question_a_poser": "Quels sont les produits de votre gamme sans alcool qui pourraient être affectés par cette réglementation ?",
-   "confiance": "moyen",
-   "sources": [
-    {
-     "type": "article",
-     "libelle": "univadis.fr — Interdire les boissons énergisantes aux moins de 16 ans",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
-    },
-    {
-     "type": "base_entreprises",
-     "libelle": "Référence Monster Beverage (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/monster-energy"
-    }
-   ]
-  },
-  {
-   "id": "742731637bdffd5a--the-coca-cola-company",
-   "signal": {
-    "titre": "Interdire les boissons énergisantes aux moins de 16 ans",
-    "media": "univadis.fr",
-    "date": "2026-11-10T15:13:28Z",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
-   },
-   "famille": "tendances_gout_odorat",
-   "score_filtre": 0.5364,
-   "ce_que_ca_implique": "Les marques de boissons énergisantes doivent reformuler ou adapter leur ciblage pour les moins de 16 ans.",
-   "faits": [
-    {
-     "enonce": "Les boissons énergisantes sont interdites aux moins de 16 ans.",
-     "citation": "Interdire les boissons énergisantes aux moins de 16 ans",
-     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
-    }
-   ],
-   "chaine_impact": [
-    {
-     "fait": "Les boissons énergisantes sont interdites aux moins de 16 ans.",
-     "consequence": "Restriction de la commercialisation aux moins de 16 ans, nécessitant une reformulation ou un changement de positionnement.",
-     "impact_sensoriel": "Aucun impact direct sur le goût ou l'odeur, mais possible adaptation de la formulation pour répondre aux normes de sécurité."
-    }
-   ],
-   "entreprise": {
-    "nom": "The Coca-Cola Company",
-    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR.",
-    "source": "https://world.openfoodfacts.org/brand/coca-cola",
-    "categories": [
-     "boissons_sans_alcool"
-    ],
-    "pays": [
-     "BE",
-     "DE",
-     "ES",
      "FR"
     ],
-    "score": 2.483
+    "score": 2.025
    },
    "opportunite": {
-    "entreprise": "The Coca-Cola Company",
+    "entreprise": "Pierre Fabre",
     "type_opportunite": "reformulation",
     "division_givaudan": "Taste & Wellbeing",
-    "hypothese": "The Coca-Cola Company pourrait être amenée à reformuler certains de ses produits sans alcool pour s'adapter à la réglementation sur les boissons énergisantes.",
-    "fenetre_action": "0-6 mois",
-    "question_client": "Quels sont les produits de votre gamme sans alcool qui pourraient être affectés par cette réglementation ?",
+    "hypothese": "Pierre Fabre pourrait adapter ses formulations pour les « grands bébés » afin de répondre aux besoins nutritionnels spécifiques.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont vos besoins en termes de formulations pour les « grands bébés » ?",
     "faits_utilises": [
      0
     ],
-    "confiance": "moyen"
+    "confiance": "spéculatif"
    },
-   "question_a_poser": "Quels sont les produits de votre gamme sans alcool qui pourraient être affectés par cette réglementation ?",
-   "confiance": "moyen",
+   "question_a_poser": "Quels sont vos besoins en termes de formulations pour les « grands bébés » ?",
+   "confiance": "spéculatif",
    "sources": [
     {
      "type": "article",
-     "libelle": "univadis.fr — Interdire les boissons énergisantes aux moins de 16 ans",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODFXMVVPRHpoeU9WMnlrd0hpdEdUUm1aWUgxejBUbTV1UkJfR1ZueklhYV9KbnRLU3pxaDA3LTduM1VyeU1SNy1BZ3d3OThfdlVOY2JNVTl1QkFDS3pfOWo0aTFJY0Y5M3FQdUxlRm45NzNUcDdHNHJTX3JZNS1uTVFqMHh4Y2w0SGRyeS1rQnNYM3gxSEo1aFE4cTN2c1ltX1kwOFhZbVdQS0RJbF9zYmpZLTJrQ1NMaVZ3Qm40NGRBLVFfR1ZvVTBsRG5yeVhJbGo0LXRQZ05GeWYx?oc=5"
+     "libelle": "usinenouvelle.com — Confronté à un recul de la demande, Sitpa lance sa nouvelle marque d’aliments pour «grands bébés»",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQkNCdEtQa0NDekJlN3J5OEFrRUQybXlXZktuVmdjZHJZT0N1RWtCUUk2cGNDUmk2eUthcU11UDVQdXZtSUpuQ3M5X0RSMVFOcU9fajdtRDZXMUhsb21IaURiZDVoc3JfclpNZlplZEp2ODRlSFBvd2xsRnNhQXVrc0U1aDQ4dlZoUG9KanVrX1B1d3RKT1VtRWtLWTBkMTVsQmlwaDJQTzhuV3JrZmxPYzdwR1ZCWmFKM3VFYjc5N3gwdlR1c1J3ZkVsMFJnTTEyRjZDMGR6V1VrTWFaTjVmN1VXQ29WYnhtYTlwdkhuRTBjMlFGWV8zejhJdVR6cEEydkZ4MkQ4Vkhlam1jQ0dv?oc=5"
     },
     {
      "type": "base_entreprises",
-     "libelle": "Référence The Coca-Cola Company (Open Food/Beauty Facts)",
-     "url": "https://world.openfoodfacts.org/brand/coca-cola"
+     "libelle": "Référence Pierre Fabre (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/avene"
     }
-   ]
+   ],
+   "groupe": null
   }
  ],
  "diagnostic": {
-  "json_valides": 18,
+  "json_valides": 17,
   "json_invalides": 0,
   "rejets_validation": [],
-  "erreurs": [
-   "gdelt/french : GDELT : limite de débit dépassée, réessayez dans une minute. → repli googlenews OK",
-   "gdelt/french : GDELT : limite de débit dépassée, réessayez dans une minute. → repli googlenews OK"
-  ],
+  "erreurs": [],
   "texte_analyse": null,
-  "duree_s": null
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 17
+  },
+  "bascules_llm": []
  }
 }

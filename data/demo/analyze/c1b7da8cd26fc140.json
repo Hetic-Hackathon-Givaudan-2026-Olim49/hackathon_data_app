@@ -5,7 +5,7 @@
   "titre": "Interdiction des produits alimentaires au CBD en France : 35 000 emplois menacés et un secteur en crise",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yX3YtaTUzaXBCWHFxTGJlcF95SENSb0JiZ1hETmNpb2Y1Wm9uZ3ZubmRsZUY4WHZrRlFFZ3ZFeTA2c2FNb21ZSEVoYURjRDNCX2VPUDNqZE51VGlVTHVYcFc1aFJCQVMzNWlZ?oc=5",
   "media": "horticulture-abadie-pyrenees.com",
-  "date": "2026-11-10T23:19:10Z",
+  "date": "2026-11-29T12:01:22Z",
   "langue": "french",
   "pays_media": "inconnu",
   "description": null,
@@ -22,7 +22,8 @@
    "tendances_gout_odorat": 0.4088,
    "mouvements_entreprises_ff": 0.5014,
    "hors_perimetre": 0.3092
-  }
+  },
+  "visee": true
  },
  "analyse": null,
  "entreprises": [],
@@ -33,6 +34,8 @@
   "rejets_validation": [],
   "erreurs": [],
   "texte_analyse": null,
-  "duree_s": null
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
  }
 }

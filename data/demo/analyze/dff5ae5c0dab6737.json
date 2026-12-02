@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "dff5ae5c0dab6737",
+  "titre": "Oubliez la quantité, place au goût : les brasseurs du Centre-Val de Loire font découvrir leurs bières artisanales au salon de Fossé",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQd2lkOTY5cmk5a0VxMkNaLVF0clN6RHVOanVkalM3TjRSUy1QUndsQS1nMkw0VHlPUy1ySndFUDlINzJKNk1FQ0pHN1VFMmZuTFRscWpZU0FiUzNZV3Z4SHRrbVhoTVBWQmM3V3NlbTJEWWpFanBfSkc3c0NaeDBJOXVNczhkQUFWN2RfeFk3WkUwVHo5NkRGLWFZNEF2UTZnTWMtSFdTN1VhdmFBQm1XUFZITVdRRWNPazFVc0h3ZlNYZFNGM21aVmx6MURwSERFOTNKUmdNb0RoYzc1ZXhfSGdhMmV5NDByMHZad2c1dWloZmVCTTlPOC1oT2VDaTRzYjFvbmw5Y0I5MGlWZnNvOVU0UFdsTnhpcGRfWUl0N091alNmdGV5Y2t3?oc=5",
+  "media": "lanouvellerepublique.fr",
+  "date": "2026-11-28T18:33:28Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5017,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3336,
+   "matieres_premieres_aromatiques": 0.35,
+   "tendances_gout_odorat": 0.5017,
+   "mouvements_entreprises_ff": 0.4116,
+   "hors_perimetre": 0.3776
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

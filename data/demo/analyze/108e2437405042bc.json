@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "108e2437405042bc",
+  "titre": "Prix de la menthe verte égyptienne FOB, 29 Nov 2026 : EUR 1.234/kg — CMB News",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHQwYl9nZlFpaS1fNTFLY2lQZHF0N3lyRVZVQ254TFUyNld0VXpTY2U5WVI3WmswcmxHT1ZJWWRJczlWUURFLUUzRmNCempkeTRmR1VySVFjenQzdU5nSWlObkM5X0dRamxzWjRjcDlfeUpFVkJWZm9Ld2FtaGtDVXBzVmV3QzgxMVdvd0ktcDJDeGhnamJqOHdqQ01MSWU4YS1EVTg0Y19SNmJmajgyYUhrbw?oc=5",
+  "media": "commodity-board.com",
+  "date": "2026-11-29T02:00:20Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4383,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3471,
+   "matieres_premieres_aromatiques": 0.4383,
+   "tendances_gout_odorat": 0.361,
+   "mouvements_entreprises_ff": 0.2953,
+   "hors_perimetre": 0.4566
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

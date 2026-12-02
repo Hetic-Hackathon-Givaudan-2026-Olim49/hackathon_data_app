@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "63664949199122cf",
+  "titre": "Black Friday : cette machine à café « valeur sûre » DeLonghi perd presque la moitié de son prix chez Carrefour",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYXkxTUVKRlB1VnJsVExvZ1VsNXdjQkdOWXgwVXViV2NzYXJ6NFQ5MXB0aTJMZWZOOXZYODUwX3ctaXdoU2pScFozcHlBWmJURWQxM1lnRXJVMnZpNjE1Qy1jbmxaWmE3UG1hMkdqN2s4anU5WFNSMXl5cGxyNW9lWDdmUDFQUWRvWnh3Q0doU0N4VU9SSWNud0R4ZDdxcm9IOW1MaURlRE9SSTVFZWRwdTBCcVMtY1BpTTVKY2o5Mkp3MFpQNTFzTGpkQ1l0bEIwcFVUbzcwRElUdTBoRUNLR0Z1UXNJU0tBZmRR?oc=5",
+  "media": "frandroid.com",
+  "date": "2026-11-26T16:18:32Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4785,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3655,
+   "matieres_premieres_aromatiques": 0.4785,
+   "tendances_gout_odorat": 0.396,
+   "mouvements_entreprises_ff": 0.3994,
+   "hors_perimetre": 0.4087
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

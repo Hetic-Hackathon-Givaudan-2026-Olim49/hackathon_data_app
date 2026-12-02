@@ -1,0 +1,438 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "183c5c1384b43eb8",
+  "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5",
+  "media": "cosmopolitan.fr",
+  "date": "2026-11-27T09:02:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.596,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5027,
+   "matieres_premieres_aromatiques": 0.4612,
+   "tendances_gout_odorat": 0.596,
+   "mouvements_entreprises_ff": 0.5597,
+   "hors_perimetre": 0.359
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+    "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "categories_produits": [
+    "parfumerie_fine"
+   ],
+   "pays": [
+    "MONDE"
+   ],
+   "ingredients_notes": [
+    "notes olfactives féminines"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "LVMH (parfums et cosmétiques)",
+   "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/dior",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.688
+  },
+  {
+   "nom": "Puig",
+   "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/puig",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.661
+  },
+  {
+   "nom": "Chanel",
+   "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/chanel",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.63
+  },
+  {
+   "nom": "Coty",
+   "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/coty",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.588
+  },
+  {
+   "nom": "Natura &Co",
+   "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/natura",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.525
+  }
+ ],
+ "fiches": [
+  {
+   "id": "183c5c1384b43eb8--lvmh-parfums-et-cosmetiques",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "LVMH (parfums et cosmétiques)",
+    "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/dior",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.688
+   },
+   "opportunite": {
+    "entreprise": "LVMH (parfums et cosmétiques)",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "LVMH pourrait devoir ajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence LVMH (parfums et cosmétiques) (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/dior"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--puig",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Puig",
+    "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/puig",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.661
+   },
+   "opportunite": {
+    "entreprise": "Puig",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Puig pourrait devoir réajuster les formulations de ses parfums féminins pour suivre les tendances olfactives 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Puig (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/puig"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--chanel",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Chanel",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/chanel",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.63
+   },
+   "opportunite": {
+    "entreprise": "Chanel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Chanel pourrait devoir réajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Chanel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/chanel"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--coty",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.588
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait devoir réajuster les formulations de ses parfums féminins pour suivre les tendances olfactives 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "183c5c1384b43eb8--natura-co",
+   "signal": {
+    "titre": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+    "media": "cosmopolitan.fr",
+    "date": "2026-11-27T09:02:00Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.596,
+   "ce_que_ca_implique": "Les parfumeurs devront ajuster leurs formulations pour répondre aux tendances olfactives féminines en 2026.",
+   "faits": [
+    {
+     "enonce": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "citation": "À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Un article présente les parfums féminins les plus recherchés en 2026 à l'approche des fêtes de fin d'année.",
+     "consequence": "Nouveaux profils olfactifs demandés pour les parfums féminins.",
+     "impact_sensoriel": "Besoin de réajuster les notes de tête, de cœur et de fond pour correspondre aux préférences des consommatrices."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.525
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait devoir réajuster les notes olfactives de ses parfums féminins pour correspondre aux tendances 2026.",
+    "fenetre_action": "0-6 mois (avant les fêtes de fin d'année 2026)",
+    "question_client": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les parfums féminins de votre gamme qui pourraient nécessiter une réajustement olfactif en 2026 ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "cosmopolitan.fr — À l'approche des fêtes de fin d'année, découvrez quels sont les parfums féminins les plus recherchés en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUltdXdtcGJ5Sy1wSFNFS0FWSGxkZE1DVXRNN2dKT2dDVThTZzhKZGo1RkUwS0hxN0tuLXZ1RHozRHN0c1ZpR1NQdkx1VG9xckpMQkpBTUdLY2ZseHV5dTBjTnhwemJBM3BEcm5lS0R4MmdVZGdlLTBQUFlzb0w5aGx6dWQ5RnVWMWE1WjJFYzRJN0ZWMUFlZUlrSXNiX2t5VkZwbmVxMGhPOUNaX2MxUVR2NE1icHJHdy1CdTU4dy1jY19pNklDMHlKTEtFNjUzV0V3bVVBUjI2OHVVbHNLTA?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 3
+  },
+  "bascules_llm": []
+ }
+}

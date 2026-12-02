@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9aa120656bb86d27",
+  "titre": "« Les Français en consomment de moins en moins » : À Saint-Nolff, La Dilettante se lance dans le zéro alcool avec une gamme de kombuchas",
+  "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZXhiWExhaEM2VGNJbEhGalBKYkR0TjVuQ20zSE5zVGsxTkx1TVRPdGhlUDlmaGJVWGlwRzZoSDV1YmNJRkRXZ3ZrLVpobHJ0bzlpZk5xcDV2Wk5OTTRVeHNoaUpLSnJERGhUbEUtRVVTQXgyV0s3N21TRVFWTFVQUzNSUG5oUEwwbVAtbm9PclJubWdwRWJYNUZIZU5UV1ZlNWZuUi1QUFRidzhQRm5HeW04aXhPUVJaZndWVy16U2Y3cWlXSmdVdEN0OXB1bW1SOHdIOElNMU45RFNXd01wOTM5RnV0VTBlYzg2UUFZQ0wwTXJmaElmQ1lQWVJVV2U3NnlkOF9BVFJiUlZqWGNJY0VHNjIxMEtiUUNFNFJBaW5oYVZmN1lyWjVSVzJXYmdHZW9RckZ5TGlRN2Zi?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-30T06:30:08Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.543,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3532,
+   "matieres_premieres_aromatiques": 0.3564,
+   "tendances_gout_odorat": 0.543,
+   "mouvements_entreprises_ff": 0.4036,
+   "hors_perimetre": 0.3294
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

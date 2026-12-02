@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8fb5787aa1f74e34",
+  "titre": "L'Homme Idéal de Guerlain : critique et avis",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wSjNLdkF0RnQ4cm4wVHNRUWt0dlFadlpzeWxDdlFDby1YMjBGZV93UVhaT3JLaGIzX2lZWWo5MWJGMnpTVWNBLXBBcktCTWQySmd5ZGxpQ1JZcVp3X1J2ckh1MUVIbnlv?oc=5",
+  "media": "auparfum.bynez.com",
+  "date": "2026-12-01T15:51:58Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4031,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3179,
+   "matieres_premieres_aromatiques": 0.3279,
+   "tendances_gout_odorat": 0.4031,
+   "mouvements_entreprises_ff": 0.3111,
+   "hors_perimetre": 0.3859
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9dc5f7b6110bb6f2",
+  "titre": "«Cartel des parfums» : amende d'un demi-milliard d'euros, prix gonflés... Ce qu'il faut savoir sur ce scandale qui ébranle l'Europe",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3I1bEtKelFaTVIxeTdrTVNMT2t1c19TSmlwUnZ2UUdYNlpQNkkwTXB2eTV4T2lOQS1SM1JyM0d3eU1Hb1hWdkNiODJTMUZQR2N4VmZqeW8weW1CLXJja2VRQzctcjhKTVVMLUJpb09hajZNUTlvUFVIcC01TExSYnJBTTR5ZFg0eWFVTFBOeC1qbUtaMHJhNkRfRmVhaU14MVIzQ0xxcVVrUExVRDl3UlhkUXM?oc=5",
+  "media": "cnews.fr",
+  "date": "2026-11-25T16:47:37Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4918,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4918,
+   "matieres_premieres_aromatiques": 0.473,
+   "tendances_gout_odorat": 0.4479,
+   "mouvements_entreprises_ff": 0.4749,
+   "hors_perimetre": 0.3739
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

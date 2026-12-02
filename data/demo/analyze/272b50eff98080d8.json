@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "272b50eff98080d8",
+  "titre": "Dupes : que valent vraiment les copies de parfums ?",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnlHNFpJYkZNeThBdC16VUx4UGRxR0xSQXV6MUl3dDJ6cTVKUFB5d0h3MER0bm9PWkRkR0dUNi1YWHZXZEswMmhKOE5KTzF6eUF4Zkc0MHpoVHZpQnJyMlcta01zNHVJQU5iWnRxRDVWWTVJcVlIWFpzSWtVR1pzTEFGNWd4VDZ2QnFWdXo5NnVYNGF4Z2Y4Z3dHRkRIYWhPdGEtUVB2Y2tvSGdwS0NhaEY2YmhfbnF2dDZsYWl4YkhGdw?oc=5",
+  "media": "rts.ch",
+  "date": "2026-12-01T21:00:10Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5225,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4483,
+   "matieres_premieres_aromatiques": 0.4589,
+   "tendances_gout_odorat": 0.472,
+   "mouvements_entreprises_ff": 0.5225,
+   "hors_perimetre": 0.3647
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

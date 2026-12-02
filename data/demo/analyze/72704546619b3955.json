@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "72704546619b3955",
+  "titre": "Marché de l’acide mandélique à l’horizon 2035 : la demande de soins de qualité clinique soutient la croissance - Actualités et statistiques",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUpsbUlTNjlUbkVKb1FWWWptcHZTdFBpZW54cUdYWkZ0V3BzUUFXMmgwbVhfZ1V2bHlFQ0lhWGExWkhYOVBzUjVpd0xuY1RmWVB0VlFfUGxjdXRuYlpESzhQajdvWU9ZTXJ5U0VDT0FMTnh4bklOVHJyUi1jYUlrb2t5VEpQajR4bjlBOVltMzV2Z3hlcDdSeWlERGlub0Nya1pzdFVqdG0yZW5fWGIySExlOTBrQQ?oc=5",
+  "media": "indexbox.io",
+  "date": "2026-11-27T16:41:04Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4268,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3361,
+   "matieres_premieres_aromatiques": 0.4268,
+   "tendances_gout_odorat": 0.4207,
+   "mouvements_entreprises_ff": 0.3797,
+   "hors_perimetre": 0.3065
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

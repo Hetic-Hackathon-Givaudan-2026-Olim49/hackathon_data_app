@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c4d1ed2dd82af841",
+  "titre": "INFO BFM BUSINESS. Une croissance annuelle de 30%: le fonds Weinberg poursuit ses emplettes dans les parfums de niche en rachetant État Libre d'Orange",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOREc2TTZndGlmYk9kMUF5clphaktPTVd5NVBKVmlwdlBwZV9rOVpDcjNCZ3dCcG1UYzVrRW1YNGVvVVRQS3RONy1TT2ZpazA2bzEtekJGT3Y4YlNtNHRsck5jN0pUUkZMLVdsTUJjSzVGV1VHNGlWY0pJOWhfTkxuZE92VUY2RXF0aENici1Cc2JsQkZYRVJRY3ROaUdOdEd6UTF2ZUQyRE1taW9XUjdMQlE5VUVvd1ZQeFV1cnIyM2FrbWxXTExLVm5jRmY0RW9rUUwyTkNqUnVIdjF4dGt3?oc=5",
+  "media": "bfmtv.com",
+  "date": "2026-11-25T04:57:29Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5438,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.391,
+   "matieres_premieres_aromatiques": 0.4725,
+   "tendances_gout_odorat": 0.5145,
+   "mouvements_entreprises_ff": 0.5438,
+   "hors_perimetre": 0.3644
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

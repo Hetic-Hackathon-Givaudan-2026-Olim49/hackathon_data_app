@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "567cf6d779ef64c8",
+  "titre": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVhVMjk2WXlGbmNqNnc4alhmdG9CNnJCWFNuRWpyOFJDLUNhdGpBMncweXJsZ2t4YldlVUNGdmU5R0MydHV5WWNLYnNOY0M5ak1YWFdHa2ZmQmlhN0lEb1Q2R3lCX2xWNmkzQWtJMWdEUWV4TFZWdlpZRUpvTEphVmhJZEJJWTlubmdkUEp1U3RpeHQyX3FmZjNUckp3VW1xbVdDUElqYmVCd2ZGczB3Y0NHRXhVUU8wMnFIOWI3eVF1UU9UcDNyOWJ4OEtaM0JDS2t2Tmhmbm0za0ZpcGdz?oc=5",
+  "media": "lemondedutabac.com",
+  "date": "2026-11-30T05:57:44Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5533,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5533,
+   "matieres_premieres_aromatiques": 0.4981,
+   "tendances_gout_odorat": 0.5179,
+   "mouvements_entreprises_ff": 0.4532,
+   "hors_perimetre": 0.347
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "38a235a15ad17f46",
+  "titre": "Les amateurs de café ne jurent plus que par cette De’Longhi Magnifica S avec broyeur à prix réduit ce lundi",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeHk3bEhPMGEwT0ZhaGViTEZ5MlllejdXQzF4Q0R0ZE55c1JBR1JoazdLUk5EWXl0Vl9reHJyOW5iWkdUdF92QUF1cnpzQ2hYdTM1Zi1tcEtJZHpwVG1Db29Tc0Z2SldiM2x5MjdLbE1xaWlWLUVrWnFVRDRITUJfY1Z1SXhrSW9fX1dQR2NjanlOcjd1WXJjMHZJc1Y3b0NrWDlsaEpXdzUybmlWMWlWOTVwOXFjOTBWWjA5VTA4VWhaUXktUGZZTDdzNUwyd3ota00yaE1GMzB2X0wtQnM3QmZRdklUQUxpZGRLZVg0YUJDLUtwQkNQakRubFMzYkEtZmdpcXhTbTJTSGo1MkswSlRpTUFqajBLUVkzX2NkMlhiMFdkM19QUzd3?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-30T05:37:02Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4667,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3675,
+   "matieres_premieres_aromatiques": 0.4667,
+   "tendances_gout_odorat": 0.4163,
+   "mouvements_entreprises_ff": 0.4274,
+   "hors_perimetre": 0.3887
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

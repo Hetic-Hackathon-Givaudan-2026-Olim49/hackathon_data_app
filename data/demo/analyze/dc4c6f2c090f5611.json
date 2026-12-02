@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "dc4c6f2c090f5611",
+  "titre": "Grâce à la nutrition spécialisée, Danone répond aux enjeux du vieillissement de la population, et stimule sa croissance",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaGQyc29XcEpTOF9Nemc0UVpuZ2FXNWxVQ0Rzc1FQSGdVdXdBeklnR3lGLTZFd2lFbWxTcmtwSXFBQm84TEpaMXYxT3VIVVNmRDRCQTg5UG50N0ZvbnZWaTZDVUxQcllyRDU4Z0ZjWHRHc016NkQ5bmlfZFN3ZVZ4b1BVeUpkRWh5RUhabHBMZU0tTDd4bkRJRy16M2ZvWkgtNU44Vm8zOWZCNHMweHB2aUpRYURHOHBqajVOa01oa3psLWR5X2pLSngtS3kzT2VCNUlZR240TUNaQmx4OXJCZkNVRVlsSjBtTFItZlZXcU1mMnhwdEtWMXl5UURxZlY0R3lBMnBtdHFwQnRpMXh1SG9McWdmUlZfblE?oc=5",
+  "media": "investir.lesechos.fr",
+  "date": "2026-11-26T13:35:41Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5065,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4544,
+   "matieres_premieres_aromatiques": 0.3766,
+   "tendances_gout_odorat": 0.5065,
+   "mouvements_entreprises_ff": 0.4919,
+   "hors_perimetre": 0.3447
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

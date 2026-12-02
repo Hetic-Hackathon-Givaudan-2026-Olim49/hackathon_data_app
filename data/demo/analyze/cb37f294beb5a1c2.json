@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "cb37f294beb5a1c2",
+  "titre": "Calendrier de l'Avent beauté et maquillage : valeur annoncée, contenu différent, cosmétiques non conformes, calendriers pour enfants et unboxings : ce que dit la loi et ce que risquent vendeurs et influenceurs (2026)",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1FYa1V6NGdtR0tSUVk1UkVmVjAtUHh2TUlhNEJTQzZvTmpocW8yUGo3X3ZjbVBlSnY3OHg3RlgzRlYxd2VFMEd6eE1aOWRSNnphWVFpc050RzBYYXNJWUFOMDVSUWtUOHVzQ2o1cXpDRWVOemFDMTBaSW14TGpQSWY1QTdJSVFsWTZjWm9IclF0MGJaZGVLQnU5N0xXYjJhRE9Pc0tBbjZsN1BzVWtoUUdaUVVJOE8wSnNvajhacWY3a2x1c0VkSlFCekxqbmFuWl9TT3JLZS0?oc=5",
+  "media": "kohenavocats.com",
+  "date": "2026-11-29T07:10:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5182,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5182,
+   "matieres_premieres_aromatiques": 0.4306,
+   "tendances_gout_odorat": 0.4258,
+   "mouvements_entreprises_ff": 0.4583,
+   "hors_perimetre": 0.3758
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

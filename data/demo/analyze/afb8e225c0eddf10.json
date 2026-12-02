@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "afb8e225c0eddf10",
+  "titre": "Cigarettes électroniques et produits du tabac chauffé : un « piège » pour les jeunes.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGEzaVVfcW45SzlwUWNpb25OU09MQTJiTEVQTjJwMTJJX2xWNy05YnRfSnlnY2M1NzZ6eXlnNFRRSDV4bG1TbmxfTnkzMVVYR0Zjby1IdDV3TEdfT2hmTV9iY0I1U2ZoZDl2SGRVZzYwNTBKTHkxSWdBOWVHbVpDN3pQSktqMl9MeUE?oc=5",
+  "media": "vietnam.vn",
+  "date": "2026-11-30T13:27:05Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4729,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4042,
+   "matieres_premieres_aromatiques": 0.394,
+   "tendances_gout_odorat": 0.4729,
+   "mouvements_entreprises_ff": 0.3943,
+   "hors_perimetre": 0.4304
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

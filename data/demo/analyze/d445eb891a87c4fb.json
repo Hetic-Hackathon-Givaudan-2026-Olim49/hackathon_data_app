@@ -1,0 +1,518 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "d445eb891a87c4fb",
+  "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5",
+  "media": "premiumbeautynews.com",
+  "date": "2026-12-01T07:37:55Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.6037,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5545,
+   "matieres_premieres_aromatiques": 0.4233,
+   "tendances_gout_odorat": 0.6037,
+   "mouvements_entreprises_ff": 0.5906,
+   "hors_perimetre": 0.3988
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+    "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "categories_produits": [
+    "parfumerie_fine"
+   ],
+   "pays": [
+    "MONDE"
+   ],
+   "ingredients_notes": [
+    "alcool"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "LVMH (parfums et cosmétiques)",
+   "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/dior",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.688
+  },
+  {
+   "nom": "Puig",
+   "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/puig",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.661
+  },
+  {
+   "nom": "Chanel",
+   "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/chanel",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.63
+  },
+  {
+   "nom": "Coty",
+   "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/coty",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.588
+  },
+  {
+   "nom": "Natura &Co",
+   "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openbeautyfacts.org/brand/natura",
+   "categories": [
+    "parfumerie_fine"
+   ],
+   "pays": [],
+   "score": 1.525
+  }
+ ],
+ "fiches": [
+  {
+   "id": "d445eb891a87c4fb--lvmh-parfums-et-cosmetiques",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "LVMH (parfums et cosmétiques)",
+    "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/dior",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.688
+   },
+   "opportunite": {
+    "entreprise": "LVMH (parfums et cosmétiques)",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "LVMH pourrait devoir rééquilibrer les notes olfactivées de ses parfums pour compenser l'absence d'alcool dans les formulations adaptées aux sprays.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment l'absence d'alcool dans les formulations de sprays influence-t-elle vos stratégies olfactivées ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment l'absence d'alcool dans les formulations de sprays influence-t-elle vos stratégies olfactivées ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence LVMH (parfums et cosmétiques) (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/dior"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--puig",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Puig",
+    "raison": "Catégories communes : Parfumerie fine (5 produits sur 11 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/puig",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.661
+   },
+   "opportunite": {
+    "entreprise": "Puig",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Puig pourrait avoir besoin de modifier la diffusion olfactive de ses parfums pour s'adapter aux technologies de sprays sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Puig (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/puig"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--chanel",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Chanel",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 26 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/chanel",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.63
+   },
+   "opportunite": {
+    "entreprise": "Chanel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Chanel pourrait devoir ajuster la tenue olfactive de ses parfums pour s'adapter aux formulations sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment la transition vers des formulations sans alcool affecte-t-elle la tenue de vos parfums ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment la transition vers des formulations sans alcool affecte-t-elle la tenue de vos parfums ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Chanel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/chanel"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--coty",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.588
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait avoir besoin de rééquilibrer les notes olfactivées de ses parfums pour compenser l'absence d'alcool dans les sprays.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels ajustements olfactivés pourriez-vous envisager pour vos parfums sans alcool ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels ajustements olfactivés pourriez-vous envisager pour vos parfums sans alcool ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d445eb891a87c4fb--natura-co",
+   "signal": {
+    "titre": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+    "media": "premiumbeautynews.com",
+    "date": "2026-12-01T07:37:55Z",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.6037,
+   "ce_que_ca_implique": "Les parfumeurs doivent s'adapter aux formulations sans alcool, ce qui affecte la diffusion et la tenue olfactive.",
+   "faits": [
+    {
+     "enonce": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "citation": "Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Aptar Beauty développe des technologies de sprays adaptées aux parfums sans alcool.",
+     "consequence": "Nouveaux défis techniques pour les parfumeurs dans la diffusion et la tenue des parfums sans alcool.",
+     "impact_sensoriel": "Possibilité de modification de la diffusion olfactive et de la tenue ; nécessité de rééquilibrer les notes pour compenser l'absence d'alcool."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "parfumerie_fine"
+    ],
+    "pays": [],
+    "score": 1.525
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait devoir modifier la diffusion olfactive de ses parfums pour s'adapter aux technologies de sprays sans alcool.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels sont les défis liés à la diffusion des parfums sans alcool dans vos gammes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": {
+    "id": "d445eb891a87c4fb",
+    "nb_articles": 2,
+    "nb_medias": 2,
+    "sources": [
+     {
+      "type": "article",
+      "libelle": "premiumbeautynews.com — Aptar Beauty adapte ses technologies de sprays aux parfums sans alcool",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeWJMNG1vNkZLVU8yMFROWTdiR3ZlMVdxblNiU095V2x2VzhEOHEwd0VSMWUwamM4UDBsRWpjSFFIcHdWa3NjdXluOEw1ZzNlbzZ3VE43SnBmV3ZGUDZ1WXAtNE1DeDVpTi1uLUVtVlNud2pp?oc=5"
+     },
+     {
+      "type": "article",
+      "libelle": "usinenouvelle.com — Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5"
+     }
+    ]
+   }
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 3
+  },
+  "bascules_llm": []
+ }
+}

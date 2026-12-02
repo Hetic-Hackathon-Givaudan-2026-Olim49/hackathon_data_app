@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "5970d084c17bd21f",
+  "titre": "Loire-Atlantique : les ouvriers de l'usine LU en grève depuis une semaine pour les salaires",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnlkSWVKQmM2NVJGSFBVX0xYaVBlcWFTcU05YXNrVUg4NWtJb2FIU1NZc1RsdGJQbXkzb0N0US0za1d5SjdJTVd2UGdoVWlaSVViTTRQX0FCSlc0RldYZ25lU0NKZGtlMFp5YW85VkVyelFSek9yVF96NmJMRnYwbmMtcjRCLU0wemlWMGtmekVHUEZiM1FVcEd5VFF0bTVtbzdiRTdfZ21rS3RRTHhtS0VvSWlXQXBxU3Q0Mmx3?oc=5",
+  "media": "hitwest.ouest-france.fr",
+  "date": "2026-12-01T16:25:29Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4187,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.35,
+   "matieres_premieres_aromatiques": 0.3509,
+   "tendances_gout_odorat": 0.345,
+   "mouvements_entreprises_ff": 0.4187,
+   "hors_perimetre": 0.392
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}
