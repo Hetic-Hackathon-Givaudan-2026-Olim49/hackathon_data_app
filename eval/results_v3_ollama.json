@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-02T01:49:54+00:00",
+  "api": "http://localhost:8005",
+  "entrees_evaluees": 20,
+  "erreurs_api": 0,
+  "filtre": {
+    "vrais_positifs": 11,
+    "faux_positifs": 0,
+    "faux_negatifs": 2,
+    "vrais_negatifs": 7,
+    "precision_pct": 100.0,
+    "rappel_pct": 84.6,
+    "famille_exacte_pct": 90.9
+  },
+  "entreprises": {
+    "retournees": 50,
+    "justifiees_source_verifiable": 50,
+    "justifiees_pct": 100.0,
+    "urls_verifiees_en_ligne": false,
+    "attendues_retrouvees_pct": 36.7
+  },
+  "json": {
+    "valides": 32,
+    "invalides": 0,
+    "valides_pct": 100.0
+  },
+  "llm": {
+    "appels_par_fournisseur": {
+      "ollama:qwen3:8b": 32
+    },
+    "bascules": 0
+  },
+  "etape5": {
+    "hypotheses_proposees": 50,
+    "conservees": 50,
+    "rejetees": 0,
+    "par_regle": {
+      "gout_odeur_formulation": {
+        "nombre": 0,
+        "pct_des_proposees": 0.0
+      },
+      "sens_variation": {
+        "nombre": 0,
+        "pct_des_proposees": 0.0
+      },
+      "nombre_absent_des_faits": {
+        "nombre": 0,
+        "pct_des_proposees": 0.0
+      },
+      "fenetre_corrigee": {
+        "nombre": 11,
+        "pct_des_proposees": 22.0
+      },
+      "autres_etape5": {
+        "nombre": 0,
+        "pct_des_proposees": 0.0
+      }
+    },
+    "rejets": [
+      {
+        "id_actualite": "n06",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (avant l'obligation en 2027) » remplacée par « inconnu » (Nestlé) : année absente des faits : 2027"
+      },
+      {
+        "id_actualite": "n06",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (avant l'obligation en 2027) » remplacée par « inconnu » (Danone) : année absente des faits : 2027"
+      },
+      {
+        "id_actualite": "n06",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (avant l'obligation en 2027) » remplacée par « inconnu » (Carrefour (marques propres)) : année absente des faits : 2027"
+      },
+      {
+        "id_actualite": "n06",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (avant l'obligation en 2027) » remplacée par « inconnu » (Mondelēz International) : année absente des faits : 2027"
+      },
+      {
+        "id_actualite": "n06",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (avant l'obligation en 2027) » remplacée par « inconnu » (Mars) : année absente des faits : 2027"
+      },
+      {
+        "id_actualite": "n08",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (en fonction de la mise en place de la taxe) » remplacée par « inconnu » (Nestlé) : aucune date ni durée dans les faits"
+      },
+      {
+        "id_actualite": "n08",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (en fonction de la mise en place de la taxe) » remplacée par « inconnu » (Mondelēz International) : aucune date ni durée dans les faits"
+      },
+      {
+        "id_actualite": "n08",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (en fonction de la mise en place de la taxe) » remplacée par « inconnu » (PepsiCo) : aucune date ni durée dans les faits"
+      },
+      {
+        "id_actualite": "n08",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (en fonction de la mise en place de la taxe) » remplacée par « inconnu » (Mars) : aucune date ni durée dans les faits"
+      },
+      {
+        "id_actualite": "n08",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 0-12 mois (en fonction de la mise en place de la taxe) » remplacée par « inconnu » (General Mills) : aucune date ni durée dans les faits"
+      },
+      {
+        "id_actualite": "n12",
+        "regle": "fenetre_corrigee",
+        "rejet": "5 : fenêtre d'action « 2026-03-31 à 2036-03-31 (durée des licences exclusives) » remplacée par « inconnu » (L'Oréal) : aucune date ni durée dans les faits"
+      }
+    ]
+  },
+  "hypotheses_exportees": 50,
+  "erreurs": []
+}

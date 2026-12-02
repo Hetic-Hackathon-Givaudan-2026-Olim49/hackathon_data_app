@@ -100,7 +100,7 @@ Deux notions distinctes, souvent confondues.
 | Seuil | Valeur | Comment il a été fixé | Sur quelles données | Limites |
 |---|---|---|---|---|
 | Filtre | **0,50** | Réglé à la main sur les scores de titres types, puis confronté au jeu de référence. Les deux erreurs V2 sont de part et d'autre, à moins de 0,03 : le monter perdrait n03 (vanille, 0,506, pertinente), le baisser rapprocherait n02 (non pertinente, 0,462). | Jeu de référence : 20 actualités (13 pertinentes, 7 non). | Trop peu d'exemples pour l'optimiser sans surapprendre ; réglable par langue (`FILTER_THRESHOLD_FR/EN`). |
-| Regroupement | **0,75** | Le seuil le plus bas sans regroupement erroné : à 0,80 on manque des reprises, à 0,72 on mélange deux promotions De'Longhi distinctes. Comparaison au seul meneur (évite l'effet de chaîne). | Démo figée : 58 articles, groupes vérifiés à la main (cacao 4, cordons-bleus 3, agrumes 2). | Entre deux erreurs, on préfère le doublon manqué (une analyse de trop) au faux regroupement (un événement masqué). |
+| Regroupement | **0,75** | Le seuil le plus bas sans regroupement erroné : à 0,80 on manque des reprises, à 0,72 on mélange deux promotions De'Longhi distinctes. Comparaison au seul meneur (évite l'effet de chaîne). | Démo figée du 12/11 : 58 articles, groupes vérifiés à la main (cacao 4, cordons-bleus 3, agrumes 2). | Entre deux erreurs, on préfère le doublon manqué (une analyse de trop) au faux regroupement (un événement masqué). |
 | Zone de validation | **0,62–0,88** | Encadre la zone d'incertitude observée (0,64–0,74), où vrais doublons à titres différents et événements distincts du même thème se mélangent. Les paires de cette zone sont présentées pour annotation. | 63 paires pré-annotées par un LLM ; 51 à revoir dans `/admin/clusters`. | Le seuil proposé par le LLM (0,656) est trop indulgent : il reste indicatif tant que les avis humains sont rares. Jamais appliqué automatiquement. |
 
 ---
@@ -116,15 +116,19 @@ Deux notions distinctes, souvent confondues.
   URL), JSON valides, entreprises attendues retrouvées, hypothèses plausibles (notation humaine du
   CSV).
 
-| Critère | V2 (`qwen3:8b` local) | V3 (Groq `gpt-oss-120b`, règles de l'étape 5) |
-|---|---|---|
-| Précision du filtre | 92,3 % | **100 %** |
-| Rappel du filtre | 92,3 % | 84,6 % |
-| Famille exacte | 91,7 % | 90,9 % |
-| Entreprises justifiées | 100 % (60/60) | 100 % (55/55) |
-| JSON valides | 100 % | 100 % (33/33) |
-| Entreprises attendues retrouvées | 36,7 % | **40,8 %** |
-| Hypothèses plausibles | 43 % (25/58) | en cours de notation (52 hypothèses) |
+| Critère | V2 (`qwen3:8b`) | V3 (Groq `gpt-oss-120b`) | V3 (`qwen3:8b`) |
+|---|---|---|---|
+| Précision du filtre | 92,3 % | **100 %** | **100 %** |
+| Rappel du filtre | 92,3 % | 84,6 % | 84,6 % |
+| Famille exacte | 91,7 % | 90,9 % | 90,9 % |
+| Entreprises justifiées | 100 % (60/60) | 100 % (55/55) | 100 % (50/50) |
+| JSON valides | 100 % | 100 % (33/33) | 100 % (32/32) |
+| Entreprises attendues retrouvées | 36,7 % | **40,8 %** | 36,7 % |
+| Hypothèses plausibles | 43 % (25/58) | à noter (52) | à noter (50) |
+
+À modèle identique (`qwen3:8b`), la V3 retrouve les mêmes entreprises que la V2 : le gain de la
+colonne Groq vient du modèle. Le filtre ne dépend pas du LLM : mêmes résultats dans les deux
+colonnes V3.
 
 **Limites à dire d'emblée** :
 
@@ -132,14 +136,16 @@ Deux notions distinctes, souvent confondues.
 2. **Titres modifiés** : en V3, `/analyze` relit le titre sur la page ; deux pages ont changé depuis
    l'annotation (n10 cacao devenu « Cocoa Futures at Over 4-Month Low », n11). Le filtre n'a pas
    changé, ses entrées oui.
-3. **Modèle changé** : V2 et V3 n'utilisent pas le même LLM ; l'écart mêle modèle et règles. Une
-   évaluation V3 avec `qwen3:8b` isole l'effet des règles (voir README, section 7).
+3. **Modèle changé** : la colonne Groq mêle effet du modèle et effet du code ; la colonne
+   `qwen3:8b` (même modèle que la V2) isole l'effet du code.
 4. **Annotation sans expert métier**, et score mesuré sur le jeu qui a servi aux corrections
    (optimiste) ; un jeu de test séparé reste à constituer.
 
-**Règles de l'étape 5** (V3) : 0 rejet pour « nombre absent des faits » (contrôle pas trop strict),
-2 faux rejets du « sens de variation » corrigés (la règle confondait « augmenter le dosage » et une
-hausse de prix), 5 fenêtres d'action remises à « inconnu » faute de date dans les faits.
+**Règles de l'étape 5** (V3) : 0 rejet pour « nombre absent des faits » avec les deux modèles
+(contrôle pas trop strict) ; 2 faux rejets du « sens de variation » avec Groq, corrigés (la règle
+confondait « augmenter le dosage » et une hausse de prix) ; fenêtres d'action remises à « inconnu »
+faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus volontiers une
+échéance.
 
 ---
 
@@ -323,7 +329,9 @@ curl -s -X POST http://localhost:8001/analyze -H 'Content-Type: application/json
 ngrok http 8001
 ```
 
-`caffeinate -i` (macOS) empêche la mise en veille pendant la démo. Le mode démo renvoie 409 aux
+Jeu de démo actuel (02/12) : 116 actualités Google News, 46 retenues, 42 événements, 6 analysées,
+19 fiches (titre seul, confiance « moyen » au plus). `caffeinate -i` (macOS) empêche la mise en
+veille pendant la démo. Le mode démo renvoie 409 aux
 avis des commerciaux (fiches figées, non stockées) : le dire si on montre ce bouton.
 
 ---

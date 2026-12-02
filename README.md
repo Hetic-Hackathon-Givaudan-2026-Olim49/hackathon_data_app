@@ -243,7 +243,7 @@ article, donc des doublons dans les rapports, et autant d'analyses LLM.
   au même moment** (même acteur, même annonce). Même thème ne suffit pas : la récolte de cacao en
   baisse et le prix du cacao en baisse sont deux événements ; deux promotions De'Longhi chez deux
   enseignes aussi.
-- **Calibrage du seuil (2026-12-01, démo figée, 58 articles)** :
+- **Calibrage du seuil (2026-12-01, démo figée du 12/11, 58 articles)** :
 
   | Seuil | Groupes obtenus | Regroupements erronés |
   |---|---|---|
@@ -392,7 +392,7 @@ python -m veille.worker --once
 |---|---|---|
 | Live | défaut | GDELT + LLM hébergé (bascule vers Ollama) en direct ; résultats stockés en SQLite. |
 | Continu | `CONTINUOUS_MODE=true` | Live + collecte toutes les 15 min et file d'analyse (voir section 3). |
-| Démo | `DEMO_MODE=true` dans `.env` | Rejoue les sorties figées de `data/demo/` (58 actualités réelles du 12/11/2026, 31 retenues, 6 analysées, 27 fiches). Ni réseau ni LLM. `/analyze` n'accepte que les URL de `data/demo_news.json` (404 sinon) ; les retours sur une fiche figée sont refusés (409), car elle n'est pas en base. |
+| Démo | `DEMO_MODE=true` dans `.env` | Rejoue les sorties figées de `data/demo/` (116 actualités réelles collectées le 02/12/2026, 46 retenues, 6 analysées, 19 fiches). Ni réseau ni LLM. `/analyze` n'accepte que les URL de `data/demo_news.json` (404 sinon) ; les retours sur une fiche figée sont refusés (409), car elle n'est pas en base. |
 | Dummy | `DUMMY_MODE=true`, ou `?dummy=true` sur un appel | Réponses factices conformes au contrat (marquées `[DUMMY]`). |
 
 Au démarrage, l'API vérifie Ollama, `bge-m3` et les fournisseurs LLM utilisables (présence des clés,
@@ -533,22 +533,32 @@ existantes s'il est relancé.
 
 ### Mesures automatiques sur le jeu de démo (sans vérité terrain)
 
-Mesures produites par le système lui-même sur `data/demo/` (12/11/2026, régénérée avec les
-corrections a et b, `qwen3:8b` local, `bge-m3`, seuil 0,50). La démo figée n'a pas encore été
-régénérée avec le modèle hébergé ni avec le regroupement. Elles ne disent rien de la pertinence : seulement de la robustesse technique.
+Mesures produites par le système lui-même sur `data/demo/` (jeu régénéré le 02/12/2026 : Google
+News, `qwen3:8b` local, `bge-m3`, seuil 0,50, regroupement à 0,75, règles de l'étape 5). Elles ne
+disent rien de la pertinence : seulement de la robustesse technique.
 
-| Mesure | Valeur |
-|---|---|
-| Actualités collectées / retenues par le filtre | 58 / 31 |
-| Actualités analysées (sélection alternée par famille) | 6 (4 familles) |
-| Sorties JSON valides du premier coup | 18 / 18 (100 %) |
-| Fiches produites | 27 |
-| Entreprises avec `raison` + `source` URL | 27 / 27 (100 %) |
-| Rejets par les contrôles après coup | 0 (1 rejet sur une génération précédente : hypothèse citant une entreprise hors entrées) |
-| Durée moyenne d'analyse d'une actualité (MacBook, CPU/GPU Apple) | ≈ 40 à 75 s |
+| Mesure | Jeu du 12/11 (V2) | Jeu du 02/12 (V3) |
+|---|---|---|
+| Actualités collectées / retenues par le filtre | 58 / 31 | 116 / 46 |
+| Événements (après regroupement) | — | 42 |
+| Actualités analysées (sélection alternée par famille) | 6 (4 familles) | 6 (4 familles) |
+| Sorties JSON valides du premier coup | 18 / 18 (100 %) | 17 / 17 (100 %) |
+| Fiches produites | 27 | 19 (dont 5 avec un groupe de 2 articles) |
+| Entreprises avec `raison` + `source` URL | 27 / 27 (100 %) | 19 / 19 (100 %) |
+| Rejets par les contrôles après coup (dont règles de l'étape 5) | 0 | 0 |
+| Durée moyenne d'analyse d'une actualité (MacBook, `qwen3:8b`, titre seul) | ≈ 40 à 75 s | ≈ 50 s |
 
-Toutes ces actualités venaient du repli Google News (GDELT bloqué) : le texte des articles n'a pas pu
-être lu et la confiance est plafonnée à « moyen ».
+Toutes ces actualités viennent de Google News : le texte des articles n'a pas pu être lu (lien de
+redirection) et la confiance est plafonnée à « moyen ». La nuit du 02/12, GDELT répondait « aucun
+résultat » à des requêtes sur 7 jours au lieu de refuser : ces réponses ne déclenchent pas le repli,
+et la collecte n'avait ramené qu'un article. Le jeu a donc été construit en interrogeant directement
+Google News (même code, source remplacée le temps de la construction). Une actualité analysée sur
+six (sanctions sur les cosmétiques en Asie du Sud-Est) n'a produit aucune fiche : aucune entreprise
+de la base ne correspondait.
+
+Régénérer : `python -m veille.demo build --periode 7d --max-actualites 6` (avec `LLM_PROVIDER` au
+choix : `groq` si le quota le permet, sinon `ollama`). Le dossier `data/demo/analyze/` est vidé
+avant écriture : il contient exactement un fichier par actualité figée.
 
 ### Résultats sur le jeu de référence (V2)
 
@@ -556,19 +566,29 @@ Mesurés le 12/11/2026 sur les 20 actualités de `eval/reference_set.json` (13 p
 pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détail :
 `eval/results_v2_avant.json` et `eval/hypotheses_to_rate_v2_avant.csv` (58 hypothèses).
 
-| Critère | Résultat V2 | V3 |
-|---|---|---|
-| Précision du filtre | **92,3 %** (VP 12, FP 1) | **100 %** (VP 11, FP 0) |
-| Rappel du filtre (information) | 92,3 % (FN 1, VN 6) | 84,6 % (FN 2, VN 7) |
-| Famille exacte (sur les vrais positifs) | **91,7 %** (11/12) | **90,9 %** (10/11) |
-| Entreprises justifiées (raison + source URL) | **100 %** (60/60) | **100 %** (55/55) |
-| Sorties JSON valides | **100 %** (38/38, 0 rejet) | **100 %** (33/33) |
-| Entreprises attendues retrouvées | **36,7 %** | **40,8 %** |
-| Hypothèses produites | 58 | 52 (54 proposées, 2 rejetées par les règles de l'étape 5) |
-| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) | à noter (`eval/hypotheses_to_rate.csv`) |
-| Erreurs API | 0 | 0 |
+| Critère | Résultat V2 (`qwen3:8b`) | V3 (Groq `gpt-oss-120b`) | V3 (`qwen3:8b`) |
+|---|---|---|---|
+| Précision du filtre | **92,3 %** (VP 12, FP 1) | **100 %** (VP 11, FP 0) | **100 %** (VP 11, FP 0) |
+| Rappel du filtre (information) | 92,3 % (FN 1, VN 6) | 84,6 % (FN 2, VN 7) | 84,6 % (FN 2, VN 7) |
+| Famille exacte (sur les vrais positifs) | **91,7 %** (11/12) | **90,9 %** (10/11) | **90,9 %** (10/11) |
+| Entreprises justifiées (raison + source URL) | **100 %** (60/60) | **100 %** (55/55) | **100 %** (50/50) |
+| Sorties JSON valides | **100 %** (38/38, 0 rejet) | **100 %** (33/33) | **100 %** (32/32) |
+| Entreprises attendues retrouvées | **36,7 %** | **40,8 %** | **36,7 %** |
+| Hypothèses produites | 58 | 52 (54 examinées, 2 rejetées à tort, voir plus bas) | 50 (0 rejet ; 11 fenêtres corrigées) |
+| Hypothèses plausibles (notation par un LLM indépendant, sans expert métier) | **43 %** (25/58) | à noter (`eval/hypotheses_to_rate.csv`) | à noter (`eval/hypotheses_to_rate_v3_ollama.csv`) |
+| Erreurs API | 0 | 0 | 0 |
 
-**Colonne V3.** Mesurée le 01/12/2026 sur les mêmes 20 actualités, avec le code de la branche
+**Colonne V3 (`qwen3:8b`).** Mesurée le 02/12/2026 avec le même modèle local que la V2, Ollama seul
+(32 appels, sans bascule), règle du sens de variation corrigée comprise. Détail :
+`eval/results_v3_ollama.json`. Elle isole l'effet du code V3 (règles de l'étape 5, relecture des
+pages) de celui du modèle : à modèle identique, les entreprises attendues retrouvées sont les mêmes
+qu'en V2 (36,7 %) ; le gain de la colonne Groq (40,8 %) vient donc du modèle. Le filtre donne les
+mêmes résultats dans les deux colonnes V3 (il ne dépend pas du LLM). Les règles n'ont rejeté aucune
+hypothèse ; la règle de fenêtre en a corrigé 11 (22 %) : n06 (« avant l'obligation en 2027 », année
+absente des faits), n08 (« 0-12 mois », aucune date dans les faits), n12 (« 2026-03-31 à
+2036-03-31 », dates absentes des faits extraits). La qualité des hypothèses reste à noter.
+
+**Colonne V3 (Groq).** Mesurée le 01/12/2026 sur les mêmes 20 actualités, avec le code de la branche
 `veille-ciblage-continu` (règles de l'étape 5 comprises) et le modèle hébergé Groq
 (`openai/gpt-oss-120b`) **seul, sans bascule** : 33 appels, tous servis par Groq. Détail :
 `eval/results_v3.json`. Deux différences rendent la comparaison imparfaite :
@@ -708,7 +728,7 @@ jeu de test séparé.
 ## 8. Limites et risques
 
 - **Qualité des hypothèses** : mesurée à 43 % d'hypothèses plausibles en V2 avec `qwen3:8b` local ;
-  la V3 (modèle hébergé + règles de l'étape 5) est en cours de notation (section 7). Les contrôles après coup limitent les inventions, pas
+  la V3 (Groq et `qwen3:8b`, règles de l'étape 5) est à noter (section 7). Les contrôles après coup limitent les inventions, pas
   les hypothèses banales. Chaque hypothèse porte une `confiance` et doit être relue par un humain.
 - **Offres gratuites des fournisseurs LLM** : prévues pour tester, pas pour la production. Quotas
   imprévisibles. Groq : quota de jetons glissant sur 24 h ; une fois épuisé, attentes de 15 à 27 min
