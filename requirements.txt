@@ -1,10 +1,21 @@
-# Dépendances du RAG existant (FastAPI, Uvicorn, Ollama, ChromaDB)
--r rag/requirements.txt
+# Dépendances directes du projet (veille/, eval/, scripts/, tests/ et le RAG d'origine rag/).
+# Versions installées et testées (Python 3.14). Installation : pip install -r requirements.txt
+# rag/requirements.txt reste inchangé : il ne sert qu'à lancer le RAG seul.
 
-# Brique « Veille par impact »
-httpx>=0.27
-python-dotenv>=1.0
-beautifulsoup4>=4.12
+# --- API --------------------------------------------------------------------------------
+fastapi==0.162.5          # API REST, back-office, documentation /docs
+uvicorn==0.54.0           # serveur ASGI (python -m veille.api)
+pydantic==2.14.3          # modèles de données, validation des sorties JSON du LLM
 
-# Tests
-pytest>=8.0
+# --- Données : collecte, configuration ----------------------------------------------------
+httpx==0.28.1             # GDELT, Google News, pages d'articles, LLM hébergés (Groq, Mistral), eval/run_eval.py
+beautifulsoup4==4.15.0    # extraction du titre et du texte des articles (parseur html.parser intégré)
+python-dotenv==1.2.4      # lecture de .env
+
+# --- IA : embeddings, LLM local, index vectoriel ------------------------------------------
+ollama==0.6.3             # bge-m3 (embeddings du filtre) et qwen3:8b (LLM de repli)
+chromadb==1.5.9           # index vectoriel (familles, entreprises) partagé avec rag/
+numpy==2.5.4              # similarités cosinus (filtre, regroupement)
+
+# --- Tests --------------------------------------------------------------------------------
+pytest==9.2.0             # python -m pytest -q tests (TestClient de FastAPI : utilise httpx)
