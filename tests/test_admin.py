@@ -127,3 +127,25 @@ def test_duplicates_reported_by_sales_are_listed(client):
     assert [d["cle"] for d in data["doublons"]] == ["a1|a2"] and data["paires"] == []
     page = client.get("/admin/clusters", headers=ADMIN_HEADERS).text
     assert "Doublons signalés par les commerciaux (1)" in page and "sous le seuil" in page
+
+
+@pytest.mark.parametrize("route", ["/report", "/admin/kpis"])
+def test_inverted_period_is_rejected_with_explicit_message(route):
+    from veille.api import app
+
+    client = TestClient(app, headers=ADMIN_HEADERS)
+    r = client.get(route, params={"debut": "2026-12-31", "fin": "2026-11-01"})
+    assert r.status_code == 422
+    assert "Période inversée" in r.json()["detail"] and "2026-12-31" in r.json()["detail"]
+    # Bornes égales, dans l'ordre, ou une seule borne : acceptées.
+    for params in ({"debut": "2026-12-01", "fin": "2026-12-01"}, {"debut": "2026-11-01", "fin": "2026-12-31"},
+                   {"debut": "2026-12-31"}, {"fin": "2026-11-01"}):
+        assert client.get(route, params=params).status_code == 200, params
+
+
+def test_kpis_date_only_end_covers_the_day_before_order_check():
+    from veille.api import app
+
+    client = TestClient(app, headers=ADMIN_HEADERS)
+    r = client.get("/admin/kpis", params={"debut": "2026-12-01T12:00", "fin": "2026-12-01"})
+    assert r.status_code == 200
