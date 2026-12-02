@@ -206,7 +206,8 @@ def opportunities(
     return response
 
 
-@app.get("/report", response_model=ReportResponse, tags=["veille"])
+@app.get("/report", response_model=ReportResponse, tags=["veille"],
+         responses={422: {"description": "Paramètre invalide, ou période inversée (debut > fin)."}})
 def report(
     profil_id: str | None = Query(None, description="Ne renvoie que les fiches de ce profil.", examples=["tout"]),
     debut: datetime | None = Query(None, description="Date du signal ≥ debut (ISO 8601).", examples=["2026-11-01"]),
@@ -219,7 +220,7 @@ def report(
     Lecture seule et instantanée. En mode démo : les fiches du jeu figé.
     """
     profil = _profile_or_404(profil_id) if profil_id else None
-    debut, fin = _utc(debut), _utc(fin)
+    debut, fin = _check_order(_utc(debut), _utc(fin))
     mode = _mode(dummy)
     pending = 0
     if mode == "dummy":
@@ -242,6 +243,14 @@ def _utc(value: datetime | None) -> datetime | None:
     if value is None:
         return None
     return value.replace(tzinfo=timezone.utc) if value.tzinfo is None else value
+
+
+def _check_order(debut: datetime | None, fin: datetime | None) -> tuple[datetime | None, datetime | None]:
+    """422 explicite si la période est inversée (sinon : réponse vide sans explication)."""
+    if debut is not None and fin is not None and debut > fin:
+        raise HTTPException(422, f"Période inversée : debut ({debut.isoformat()}) est postérieur à fin "
+                                 f"({fin.isoformat()}). Inversez les deux dates.")
+    return debut, fin
 
 
 def _in_window(date: datetime | None, debut: datetime | None, fin: datetime | None) -> bool:
@@ -284,7 +293,8 @@ def _period(debut: datetime | None, fin: datetime | None) -> tuple[datetime | No
     return debut, fin
 
 
-@app.get("/admin/kpis", response_model=KpiResponse, tags=["back-office"])
+@app.get("/admin/kpis", response_model=KpiResponse, tags=["back-office"],
+         responses={422: {"description": "Paramètre invalide, ou période inversée (debut > fin)."}})
 def admin_kpis(
     debut: datetime | None = Query(None, description="Début (ISO 8601). Défaut : fin − 30 jours.", examples=["2026-11-01"]),
     fin: datetime | None = Query(None, description="Fin (ISO 8601, une date seule couvre la journée). Défaut : maintenant.",
@@ -293,7 +303,7 @@ def admin_kpis(
     """KPI par jour et sur la période : pertinence, correspondance actualité / offre, entreprises,
     fiches utiles, et santé de la collecte (sources, réponses GDELT, bascules LLM, file d'attente).
     Les définitions et limites de chaque KPI sont renvoyées dans `definitions`."""
-    return kpi.compute(*_period(debut, fin))
+    return kpi.compute(*_check_order(*_period(debut, fin)))
 
 
 @app.get("/admin", response_class=HTMLResponse, tags=["back-office"])
