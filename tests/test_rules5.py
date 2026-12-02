@@ -46,6 +46,23 @@ def test_rule_variation_direction_copied_from_facts():
     assert rules5.direction_conflict("baisse attendue", "hausse puis baisse des prix") is None  # faits ambigus
 
 
+def test_rule_variation_ignores_company_actions_n03():
+    # Cas réel (évaluation V3, n03 vanille) : rejeté à tort avant la correction.
+    facts = _facts("Le prix fixé pour la vanille verte est de 10 000 ariary/kg en 2026.",
+                   "Le prix du girofle malgache est d'environ 5,85 USD/kg, en baisse de 6 % sur un an.")
+    hyp = ("Nestlé pourrait réduire l'utilisation de vanille verte en raison des coûts élevés et augmenter "
+           "l'utilisation de girofle malgache comme note épicée, tout en conservant l'équilibre gustatif.")
+    assert rules5.directions(" ".join(f.enonce for f in facts)) == {"baisse"}
+    assert rules5.directions(hyp) == set()  # « augmenter l'utilisation » : action, pas un prix
+    kept, rejects = _run(_opp(hyp, faits=(0, 1)), facts)
+    assert len(kept) == 1 and rejects == []
+    # Un vrai contresens sur le prix du girofle reste rejeté.
+    kept, rejects = _run(_opp("La hausse du prix du girofle pourrait pousser Nestlé vers la vanille.", faits=(1,)), facts)
+    assert kept == [] and "sens de variation" in rejects[0]
+    # Un mot de variation sans prix, production ni demande ne compte pas.
+    assert rules5.directions("Nestlé pourrait augmenter la part d'arôme.") == set()
+
+
 def test_rule_no_premise_absent_from_facts():
     facts = _facts("La production de cacao pourrait chuter de 25 % en Côte d'Ivoire.")
     kept, rejects = _run(_opp("Nestlé pourrait substituer 40 % du cacao par un arôme."), facts)

@@ -555,21 +555,32 @@ pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détai
   le faux positif disparaît). n05 (FDA) reste le second faux négatif. n08 garde la même erreur de
   famille. Un jeu de référence figé (texte archivé) éviterait cette dérive.
 
-**Effet des règles de l'étape 5 (V3).** Part des 54 hypothèses proposées par le LLM :
+**Effet des règles de l'étape 5 (V3), avant et après la correction du sens de variation.** Base :
+54 hypothèses examinées par les contrôles (52 conservées + 2 rejetées). Les deux colonnes viennent
+des **mêmes réponses de Groq** : l'« après » rejoue les contrôles sur les réponses en cache, sans
+nouvel appel (`eval/results_v3.json` → `eval/results_v3_sens_corrige.json`).
 
-| Règle | Rejets | Part |
+| Règle | Avant correction | Après correction |
 |---|---|---|
-| Goût, odeur, formulation (jamais emballage ni communication) | 0 | 0 % |
-| Sens de variation repris des faits | 2 | 3,7 % |
-| Aucune prémisse absente (nombre absent des faits) | 0 | 0 % |
-| Fenêtre d'action datée par les faits (corrigée en « inconnu », hypothèse conservée) | 5 corrections | 9,3 % |
+| Goût, odeur, formulation (jamais emballage ni communication) | 0 rejet (0 %) | 0 rejet (0 %) |
+| Sens de variation repris des faits | 2 rejets (3,7 %), **tous à tort** | 0 rejet (0 %) |
+| Aucune prémisse absente (nombre absent des faits) | 0 rejet (0 %) | 0 rejet (0 %) |
+| Fenêtre d'action datée par les faits (corrigée en « inconnu », hypothèse conservée) | 5 corrections (9,3 %) | 5 corrections (9,3 %) |
+| Fiches produites | 52 | 52 (identiques) |
 
-Le contrôle des nombres n'a rien rejeté : il n'est pas trop strict sur ce jeu. Les **2 rejets du sens
-de variation sont des faux rejets** (n03, vanille) : le seul sens présent dans les faits est la baisse
-du prix du girofle, et l'hypothèse propose d'« augmenter l'utilisation du girofle ». Le contrôle
-confond une action de l'entreprise (augmenter un dosage) avec le sens d'un prix. Les 5 corrections de
-fenêtre (n06, Nutri-Score) sont conformes à la règle : le fait retenu ne contient aucune date, l'année
-« 2027 » venait du titre (« dès l'année prochaine »).
+- **Le contrôle des nombres n'a rien rejeté** : il n'est pas trop strict sur ce jeu.
+- **Sens de variation, avant correction : 2 faux rejets** (n03, vanille). Le seul sens présent dans
+  les faits était la baisse du prix du girofle ; les hypothèses proposaient d'« augmenter
+  l'utilisation du girofle ». Le contrôle confondait une action de l'entreprise avec le sens d'un prix.
+  **Correction** (`veille/rules5.py`, `directions`) : un sens ne compte que si un mot de variation et
+  un mot de marché (prix, cours, coût, production, récolte, offre, demande, ventes, stocks…) sont dans
+  la même proposition, et les verbes d'action à l'infinitif (« augmenter », « diminuer »…) sont
+  ignorés. Test unitaire sur le cas n03 (`tests/test_rules5.py`).
+- **Pourquoi les fiches ne changent pas** : les 2 hypothèses désormais acceptées étaient la seconde
+  hypothèse d'Andros et de Mondelēz, qui avaient déjà une fiche ; l'étape 5 ne garde qu'une
+  hypothèse par entreprise (la première valide). Le CSV à noter est donc inchangé.
+- **Fenêtre d'action : 5 corrections conformes à la règle** (n06, Nutri-Score) : le fait retenu ne
+  contient aucune date, l'année « 2027 » venait du titre (« dès l'année prochaine »).
 
 **Les 3 erreurs du filtre**
 

@@ -2,7 +2,9 @@
 
 1. Goût, odeur, formulation : une hypothèse qui porte sur l'emballage ou la communication est rejetée.
 2. Sens de la variation : si les faits utilisés vont dans un seul sens (hausse OU baisse), une
-   hypothèse qui affirme le sens opposé, sans jamais reprendre celui des faits, est rejetée.
+   hypothèse qui affirme le sens opposé, sans jamais reprendre celui des faits, est rejetée. Seuls
+   comptent les sens portant sur un prix, une production ou une demande (même proposition) ; une
+   action de l'entreprise (« augmenter le dosage ») n'est pas un sens de marché.
 3. Aucune prémisse absente des faits : un nombre (chiffre, pourcentage, année) cité dans l'hypothèse
    ou la question client doit figurer dans les faits ou la date de l'article ; sinon rejet.
 4. Fenêtre d'action datée : elle doit découler d'une date ou d'une durée présente dans les faits.
@@ -41,15 +43,30 @@ def off_topic_terms(text: str) -> list[str]:
 # ---- 2. Sens de la variation --------------------------------------------------------------
 UP = ("hausse", "augment", "flamb", "envol", "grimp", "bond", "record", "progress", "renchier", "plus cher")
 DOWN = ("baisse", "diminu", "chute", "recul", "effondr", "repli", "moins cher", "degringol")
+# Un sens ne compte que s'il porte sur un marché : prix, production, demande (et leurs proches).
+MARKET = ("prix", "cours", "cotation", "tarif", "cout", "production", "recolte", "rendement", "offre",
+          "demande", "vente", "consommation", "stock", "volume", "export", "import", "approvisionnement")
+# Actions de l'entreprise (« augmenter le dosage », « diminuer la dose ») : jamais un sens de marché.
+ACTIONS = ("augmenter", "diminuer", "baisser", "hausser")
+_CLAUSE = re.compile(r"[.;:!?](?:\s|$)|\n")
+
+
+def _has(stems: tuple[str, ...], clause: str) -> bool:
+    return any(re.search(rf"\b{w}", clause) for w in stems)
 
 
 def directions(text: str) -> set[str]:
-    t = _norm(text)
+    """Sens (hausse / baisse) affirmés sur un marché : un mot de variation et un mot de marché dans la
+    même proposition, hors verbes d'action de l'entreprise à l'infinitif."""
     found = set()
-    if any(re.search(rf"\b{w}", t) for w in UP):
-        found.add("hausse")
-    if any(re.search(rf"\b{w}", t) for w in DOWN):
-        found.add("baisse")
+    for clause in _CLAUSE.split(_norm(text)):
+        if not _has(MARKET, clause):
+            continue
+        clause = re.sub(rf"\b(?:{'|'.join(ACTIONS)})\b", " ", clause)
+        if _has(UP, clause):
+            found.add("hausse")
+        if _has(DOWN, clause):
+            found.add("baisse")
     return found
 
 
