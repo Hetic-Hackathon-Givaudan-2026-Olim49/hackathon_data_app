@@ -333,34 +333,56 @@ sans alcool et presque toute l'épicerie parmi les alternatives végétales. Ell
 d'une entreprise vient d'un comptage de produits vérifiable sur la page OFF/OBF indiquée dans `source`.
 Wikidata (liens groupe → marques → pays) est prévu pour la V3.
 
-## 5. Installation, configuration, lancement
+## 5. Installation et prérequis
 
-### Configuration minimale
+### Prérequis
 
-| Besoin | Configuration |
-|---|---|
-| Analyse (étapes 3 et 5) | Une clé `MISTRAL_API_KEY` (offre gratuite « Experiment » activée dans la console) et/ou `GROQ_API_KEY`, dans `.env`. N'importe quelle machine. |
-| Embeddings (filtre, regroupement) | Ollama avec `bge-m3` (1,2 Go), sur CPU. |
-| Secours local (facultatif) | `OLLAMA_MODEL=qwen3:8b` (16 Go de RAM) ou `qwen3:4b` (8 Go). Plus lent et moins fin. |
-| Démo sans réseau | `DEMO_MODE=true` rejoue des sorties précalculées : ni réseau ni LLM nécessaires. |
+| Prérequis | Obligatoire ? | Détail |
+|---|---|---|
+| **Python 3.14** | oui | Version testée (fichier `.python-version`). Dépendances épinglées dans `requirements.txt`. |
+| **[Ollama](https://ollama.com)** et le modèle **`bge-m3`** | oui, sauf en mode démo | Embeddings du filtre et du regroupement, toujours en local (1,2 Go, sur CPU) : `ollama pull bge-m3`. |
+| Modèle **`qwen3:8b`** (Ollama) | facultatif | LLM local de secours, sans clé ni quota, plus lent et moins fin : `ollama pull qwen3:8b` (16 Go de RAM ; `qwen3:4b` sur une machine à 8 Go, avec `OLLAMA_MODEL=qwen3:4b`). |
+| **Accès internet** | oui, sauf en mode démo | Collecte (API GDELT, Google News RSS en repli), lecture des pages d'articles, fournisseurs d'IA hébergés. |
+| **Fournisseur d'IA hébergé** | facultatif | Analyse plus rapide et de meilleure qualité qu'en local (section 7). Clé Groq : [console.groq.com/keys](https://console.groq.com/keys) (offre gratuite) ; clé Mistral : [console.mistral.ai/api-keys](https://console.mistral.ai/api-keys) (offre « Experiment » à activer). |
+| Clé GNews | facultatif | Descriptions d'articles en complément : [gnews.io](https://gnews.io). |
+
+Toutes les variables d'environnement sont décrites, avec leur rôle et leur valeur par défaut, dans
+`.env.example`. Aucune n'est obligatoire ; `ADMIN_TOKEN` l'est seulement pour ouvrir le back-office.
 
 ### Installation
 
-Prérequis : Python 3.10+ et [Ollama](https://ollama.com).
-
 ```bash
-python -m venv .venv
+# 1. Environnement virtuel (Python 3.14)
+python3.14 -m venv .venv
 # macOS / Linux :          source .venv/bin/activate
 # Windows PowerShell :     .venv\Scripts\Activate.ps1
+
+# 2. Dépendances Python
 pip install -r requirements.txt
 
-ollama pull bge-m3        # embeddings (obligatoire)
-ollama pull qwen3:8b      # secours local, facultatif (qwen3:4b sur une machine à 8 Go)
+# 3. Modèles Ollama (Ollama doit être lancé)
+ollama pull bge-m3        # embeddings (obligatoire hors mode démo)
+ollama pull qwen3:8b      # LLM local de secours (facultatif)
 
+# 4. Configuration
 cp .env.example .env      # Windows : copy .env.example .env
-# puis renseigner MISTRAL_API_KEY et/ou GROQ_API_KEY dans .env (jamais versionné)
+# puis, dans .env (jamais versionné) : GROQ_API_KEY et/ou MISTRAL_API_KEY (facultatives),
+# ADMIN_TOKEN pour le back-office. Avec Groq seul : LLM_PROVIDER=groq.
 python -m veille.check_env   # vérifie Ollama, bge-m3 et les fournisseurs LLM utilisables
+
+# 5. Lancement
+python -m veille.api         # http://localhost:8001/docs · back-office : /admin?token=<ADMIN_TOKEN>
+python -m pytest -q tests    # tests (sans réseau ni Ollama)
 ```
+
+### Sans clé, sans réseau
+
+| Situation | Ce qui fonctionne |
+|---|---|
+| **Ni clé, ni réseau, ni Ollama** | **Mode démo** (`DEMO_MODE=true`) : l'API rejoue les sorties figées de `data/demo/` (`/opportunities`, `/report`, `/analyze` sur les URL de `data/demo_news.json`), sans aucun appel externe. Vérifié avec Ollama injoignable et clés vides. Les tests passent aussi sans réseau ni Ollama. |
+| **Réseau et Ollama, mais aucune clé** | Pipeline complet en local : un fournisseur hébergé sans clé est sauté, et la chaîne bascule sur Ollama (`qwen3:8b`). Plus lent (environ 2 min par actualité avec le texte de l'article) et hypothèses moins souvent plausibles (section 7). |
+| **Clé, mais quota épuisé ou erreur** | Bascule automatique vers le fournisseur suivant de `LLM_FALLBACK`, jusqu'à Ollama ; le fournisseur qui a répondu est tracé dans le diagnostic. |
+| Mode dummy (`DUMMY_MODE=true`) | Réponses factices conformes au contrat, pour brancher la plateforme sans rien calculer. |
 
 ### Préparer les données (une fois, avec réseau)
 
