@@ -540,6 +540,9 @@ Groq** (`openai/gpt-oss-120b`) lors de l'évaluation V3 du 01/12. La démo a ét
 puis les règles de `python -m veille.demo build` (filtre, regroupement par événement, analyse du
 meneur de chaque groupe, contrôles de l'étape 5 inchangés). Aucune fiche n'a été retouchée : les 52
 fiches sont, mot pour mot, les 52 hypothèses notées dans `eval/hypotheses_to_rate.csv`.
+Script de construction : `scripts/demo_eval_groq.py` (`--dry-run` pour vérifier que toutes les
+réponses sont en cache ; tout appel hors cache fait échouer la construction, voir l'en-tête du
+fichier).
 
 | Actualité | Fiches | | Actualité | Fiches |
 |---|---|---|---|---|
@@ -564,7 +567,8 @@ analysées par `qwen3:8b` sur le titre seul, 19 fiches, dont 5 avec un groupe de
 montre la collecte et le regroupement, mais ses fiches sont faibles (titre seul, confiance « moyen »
 au plus). Ce soir-là, GDELT répondait « aucun résultat » au lieu de refuser (ce cas déclenche
 désormais le repli Google News), et le jeu avait été
-construit en interrogeant directement Google News.
+construit en interrogeant directement Google News (`scripts/demo_googlenews.py`, qui écrase
+`data/demo/` : voir l'en-tête du fichier).
 
 | Mesure (sans vérité terrain) | Jeu du 12/11 (V2) | Collecte du 02/12 | Démo actuelle (éval, Groq) |
 |---|---|---|---|

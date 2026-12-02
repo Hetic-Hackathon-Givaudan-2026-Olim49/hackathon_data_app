@@ -363,7 +363,10 @@ Jeu de démo : **le jeu d'évaluation (20 actualités réelles, texte complet), 
 nouvel appel LLM ni fiche retouchée. 11 retenues, 52 fiches : ce sont exactement les 52 hypothèses
 notées (31 plausibles). Le dire au jury : la démo montre la qualité des fiches, pas la collecte. Un
 exemple de collecte réelle (116 actualités Google News, 19 fiches sur titre seul) est conservé dans
-`data/exemple_collecte_google_news/`. `caffeinate -i` (macOS) empêche la mise en
+`data/exemple_collecte_google_news/`.
+Provenance : `scripts/demo_eval_groq.py` reconstruit la démo depuis le cache Groq de l'évaluation
+(aucun appel LLM ; `--dry-run` pour vérifier) ; `scripts/demo_googlenews.py` a construit l'exemple
+de collecte réelle. `caffeinate -i` (macOS) empêche la mise en
 veille pendant la démo. Le mode démo renvoie 409 aux
 avis des commerciaux (fiches figées, non stockées) : le dire si on montre ce bouton.
 
