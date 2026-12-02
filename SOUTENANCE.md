@@ -312,7 +312,7 @@ cd hackathon_data_app && source .venv/bin/activate
 # Vérifier l'environnement (Ollama, bge-m3, clés LLM présentes)
 python -m veille.check_env
 
-# Démo fiable, sans réseau ni LLM : jeu figé (data/demo/)
+# Démo fiable, sans réseau ni LLM : jeu d'évaluation analysé par Groq, figé (data/demo/)
 DEMO_MODE=true caffeinate -i python -m veille.api      # http://localhost:8001/docs
 
 # Pipeline réel (LLM hébergé, collecte continue)
@@ -329,8 +329,12 @@ curl -s -X POST http://localhost:8001/analyze -H 'Content-Type: application/json
 ngrok http 8001
 ```
 
-Jeu de démo actuel (02/12) : 116 actualités Google News, 46 retenues, 42 événements, 6 analysées,
-19 fiches (titre seul, confiance « moyen » au plus). `caffeinate -i` (macOS) empêche la mise en
+Jeu de démo : **le jeu d'évaluation (20 actualités réelles, texte complet), analysé par Groq**
+(`openai/gpt-oss-120b`) lors de l'évaluation V3 ; reconstruit à partir des réponses en cache, sans
+nouvel appel LLM ni fiche retouchée. 11 retenues, 52 fiches : ce sont exactement les 52 hypothèses
+notées (31 plausibles). Le dire au jury : la démo montre la qualité des fiches, pas la collecte. Un
+exemple de collecte réelle (116 actualités Google News, 19 fiches sur titre seul) est conservé dans
+`data/exemple_collecte_google_news/`. `caffeinate -i` (macOS) empêche la mise en
 veille pendant la démo. Le mode démo renvoie 409 aux
 avis des commerciaux (fiches figées, non stockées) : le dire si on montre ce bouton.
 

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "36e7032ccda3070c",
+  "titre": "DSM Firmenich AG | dsm-firmenich completes €540 million share repurchase program",
+  "url": "https://www.trivano.com/persbericht/763763-763763.html",
+  "media": "Trivano (communiqué dsm-firmenich)",
+  "date": "2026-10-01T00:00:00",
+  "langue": "en",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4026,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3344,
+   "matieres_premieres_aromatiques": 0.2448,
+   "tendances_gout_odorat": 0.2864,
+   "mouvements_entreprises_ff": 0.4026,
+   "hors_perimetre": 0.3345
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

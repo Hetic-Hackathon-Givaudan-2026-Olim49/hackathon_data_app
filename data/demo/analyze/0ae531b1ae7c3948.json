@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "0ae531b1ae7c3948",
+  "titre": "dsm-firmenich Q3 2026: Taste, Texture & Health grows 3% as sales outlook rises",
+  "url": "https://www.foodingredientsfirst.com/news/dsm-firmenich-q3-2026-taste-texture-health-grows-3-as-sales-outlook-rises.html",
+  "media": "FoodIngredientsFirst",
+  "date": "2026-11-04T00:00:00",
+  "langue": "en",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4871,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4391,
+   "matieres_premieres_aromatiques": 0.4021,
+   "tendances_gout_odorat": 0.4871,
+   "mouvements_entreprises_ff": 0.4418,
+   "hors_perimetre": 0.3646
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

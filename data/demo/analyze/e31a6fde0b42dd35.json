@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "e31a6fde0b42dd35",
+  "titre": "Nutri-Score : Yuka dénonce sept tactiques de lobbying industriel",
+  "url": "https://www.journaldeleconomie.fr/?p=49168",
+  "media": "Journal de l'Économie",
+  "date": "2026-09-07T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4931,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4931,
+   "matieres_premieres_aromatiques": 0.4036,
+   "tendances_gout_odorat": 0.3726,
+   "mouvements_entreprises_ff": 0.4392,
+   "hors_perimetre": 0.3598
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

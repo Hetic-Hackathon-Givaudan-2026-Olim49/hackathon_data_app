@@ -1,0 +1,674 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "03f4815fdcf207d2",
+  "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+  "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux",
+  "media": "LCP",
+  "date": "2026-10-15T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.6045,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.6045,
+   "matieres_premieres_aromatiques": 0.4277,
+   "tendances_gout_odorat": 0.4871,
+   "mouvements_entreprises_ff": 0.4179,
+   "hors_perimetre": 0.3562
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+    "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   {
+    "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+    "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   {
+    "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+    "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   {
+    "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+    "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   {
+    "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+    "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   {
+    "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+    "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+    "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   }
+  ],
+  "hypotheses": {
+   "resume": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "categories_produits": [
+    "biscuits_snacks",
+    "confiserie_chocolat",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "ingredients_notes": [
+    "sucres",
+    "édulcorants",
+    "arômes sucrés"
+   ],
+   "confiance": "élevé"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Nestlé",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/nestle",
+   "categories": [
+    "biscuits_snacks",
+    "confiserie_chocolat",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 4.352
+  },
+  {
+   "nom": "Lindt & Sprüngli",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés), Confiserie et chocolat (72 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/lindt",
+   "categories": [
+    "biscuits_snacks",
+    "confiserie_chocolat"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 4.217
+  },
+  {
+   "nom": "Haribo",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (63 produits sur 100 échantillonnés), Confiserie et chocolat (57 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/haribo",
+   "categories": [
+    "biscuits_snacks",
+    "confiserie_chocolat"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 4.0
+  },
+  {
+   "nom": "Mondelēz International",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés), Confiserie et chocolat (27 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/mondelez",
+   "categories": [
+    "biscuits_snacks",
+    "confiserie_chocolat"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 3.95
+  },
+  {
+   "nom": "Kellanova",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (49 produits sur 100 échantillonnés), Céréales du petit-déjeuner (52 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/kellogg-s",
+   "categories": [
+    "biscuits_snacks",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 3.842
+  }
+ ],
+ "fiches": [
+  {
+   "id": "03f4815fdcf207d2--nestle",
+   "signal": {
+    "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-15T00:00:00",
+    "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6045,
+   "ce_que_ca_implique": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "faits": [
+    {
+     "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+     "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+     "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+     "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "entreprise": {
+    "nom": "Nestlé",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/nestle",
+    "categories": [
+     "biscuits_snacks",
+     "confiserie_chocolat",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 4.352
+   },
+   "opportunite": {
+    "entreprise": "Nestlé",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Nestlé pourrait être amené à reformuler ses biscuits, confiseries et céréales afin de réduire la teneur en sucres et compenser la perte de douceur perçue avec des arômes sucrés ou des édulcorants.",
+    "fenetre_action": "avant le 20 octobre 2026",
+    "question_client": "Quelles sont vos priorités et vos délais pour adapter les recettes concernées par la nouvelle taxe sucre ?",
+    "faits_utilises": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles sont vos priorités et vos délais pour adapter les recettes concernées par la nouvelle taxe sucre ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/nestle"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "03f4815fdcf207d2--lindt-sprungli",
+   "signal": {
+    "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-15T00:00:00",
+    "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6045,
+   "ce_que_ca_implique": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "faits": [
+    {
+     "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+     "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+     "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+     "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lindt & Sprüngli",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés), Confiserie et chocolat (72 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/lindt",
+    "categories": [
+     "biscuits_snacks",
+     "confiserie_chocolat"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 4.217
+   },
+   "opportunite": {
+    "entreprise": "Lindt & Sprüngli",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lindt & Sprüngli pourrait devoir ajuster la formulation de ses biscuits et confiseries chocolatées pour diminuer le sucre et préserver l'équilibre gustatif grâce à des arômes sucrés ou des substituts de sucre.",
+    "fenetre_action": "avant le 20 octobre 2026",
+    "question_client": "Comment envisagez‑vous de modifier les profils sucrés de vos produits afin de rester compétitifs sous la taxe ?",
+    "faits_utilises": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment envisagez‑vous de modifier les profils sucrés de vos produits afin de rester compétitifs sous la taxe ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lindt & Sprüngli (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lindt"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "03f4815fdcf207d2--haribo",
+   "signal": {
+    "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-15T00:00:00",
+    "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6045,
+   "ce_que_ca_implique": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "faits": [
+    {
+     "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+     "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+     "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+     "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "entreprise": {
+    "nom": "Haribo",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (63 produits sur 100 échantillonnés), Confiserie et chocolat (57 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/haribo",
+    "categories": [
+     "biscuits_snacks",
+     "confiserie_chocolat"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 4.0
+   },
+   "opportunite": {
+    "entreprise": "Haribo",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Haribo pourrait être contraint de reformuler ses biscuits et confiseries afin de réduire le sucre et d'utiliser des arômes ou édulcorants pour maintenir la douceur attendue par les consommateurs.",
+    "fenetre_action": "avant le 20 octobre 2026",
+    "question_client": "Quel est votre planning pour tester des alternatives sucrées afin de répondre à la nouvelle fiscalité ?",
+    "faits_utilises": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel est votre planning pour tester des alternatives sucrées afin de répondre à la nouvelle fiscalité ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Haribo (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/haribo"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "03f4815fdcf207d2--mondelez-international",
+   "signal": {
+    "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-15T00:00:00",
+    "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6045,
+   "ce_que_ca_implique": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "faits": [
+    {
+     "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+     "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+     "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+     "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mondelēz International",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés), Confiserie et chocolat (27 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "categories": [
+     "biscuits_snacks",
+     "confiserie_chocolat"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 3.95
+   },
+   "opportunite": {
+    "entreprise": "Mondelēz International",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mondelēz International pourrait devoir reformuler ses biscuits, snacks sucrés et confiseries pour diminuer le sucre et compenser le goût avec des arômes sucrés ou des substituts de sucre.",
+    "fenetre_action": "avant le 20 octobre 2026",
+    "question_client": "Quelles stratégies de réduction du sucre avez‑vous déjà envisagées pour les gammes concernées ?",
+    "faits_utilises": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles stratégies de réduction du sucre avez‑vous déjà envisagées pour les gammes concernées ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mondelez"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "03f4815fdcf207d2--kellanova",
+   "signal": {
+    "titre": "Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-15T00:00:00",
+    "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6045,
+   "ce_que_ca_implique": "La nouvelle taxe française sur les sucres pousse les industriels à reformuler biscuits, confiseries, céréales et barres pour diminuer le sucre, tandis que les artisans restent exemptés.",
+   "faits": [
+    {
+     "enonce": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "citation": "La commission des affaires sociales a validé dans la nuit de mercredi à jeudi l'extension de la fiscalité sur les produits sucrés.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "La taxe visera les viennoiseries, pâtisseries, biscuits, gâteaux industriels, céréales petit‑déjeuner, barres céréalières, confiseries et produits chocolatés.",
+     "citation": "les viennoiseries, pâtisseries, biscuits et gâteaux industriels, les céréales pour le petit‑déjeuner, les barres céréalières ainsi que les confiseries et produits chocolatés",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'objectif est de contraindre les industriels à modifier leurs recettes pour réduire les maladies chroniques.",
+     "citation": "Le but de la disposition est de contraindre les industriels à changer leurs recettes afin de réduire les maladies chroniques",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Un amendement élargit la taxe à tous les produits ultra‑transformés contenant des sucres, y compris les sucres dits « cachés ».",
+     "citation": "élargissant encore la taxe à \"l’ensemble des produits ultra-transformés contenant des sucres, y compris les sucres dits 'cachés'\"",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "citation": "Les députés ont par ailleurs exclu \"les artisans et les petites entreprises du secteur alimentaire\" du dispositif, ainsi que les produits \"bénéficiant d’un signe officiel de qualité et d’origine français\".",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "enonce": "L'extension de la taxe devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "citation": "Cette extension de la taxe sur les produits sucrés devra être inscrite dans le projet de loi à partir du mardi 20 octobre.",
+     "source_url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "La commission des affaires sociales a validé l'extension de la fiscalité sur les produits sucrés.",
+     "consequence": "Reformulation obligatoire des produits concernés afin de réduire la teneur en sucres et éviter la taxe.",
+     "impact_sensoriel": "Baisse de la douceur perçue, possible altération de la texture ; recours à des édulcorants ou à des arômes sucrés pour compenser."
+    },
+    {
+     "fait": "Les artisans, petites entreprises alimentaires et produits bénéficiant d’un signe officiel de qualité ou d’origine français sont exclus.",
+     "consequence": "Ces producteurs ne subiront pas la pression fiscale et pourront conserver leurs recettes actuelles.",
+     "impact_sensoriel": "Pas de modification sensorielle attendue pour les produits artisanaux exclus."
+    }
+   ],
+   "entreprise": {
+    "nom": "Kellanova",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (49 produits sur 100 échantillonnés), Céréales du petit-déjeuner (52 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/kellogg-s",
+    "categories": [
+     "biscuits_snacks",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 3.842
+   },
+   "opportunite": {
+    "entreprise": "Kellanova",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Kellanova pourrait être amenée à reformuler ses biscuits et céréales du petit‑déjeuner afin de réduire la teneur en sucres et d’utiliser des arômes ou édulcorants pour préserver le profil gustatif.",
+    "fenetre_action": "avant le 20 octobre 2026",
+    "question_client": "Quel est votre calendrier pour adapter les recettes de biscuits et céréales face à la nouvelle taxe sucre ?",
+    "faits_utilises": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel est votre calendrier pour adapter les recettes de biscuits et céréales face à la nouvelle taxe sucre ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Après le soda, les biscuits et les confiseries: les députés veulent étendre la taxe aux aliments sucrés | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/apres-le-soda-les-biscuits-et-les-confiseries-les-deputes-veulent-etendre-la-taxe-aux"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Kellanova (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/kellogg-s"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

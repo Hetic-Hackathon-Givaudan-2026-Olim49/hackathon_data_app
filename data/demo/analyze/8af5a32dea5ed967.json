@@ -1,0 +1,640 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8af5a32dea5ed967",
+  "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+  "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression",
+  "media": "Capmad",
+  "date": "2026-10-05T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5054,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3851,
+   "matieres_premieres_aromatiques": 0.5054,
+   "tendances_gout_odorat": 0.4659,
+   "mouvements_entreprises_ff": 0.4371,
+   "hors_perimetre": 0.424
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+    "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   {
+    "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+    "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   {
+    "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+    "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   {
+    "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+    "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   {
+    "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+    "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   {
+    "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+    "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+    "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "categories_produits": [
+    "glaces_desserts",
+    "produits_laitiers",
+    "confiserie_chocolat",
+    "parfumerie_fine",
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "MONDE"
+   ],
+   "ingredients_notes": [
+    "vanille verte",
+    "vanille préparée",
+    "girofle"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Andros",
+   "raison": "Catégories communes : Glaces et desserts (54 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/andros",
+   "categories": [
+    "glaces_desserts",
+    "produits_laitiers",
+    "boissons_sans_alcool"
+   ],
+   "pays": [],
+   "score": 4.067
+  },
+  {
+   "nom": "Nestlé",
+   "raison": "Catégories communes : Glaces et desserts (26 produits sur 105 échantillonnés), Produits laitiers (yaourts, fromages, laits) (19 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/nestle",
+   "categories": [
+    "glaces_desserts",
+    "produits_laitiers",
+    "confiserie_chocolat"
+   ],
+   "pays": [],
+   "score": 3.996
+  },
+  {
+   "nom": "Danone",
+   "raison": "Catégories communes : Glaces et desserts (88 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (87 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/danone",
+   "categories": [
+    "glaces_desserts",
+    "produits_laitiers"
+   ],
+   "pays": [],
+   "score": 3.958
+  },
+  {
+   "nom": "Mondelēz International",
+   "raison": "Catégories communes : Glaces et desserts (7 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Confiserie et chocolat (27 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/mondelez",
+   "categories": [
+    "glaces_desserts",
+    "produits_laitiers",
+    "confiserie_chocolat"
+   ],
+   "pays": [],
+   "score": 3.808
+  },
+  {
+   "nom": "General Mills",
+   "raison": "Catégories communes : Glaces et desserts (81 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (59 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/general-mills",
+   "categories": [
+    "glaces_desserts",
+    "produits_laitiers"
+   ],
+   "pays": [],
+   "score": 3.667
+  }
+ ],
+ "fiches": [
+  {
+   "id": "8af5a32dea5ed967--andros",
+   "signal": {
+    "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+    "media": "Capmad",
+    "date": "2026-10-05T00:00:00",
+    "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5054,
+   "ce_que_ca_implique": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "faits": [
+    {
+     "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+     "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+     "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+     "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+     "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+     "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "entreprise": {
+    "nom": "Andros",
+    "raison": "Catégories communes : Glaces et desserts (54 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/andros",
+    "categories": [
+     "glaces_desserts",
+     "produits_laitiers",
+     "boissons_sans_alcool"
+    ],
+    "pays": [],
+    "score": 4.067
+   },
+   "opportunite": {
+    "entreprise": "Andros",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Andros pourrait réduire légèrement le dosage de vanille verte dans ses glaces afin de maîtriser les coûts tout en conservant le profil aromatique grâce à une matière première de qualité constante.",
+    "fenetre_action": "mai 2026 - fin 2027",
+    "question_client": "Comment envisagez‑vous d’ajuster les dosages de vanille dans vos recettes face au prix plancher ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment envisagez‑vous d’ajuster les dosages de vanille dans vos recettes face au prix plancher ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Capmad — Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+     "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Andros (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/andros"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8af5a32dea5ed967--nestle",
+   "signal": {
+    "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+    "media": "Capmad",
+    "date": "2026-10-05T00:00:00",
+    "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5054,
+   "ce_que_ca_implique": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "faits": [
+    {
+     "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+     "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+     "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+     "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+     "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+     "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "entreprise": {
+    "nom": "Nestlé",
+    "raison": "Catégories communes : Glaces et desserts (26 produits sur 105 échantillonnés), Produits laitiers (yaourts, fromages, laits) (19 produits sur 105 échantillonnés), Confiserie et chocolat (17 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/nestle",
+    "categories": [
+     "glaces_desserts",
+     "produits_laitiers",
+     "confiserie_chocolat"
+    ],
+    "pays": [],
+    "score": 3.996
+   },
+   "opportunite": {
+    "entreprise": "Nestlé",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Nestlé pourrait ajuster le dosage de vanille verte dans ses glaces et desserts afin de contenir les dépenses tout en maintenant un profil aromatique stable.",
+    "fenetre_action": "mai 2026 - fin 2027",
+    "question_client": "Quel impact le prix plancher de la vanille a‑t‑il sur vos formulations actuelles ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel impact le prix plancher de la vanille a‑t‑il sur vos formulations actuelles ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Capmad — Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+     "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/nestle"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8af5a32dea5ed967--danone",
+   "signal": {
+    "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+    "media": "Capmad",
+    "date": "2026-10-05T00:00:00",
+    "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5054,
+   "ce_que_ca_implique": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "faits": [
+    {
+     "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+     "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+     "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+     "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+     "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+     "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "entreprise": {
+    "nom": "Danone",
+    "raison": "Catégories communes : Glaces et desserts (88 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (87 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/danone",
+    "categories": [
+     "glaces_desserts",
+     "produits_laitiers"
+    ],
+    "pays": [],
+    "score": 3.958
+   },
+   "opportunite": {
+    "entreprise": "Danone",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Danone pourrait diminuer le dosage de vanille verte dans ses glaces et yaourts afin de maîtriser les coûts tout en préservant le profil gustatif grâce à une matière première constante.",
+    "fenetre_action": "mai 2026 - fin 2027",
+    "question_client": "Comment la hausse du coût de la vanille influence‑t‑elle vos recettes actuelles ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment la hausse du coût de la vanille influence‑t‑elle vos recettes actuelles ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Capmad — Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+     "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Danone (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/danone"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8af5a32dea5ed967--mondelez-international",
+   "signal": {
+    "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+    "media": "Capmad",
+    "date": "2026-10-05T00:00:00",
+    "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5054,
+   "ce_que_ca_implique": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "faits": [
+    {
+     "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+     "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+     "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+     "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+     "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+     "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mondelēz International",
+    "raison": "Catégories communes : Glaces et desserts (7 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés), Confiserie et chocolat (27 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "categories": [
+     "glaces_desserts",
+     "produits_laitiers",
+     "confiserie_chocolat"
+    ],
+    "pays": [],
+    "score": 3.808
+   },
+   "opportunite": {
+    "entreprise": "Mondelēz International",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mondelēz International pourrait réduire le dosage de vanille verte dans ses confiseries et glaces afin de contenir les coûts tout en conservant le profil aromatique.",
+    "fenetre_action": "mai 2026 - fin 2027",
+    "question_client": "Quel plan avez‑vous pour ajuster les dosages de vanille face au prix plancher ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel plan avez‑vous pour ajuster les dosages de vanille face au prix plancher ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Capmad — Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+     "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mondelez"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8af5a32dea5ed967--general-mills",
+   "signal": {
+    "titre": "Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+    "media": "Capmad",
+    "date": "2026-10-05T00:00:00",
+    "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5054,
+   "ce_que_ca_implique": "Le prix plancher de la vanille verte stabilise les coûts mais reste élevé, poussant les clients à optimiser les dosages ou à envisager des alternatives, tandis que la baisse du prix du girofle ouvre la voie à son usage accru comme note épicée ou substitut partiel.",
+   "faits": [
+    {
+     "enonce": "Le 29 mai 2026, un arrêté n° 18280/2026 a ouvert la campagne 2026‑2027 de vanille verte à Madagascar.",
+     "citation": "Le 29 mai 2026, un arrêté a officiellement ouvert la campagne 2026‑2027 de vanille verte ... L’ordre n° 18280/2026 encadre désormais le démarrage de la campagne",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "citation": "Le Conseil des ministres a fixé pour 2026 un prix plancher de 10 000 ariary/kg pour la vanille verte de plus de 13 cm, soit environ 2,27 USD/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix d’exportation de la vanille préparée Grade A (≥ 16 cm) se situe entre 140 et 260 USD/kg FOB Toamasina.",
+     "citation": "les fourchettes indicatives de prix à l’export pour la vanille préparée Grade A (16 cm et plus) se situent autour de 140 à 260 USD/kg FOB Toamasina",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "En juillet 2026, certains collecteurs ont payé jusqu’à 23 000 ariary/kg pour de la vanille biologique, tandis que d’autres proposaient 10 000‑11 000 ariary/kg.",
+     "citation": "certains collecteurs ont payé en juillet 2026 jusqu’à 23 000 ariary/kg pour de la vanille biologique, quand d’autres intervenants proposaient des prix compris entre 10 000 et 11 000 ariary/kg",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "Le prix du girofle malgache est d’environ 5,85 USD/kg (≈ 25 892 ariary/kg), en baisse de 6 % sur un an.",
+     "citation": "les dernières données d’exportation indiquent un prix unitaire d’environ 5,85 USD/kg pour le girofle malgache, soit près de 25 892 ariary/kg , en recul de 6 % sur un an",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "enonce": "La vanille représentait près de 9,03 % des exportations de biens de Madagascar en 2024.",
+     "citation": "la vanille pesait encore près de 9,03 % des exportations de biens en 2024",
+     "source_url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le prix plancher fixé pour la vanille verte de plus de 13 cm est de 10 000 ariary/kg (environ 2,27 USD/kg) en 2026.",
+     "consequence": "Stabilisation des coûts d'approvisionnement en vanille verte, mais le prix reste élevé, incitant les clients à ajuster les dosages ou à rechercher des arômes de vanille synthétiques ou d'autres notes pour maîtriser les coûts.",
+     "impact_sensoriel": "Possible légère réduction de l'intensité vanille si le dosage est baissé, tout en conservant le profil aromatique grâce à une matière première de qualité constante."
+    },
+    {
+     "fait": "Le prix du girofle malgache est d’environ 5,85 USD/kg, en baisse de 6 % sur un an.",
+     "consequence": "Incitation à augmenter l’utilisation du girofle comme note épicée ou comme composant de substitution partielle dans les formulations pour réduire le coût global des arômes.",
+     "impact_sensoriel": "Ajout d’une note épicée chaleureuse, pouvant modifier le profil gustatif/olfactif vers plus épicé ou aromatisé, tout en conservant l’équilibre avec les autres ingrédients."
+    }
+   ],
+   "entreprise": {
+    "nom": "General Mills",
+    "raison": "Catégories communes : Glaces et desserts (81 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (59 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/general-mills",
+    "categories": [
+     "glaces_desserts",
+     "produits_laitiers"
+    ],
+    "pays": [],
+    "score": 3.667
+   },
+   "opportunite": {
+    "entreprise": "General Mills",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "General Mills pourrait ajuster le dosage de vanille verte dans ses glaces et desserts afin de maîtriser les coûts tout en maintenant le profil aromatique.",
+    "fenetre_action": "mai 2026 - fin 2027",
+    "question_client": "Comment prévoyez‑vous d’adapter les dosages de vanille face au prix plancher ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment prévoyez‑vous d’adapter les dosages de vanille face au prix plancher ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Capmad — Madagascar rétablit un prix plancher sur la vanille verte avant une campagne 2026‑2027 sous pression | Afrique Insights",
+     "url": "https://capmad.com/article/madagascar-retablit-un-prix-plancher-sur-la-vanille-verte-avant-une-campagne-20262027-sous-pression"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence General Mills (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/general-mills"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

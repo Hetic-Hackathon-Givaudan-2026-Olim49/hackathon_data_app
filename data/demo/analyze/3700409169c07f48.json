@@ -1,0 +1,557 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "3700409169c07f48",
+  "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+  "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707",
+  "media": "LSA",
+  "date": null,
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5372,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4871,
+   "matieres_premieres_aromatiques": 0.4841,
+   "tendances_gout_odorat": 0.5372,
+   "mouvements_entreprises_ff": 0.4725,
+   "hors_perimetre": 0.3973
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+    "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   {
+    "enonce": "Les ventes de colas diminuent.",
+    "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   }
+  ],
+  "hypotheses": {
+   "resume": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "categories_produits": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "UE"
+   ],
+   "ingredients_notes": [
+    "citron",
+    "lime",
+    "orange",
+    "agrumes",
+    "caramel",
+    "vanilline"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Monster Beverage",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, SE.",
+   "source": "https://world.openfoodfacts.org/brand/monster-energy",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "IE",
+    "SE"
+   ],
+   "score": 2.617
+  },
+  {
+   "nom": "The Coca-Cola Company",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR.",
+   "source": "https://world.openfoodfacts.org/brand/coca-cola",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "BE",
+    "DE",
+    "ES",
+    "FR"
+   ],
+   "score": 2.483
+  },
+  {
+   "nom": "Red Bull",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (42 produits sur 100 échantillonnés) ; commercialisée en AT, DE, ES, FR, NL, PL.",
+   "source": "https://world.openfoodfacts.org/brand/red-bull",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "AT",
+    "DE",
+    "ES",
+    "FR",
+    "NL",
+    "PL"
+   ],
+   "score": 2.35
+  },
+  {
+   "nom": "PepsiCo",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (26 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT, PT.",
+   "source": "https://world.openfoodfacts.org/brand/pepsico",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "BE",
+    "ES",
+    "FR",
+    "IT",
+    "PT"
+   ],
+   "score": 2.217
+  },
+  {
+   "nom": "Andros",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/andros",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 2.092
+  }
+ ],
+ "fiches": [
+  {
+   "id": "3700409169c07f48--monster-beverage",
+   "signal": {
+    "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "media": "LSA",
+    "date": null,
+    "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.5372,
+   "ce_que_ca_implique": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "faits": [
+    {
+     "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "enonce": "Les ventes de colas diminuent.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "entreprise": {
+    "nom": "Monster Beverage",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, SE.",
+    "source": "https://world.openfoodfacts.org/brand/monster-energy",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "IE",
+     "SE"
+    ],
+    "score": 2.617
+   },
+   "opportunite": {
+    "entreprise": "Monster Beverage",
+    "type_opportunite": "lancement",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Monster Beverage pourrait lancer une boisson citronnée afin de capter la hausse de la demande de limonades.",
+    "fenetre_action": "inconnu",
+    "question_client": "Envisagez‑vous de développer de nouvelles recettes à base d’agrumes pour répondre à la hausse des ventes de limonades ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Envisagez‑vous de développer de nouvelles recettes à base d’agrumes pour répondre à la hausse des ventes de limonades ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LSA — Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Monster Beverage (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/monster-energy"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3700409169c07f48--the-coca-cola-company",
+   "signal": {
+    "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "media": "LSA",
+    "date": null,
+    "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.5372,
+   "ce_que_ca_implique": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "faits": [
+    {
+     "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "enonce": "Les ventes de colas diminuent.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "entreprise": {
+    "nom": "The Coca-Cola Company",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR.",
+    "source": "https://world.openfoodfacts.org/brand/coca-cola",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "BE",
+     "DE",
+     "ES",
+     "FR"
+    ],
+    "score": 2.483
+   },
+   "opportunite": {
+    "entreprise": "The Coca-Cola Company",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "The Coca-Cola Company pourrait reformuler ses colas en diminuant les arômes de caramel et de vanilline pour s’adapter à la baisse des ventes.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quel impact la diminution des ventes de cola a‑t‑elle sur vos recettes, et envisagez‑vous de réduire les notes caramel/vanille ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quel impact la diminution des ventes de cola a‑t‑elle sur vos recettes, et envisagez‑vous de réduire les notes caramel/vanille ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LSA — Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence The Coca-Cola Company (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/coca-cola"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3700409169c07f48--red-bull",
+   "signal": {
+    "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "media": "LSA",
+    "date": null,
+    "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.5372,
+   "ce_que_ca_implique": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "faits": [
+    {
+     "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "enonce": "Les ventes de colas diminuent.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "entreprise": {
+    "nom": "Red Bull",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (42 produits sur 100 échantillonnés) ; commercialisée en AT, DE, ES, FR, NL, PL.",
+    "source": "https://world.openfoodfacts.org/brand/red-bull",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "AT",
+     "DE",
+     "ES",
+     "FR",
+     "NL",
+     "PL"
+    ],
+    "score": 2.35
+   },
+   "opportunite": {
+    "entreprise": "Red Bull",
+    "type_opportunite": "lancement",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Red Bull pourrait lancer une gamme de limonades aux notes d’agrumes pour profiter de la hausse des ventes liée à la taxe soda.",
+    "fenetre_action": "inconnu",
+    "question_client": "Seriez‑vous intéressé par le développement d’une limonade citronnée pour élargir votre portefeuille ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "spéculatif"
+   },
+   "question_a_poser": "Seriez‑vous intéressé par le développement d’une limonade citronnée pour élargir votre portefeuille ?",
+   "confiance": "spéculatif",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LSA — Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Red Bull (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/red-bull"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3700409169c07f48--pepsico",
+   "signal": {
+    "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "media": "LSA",
+    "date": null,
+    "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.5372,
+   "ce_que_ca_implique": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "faits": [
+    {
+     "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "enonce": "Les ventes de colas diminuent.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "entreprise": {
+    "nom": "PepsiCo",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (26 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT, PT.",
+    "source": "https://world.openfoodfacts.org/brand/pepsico",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "BE",
+     "ES",
+     "FR",
+     "IT",
+     "PT"
+    ],
+    "score": 2.217
+   },
+   "opportunite": {
+    "entreprise": "PepsiCo",
+    "type_opportunite": "substitution_ingredient",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "PepsiCo pourrait substituer les arômes de caramel et de vanilline dans ses colas par des saveurs plus légères, en réponse à la baisse des ventes de cola.",
+    "fenetre_action": "inconnu",
+    "question_client": "Envisagez‑vous de modifier le profil aromatique de vos colas pour réduire les notes caramel/vanille ?",
+    "faits_utilises": [
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Envisagez‑vous de modifier le profil aromatique de vos colas pour réduire les notes caramel/vanille ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LSA — Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence PepsiCo (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/pepsico"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3700409169c07f48--andros",
+   "signal": {
+    "titre": "Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+    "media": "LSA",
+    "date": null,
+    "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+   },
+   "famille": "tendances_gout_odorat",
+   "score_filtre": 0.5372,
+   "ce_que_ca_implique": "La hausse de la taxe soda pousse les marques à renforcer leurs gammes de limonades et à réduire les recettes de cola, nécessitant plus de notes d'agrumes et moins de notes caramel/vanille.",
+   "faits": [
+    {
+     "enonce": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "enonce": "Les ventes de colas diminuent.",
+     "citation": "les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "source_url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les ventes de limonades augmentent depuis la hausse de la taxe soda.",
+     "consequence": "Développement de nouvelles recettes ou reformulation pour capter la demande croissante de boissons citronnées.",
+     "impact_sensoriel": "Accentuation des notes d'agrumes (citron, lime, orange) et possible réduction du profil sucré/caramel."
+    },
+    {
+     "fait": "Les ventes de colas diminuent.",
+     "consequence": "Réduction des volumes de production de cola, recherche d'alternatives ou repositionnement de la gamme.",
+     "impact_sensoriel": "Diminution des arômes de caramel, vanilline et caféine, possible substitution par des saveurs plus légères."
+    }
+   ],
+   "entreprise": {
+    "nom": "Andros",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (11 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/andros",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 2.092
+   },
+   "opportunite": {
+    "entreprise": "Andros",
+    "type_opportunite": "lancement",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Andros pourrait développer de nouvelles recettes de limonades agrumées afin de profiter de la progression des ventes de limonades.",
+    "fenetre_action": "inconnu",
+    "question_client": "Souhaitez‑vous élargir votre gamme avec des boissons citronnées pour capter la tendance ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "spéculatif"
+   },
+   "question_a_poser": "Souhaitez‑vous élargir votre gamme avec des boissons citronnées pour capter la tendance ?",
+   "confiance": "spéculatif",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LSA — Boissons : les ventes de limonades progressent depuis la hausse de la taxe soda, les colas reculent",
+     "url": "https://www.lsa-conso.fr/marche-des-boissons-les-ventes-de-limonades-decollent-depuis-la-hausse-de-la-taxe-soda-les-colas-et-sodas-en-recul,465707"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Andros (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/andros"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [
+   "Titre relu impossible (page inaccessible) : titre saisi utilisé en repli."
+  ],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "2696bcce63faf5ba",
+  "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+  "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment",
+  "media": "Sud Radio (AFP)",
+  "date": "2026-09-25T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5259,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5229,
+   "matieres_premieres_aromatiques": 0.4588,
+   "tendances_gout_odorat": 0.503,
+   "mouvements_entreprises_ff": 0.5259,
+   "hors_perimetre": 0.4627
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+    "citation": "le gouvernement ouvre la porte",
+    "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   {
+    "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+    "citation": "les industriels s'inquiètent",
+    "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   }
+  ],
+  "hypotheses": {
+   "resume": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "categories_produits": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "boissons_sans_alcool",
+    "boissons_alcoolisees"
+   ],
+   "pays": [],
+   "ingredients_notes": [
+    "sucre",
+    "édulcorants"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Lindt & Sprüngli",
+   "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openfoodfacts.org/brand/lindt",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.717
+  },
+  {
+   "nom": "Haribo",
+   "raison": "Catégories communes : Confiserie et chocolat (57 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (63 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openfoodfacts.org/brand/haribo",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.5
+  },
+  {
+   "nom": "Mondelēz International",
+   "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openfoodfacts.org/brand/mondelez",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.45
+  },
+  {
+   "nom": "Ferrero",
+   "raison": "Catégories communes : Confiserie et chocolat (43 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (52 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openfoodfacts.org/brand/ferrero",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.292
+  },
+  {
+   "nom": "Mars",
+   "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+   "source": "https://world.openfoodfacts.org/brand/mars",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.242
+  }
+ ],
+ "fiches": [
+  {
+   "id": "2696bcce63faf5ba--lindt-sprungli",
+   "signal": {
+    "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+    "media": "Sud Radio (AFP)",
+    "date": "2026-09-25T00:00:00",
+    "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5259,
+   "ce_que_ca_implique": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "faits": [
+    {
+     "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "citation": "le gouvernement ouvre la porte",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "citation": "les industriels s'inquiètent",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lindt & Sprüngli",
+    "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openfoodfacts.org/brand/lindt",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.717
+   },
+   "opportunite": {
+    "entreprise": "Lindt & Sprüngli",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lindt & Sprüngli pourrait être amené à reformuler ses chocolats et biscuits afin de réduire le sucre ou le remplacer par des édulcorants, ce qui pourrait modifier le niveau de douceur perçue et la texture.",
+    "fenetre_action": "inconnu",
+    "question_client": "Envisagez‑vous déjà des ajustements de teneur en sucre ou des alternatives d'édulcorants pour vos gammes afin de limiter l'impact d'une éventuelle taxe ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Envisagez‑vous déjà des ajustements de teneur en sucre ou des alternatives d'édulcorants pour vos gammes afin de limiter l'impact d'une éventuelle taxe ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Sud Radio (AFP) — Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+     "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lindt & Sprüngli (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lindt"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "2696bcce63faf5ba--haribo",
+   "signal": {
+    "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+    "media": "Sud Radio (AFP)",
+    "date": "2026-09-25T00:00:00",
+    "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5259,
+   "ce_que_ca_implique": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "faits": [
+    {
+     "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "citation": "le gouvernement ouvre la porte",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "citation": "les industriels s'inquiètent",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "entreprise": {
+    "nom": "Haribo",
+    "raison": "Catégories communes : Confiserie et chocolat (57 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (63 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openfoodfacts.org/brand/haribo",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.5
+   },
+   "opportunite": {
+    "entreprise": "Haribo",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Haribo pourrait devoir reformuler ses bonbons pour diminuer le sucre ou le substituer, ce qui pourrait altérer le profil sucré et la sensation en bouche.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quel est votre plan actuel pour réduire le sucre ou introduire des édulcorants dans vos confiseries face à la perspective d’une taxe ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quel est votre plan actuel pour réduire le sucre ou introduire des édulcorants dans vos confiseries face à la perspective d’une taxe ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Sud Radio (AFP) — Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+     "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Haribo (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/haribo"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "2696bcce63faf5ba--mondelez-international",
+   "signal": {
+    "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+    "media": "Sud Radio (AFP)",
+    "date": "2026-09-25T00:00:00",
+    "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5259,
+   "ce_que_ca_implique": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "faits": [
+    {
+     "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "citation": "le gouvernement ouvre la porte",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "citation": "les industriels s'inquiètent",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mondelēz International",
+    "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.45
+   },
+   "opportunite": {
+    "entreprise": "Mondelēz International",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mondelēz International pourrait être incité à reformuler ses biscuits et snacks afin de diminuer le sucre ou le remplacer, ce qui pourrait affecter le goût sucré et la texture des produits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment anticipez‑vous la réduction du sucre ou le recours à des édulcorants dans vos produits pour faire face à la future taxe ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment anticipez‑vous la réduction du sucre ou le recours à des édulcorants dans vos produits pour faire face à la future taxe ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Sud Radio (AFP) — Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+     "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mondelez"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "2696bcce63faf5ba--ferrero",
+   "signal": {
+    "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+    "media": "Sud Radio (AFP)",
+    "date": "2026-09-25T00:00:00",
+    "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5259,
+   "ce_que_ca_implique": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "faits": [
+    {
+     "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "citation": "le gouvernement ouvre la porte",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "citation": "les industriels s'inquiètent",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "entreprise": {
+    "nom": "Ferrero",
+    "raison": "Catégories communes : Confiserie et chocolat (43 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (52 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openfoodfacts.org/brand/ferrero",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.292
+   },
+   "opportunite": {
+    "entreprise": "Ferrero",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Ferrero pourrait devoir ajuster la formulation de ses confiseries et biscuits en réduisant le sucre ou en le substituant, avec un risque de modification du niveau de douceur perçue.",
+    "fenetre_action": "inconnu",
+    "question_client": "Avez‑vous déjà étudié des alternatives sucrées pour vos produits afin de limiter l’impact d’une éventuelle taxe ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Avez‑vous déjà étudié des alternatives sucrées pour vos produits afin de limiter l’impact d’une éventuelle taxe ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Sud Radio (AFP) — Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+     "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Ferrero (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/ferrero"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "2696bcce63faf5ba--mars",
+   "signal": {
+    "titre": "Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+    "media": "Sud Radio (AFP)",
+    "date": "2026-09-25T00:00:00",
+    "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+   },
+   "famille": "mouvements_entreprises_ff",
+   "score_filtre": 0.5259,
+   "ce_que_ca_implique": "L'éventuelle taxe sur le sucre incitera les industriels à reformuler ou réduire le sucre, impactant le goût sucré et les coûts.",
+   "faits": [
+    {
+     "enonce": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "citation": "le gouvernement ouvre la porte",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "enonce": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "citation": "les industriels s'inquiètent",
+     "source_url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le gouvernement envisage d'introduire une taxe sur les produits sucrés.",
+     "consequence": "Pression pour réduire le sucre ou remplacer par des édulcorants afin de limiter la fiscalité.",
+     "impact_sensoriel": "Diminution du niveau de douceur perçue, possible modification de la texture et du corps du produit."
+    },
+    {
+     "fait": "Les industriels s'inquiètent de cette éventuelle taxe.",
+     "consequence": "Réallocation de budgets R&D vers des solutions de substitution sucrée, hausse des coûts de production.",
+     "impact_sensoriel": "Utilisation d'édulcorants pouvant altérer le profil aromatique et la sensation en bouche."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mars",
+    "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés) ; pays non précisé par l'actualité (impact mondial).",
+    "source": "https://world.openfoodfacts.org/brand/mars",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.242
+   },
+   "opportunite": {
+    "entreprise": "Mars",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mars pourrait être amené à reformuler ses chocolats, biscuits et snacks pour réduire le sucre ou le remplacer, ce qui pourrait influencer le goût sucré et la texture.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quel est votre calendrier ou vos priorités pour la réduction du sucre ou l’introduction d’édulcorants face à la perspective d’une taxe ?",
+    "faits_utilises": [
+     0,
+     1
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quel est votre calendrier ou vos priorités pour la réduction du sucre ou l’introduction d’édulcorants face à la perspective d’une taxe ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Sud Radio (AFP) — Taxe sur les produits sucrés : le gouvernement ouvre la porte, les industriels s'inquiètent",
+     "url": "https://www.sudradio.fr/societe/taxe-sur-les-produits-sucres-le-gouvernement-ouvre-la-porte-les-industriels-salarment"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mars (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mars"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [
+   "Titre relu impossible (page inaccessible) : titre saisi utilisé en repli."
+  ],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

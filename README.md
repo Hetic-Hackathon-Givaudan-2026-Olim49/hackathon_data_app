@@ -225,7 +225,7 @@ Activée par `CONTINUOUS_MODE=true` (un thread dans le process de l'API) ou par 
 ### Regroupement par événement
 
 Un même événement est repris par plusieurs médias (le recul de la récolte de cacao ivoirien : 4
-articles dans la démo figée). Sans regroupement, la collecte continue produirait une fiche par
+articles dans la démo figée du 12/11). Sans regroupement, la collecte continue produirait une fiche par
 article, donc des doublons dans les rapports, et autant d'analyses LLM.
 
 - **Objectifs** : une seule fiche par événement (et par entreprise) dans les rapports, et une seule
@@ -371,7 +371,7 @@ les régénérer.
 python -m veille.companies build     # ~15 min : interroge Open Food/Beauty Facts → data/companies.json
 python -m veille.companies index     # indexe la base dans ChromaDB (obligatoire au 1er lancement live)
 python -m veille.filter --reindex    # calcule les embeddings des 4 familles (sinon fait au 1er appel)
-python -m veille.demo build          # fige un jeu de démo réel (collecte + 6 analyses, ~10 min)
+python -m veille.demo build          # fige un jeu de démo à partir d'une collecte réelle (6 analyses, ~10 min)
 ```
 
 Tester le filtre sur des titres : `python -m veille.filter "Le prix du cacao s'envole" "Grève SNCF mardi"`.
@@ -392,7 +392,7 @@ python -m veille.worker --once
 |---|---|---|
 | Live | défaut | GDELT + LLM hébergé (bascule vers Ollama) en direct ; résultats stockés en SQLite. |
 | Continu | `CONTINUOUS_MODE=true` | Live + collecte toutes les 15 min et file d'analyse (voir section 3). |
-| Démo | `DEMO_MODE=true` dans `.env` | Rejoue les sorties figées de `data/demo/` (116 actualités réelles collectées le 02/12/2026, 46 retenues, 6 analysées, 19 fiches). Ni réseau ni LLM. `/analyze` n'accepte que les URL de `data/demo_news.json` (404 sinon) ; les retours sur une fiche figée sont refusés (409), car elle n'est pas en base. |
+| Démo | `DEMO_MODE=true` dans `.env` | Rejoue les sorties figées de `data/demo/` : le jeu d'évaluation (20 actualités réelles, texte complet), analysé par Groq (`openai/gpt-oss-120b`) ; 11 retenues, 52 fiches (voir section 7). Ni réseau ni LLM. `/analyze` n'accepte que les URL de `data/demo_news.json` (404 sinon) ; les retours sur une fiche figée sont refusés (409), car elle n'est pas en base. |
 | Dummy | `DUMMY_MODE=true`, ou `?dummy=true` sur un appel | Réponses factices conformes au contrat (marquées `[DUMMY]`). |
 
 Au démarrage, l'API vérifie Ollama, `bge-m3` et les fournisseurs LLM utilisables (présence des clés,
@@ -531,34 +531,54 @@ existantes s'il est relancé.
 | JSON valides | appels LLM validés par Pydantic / appels LLM (y compris nouvelles tentatives) |
 | Hypothèses plausibles | notation humaine du CSV |
 
-### Mesures automatiques sur le jeu de démo (sans vérité terrain)
+### Jeu de démo : le jeu d'évaluation, analysé par Groq
 
-Mesures produites par le système lui-même sur `data/demo/` (jeu régénéré le 02/12/2026 : Google
-News, `qwen3:8b` local, `bge-m3`, seuil 0,50, regroupement à 0,75, règles de l'étape 5). Elles ne
-disent rien de la pertinence : seulement de la robustesse technique.
+`data/demo/` (mode `DEMO_MODE`) contient **les 20 actualités du jeu d'évaluation**
+(`eval/reference_set.json`, actualités réelles, texte complet relu sur la page), **analysées par
+Groq** (`openai/gpt-oss-120b`) lors de l'évaluation V3 du 01/12. La démo a été reconstruite le 02/12
+à partir des réponses Groq en cache, **sans aucun nouvel appel LLM** : même entrée que `/analyze`,
+puis les règles de `python -m veille.demo build` (filtre, regroupement par événement, analyse du
+meneur de chaque groupe, contrôles de l'étape 5 inchangés). Aucune fiche n'a été retouchée : les 52
+fiches sont, mot pour mot, les 52 hypothèses notées dans `eval/hypotheses_to_rate.csv`.
 
-| Mesure | Jeu du 12/11 (V2) | Jeu du 02/12 (V3) |
-|---|---|---|
-| Actualités collectées / retenues par le filtre | 58 / 31 | 116 / 46 |
-| Événements (après regroupement) | — | 42 |
-| Actualités analysées (sélection alternée par famille) | 6 (4 familles) | 6 (4 familles) |
-| Sorties JSON valides du premier coup | 18 / 18 (100 %) | 17 / 17 (100 %) |
-| Fiches produites | 27 | 19 (dont 5 avec un groupe de 2 articles) |
-| Entreprises avec `raison` + `source` URL | 27 / 27 (100 %) | 19 / 19 (100 %) |
-| Rejets par les contrôles après coup (dont règles de l'étape 5) | 0 | 0 |
-| Durée moyenne d'analyse d'une actualité (MacBook, `qwen3:8b`, titre seul) | ≈ 40 à 75 s | ≈ 50 s |
+| Actualité | Fiches | | Actualité | Fiches |
+|---|---|---|---|---|
+| n01 Taxe soda étendue aux biscuits | 5 | | n14 « Taxe sucre » au budget 2027 | 5 |
+| n03 Prix plancher de la vanille | 5 | | n15 Cacao sous 3 900 $/t | 5 |
+| n06 Nutri-Score obligatoire | 5 | | n17 Allergènes parfumés (UE) | 5 |
+| n08 Taxe sucre : les industriels s'alarment | 5 | | n18 Limonades et taxe soda | 5 |
+| n12 L'Oréal rachète Kering Beauté | 2 | | n19 Nutri-Score : pourquoi la France ne peut pas l'imposer | 5 |
+| n13 Soft Drinks Industry Levy (R.-U.) | 5 | | **Total** (11 actualités retenues sur 20) | **52** |
 
-Toutes ces actualités viennent de Google News : le texte des articles n'a pas pu être lu (lien de
-redirection) et la confiance est plafonnée à « moyen ». La nuit du 02/12, GDELT répondait « aucun
-résultat » à des requêtes sur 7 jours au lieu de refuser : ces réponses ne déclenchent pas le repli,
-et la collecte n'avait ramené qu'un article. Le jeu a donc été construit en interrogeant directement
-Google News (même code, source remplacée le temps de la construction). Une actualité analysée sur
-six (sanctions sur les cosmétiques en Asie du Sud-Est) n'a produit aucune fiche : aucune entreprise
-de la base ne correspondait.
+- Les 9 actualités écartées par le filtre (dont 2 pertinentes manquées : n05, n10) ont leur réponse
+  `/analyze` figée, sans fiche. Aucun regroupement : les 11 retenues sont 11 événements distincts.
+- 33 appels LLM rejoués (3 par actualité), 33 JSON valides, 0 rejet par les règles de l'étape 5,
+  5 fenêtres d'action remplacées par « inconnu » (toutes sur n06).
+- n08 et n18 : page inaccessible, analyse sur le titre seul (confiance « moyen » au plus).
+- Ce jeu montre la qualité des fiches sur du texte complet ; il ne montre pas la collecte. Les
+  dates des actualités vont de mars à novembre 2026.
 
-Régénérer : `python -m veille.demo build --periode 7d --max-actualites 6` (avec `LLM_PROVIDER` au
-choix : `groq` si le quota le permet, sinon `ollama`). Le dossier `data/demo/analyze/` est vidé
-avant écriture : il contient exactement un fichier par actualité figée.
+**Exemple de collecte réelle** : `data/exemple_collecte_google_news/` conserve le jeu construit le
+02/12 à partir d'une vraie collecte (116 actualités Google News, 46 retenues, 42 événements, 6
+analysées par `qwen3:8b` sur le titre seul, 19 fiches, dont 5 avec un groupe de 2 articles). Il
+montre la collecte et le regroupement, mais ses fiches sont faibles (titre seul, confiance « moyen »
+au plus). Ce soir-là, GDELT répondait « aucun résultat » au lieu de refuser, et le jeu avait été
+construit en interrogeant directement Google News.
+
+| Mesure (sans vérité terrain) | Jeu du 12/11 (V2) | Collecte du 02/12 | Démo actuelle (éval, Groq) |
+|---|---|---|---|
+| Actualités / retenues par le filtre | 58 / 31 | 116 / 46 | 20 / 11 |
+| Événements (après regroupement) | — | 42 | 11 |
+| Actualités analysées | 6 | 6 | 11 |
+| Texte analysé | titre seul | titre seul | texte complet (9), titre seul (2) |
+| Sorties JSON valides du premier coup | 18 / 18 | 17 / 17 | 33 / 33 |
+| Fiches produites | 27 | 19 | 52 |
+| Entreprises avec `raison` + `source` URL | 27 / 27 | 19 / 19 | 52 / 52 |
+| Rejets par les règles de l'étape 5 | 0 | 0 | 0 |
+
+Régénérer depuis une collecte réelle : `python -m veille.demo build --periode 7d --max-actualites 6`
+(avec `LLM_PROVIDER` au choix). Le dossier `data/demo/analyze/` est vidé avant écriture : il
+contient exactement un fichier par actualité figée.
 
 ### Résultats sur le jeu de référence (V2)
 

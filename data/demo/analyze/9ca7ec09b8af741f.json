@@ -1,0 +1,657 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9ca7ec09b8af741f",
+  "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+  "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715",
+  "media": "LCP",
+  "date": "2026-10-01T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5866,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5866,
+   "matieres_premieres_aromatiques": 0.3921,
+   "tendances_gout_odorat": 0.3919,
+   "mouvements_entreprises_ff": 0.3924,
+   "hors_perimetre": 0.4199
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+    "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+    "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   {
+    "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+    "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+    "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   {
+    "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+    "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+    "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   {
+    "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+    "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+    "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   {
+    "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+    "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+    "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "categories_produits": [
+    "boissons_sans_alcool",
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "glaces_desserts",
+    "produits_laitiers",
+    "cereales_petit_dejeuner",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "ingredients_notes": [
+    "sucre",
+    "édulcorants",
+    "arômes sucrés"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Nestlé",
+   "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Produits laitiers (yaourts, fromages, laits) (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 105 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/nestle",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "glaces_desserts",
+    "produits_laitiers",
+    "cereales_petit_dejeuner",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 7.776
+  },
+  {
+   "nom": "Carrefour (marques propres)",
+   "raison": "Catégories communes : Confiserie et chocolat (8 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (18 produits sur 200 échantillonnés), Glaces et desserts (10 produits sur 200 échantillonnés), Produits laitiers (yaourts, fromages, laits) (16 produits sur 200 échantillonnés), Plats préparés, soupes, sauces et condiments (18 produits sur 200 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/carrefour",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "glaces_desserts",
+    "produits_laitiers",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 6.318
+  },
+  {
+   "nom": "General Mills",
+   "raison": "Catégories communes : Biscuits, snacks salés et sucrés (3 produits sur 100 échantillonnés), Glaces et desserts (81 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (59 produits sur 100 échantillonnés), Céréales du petit-déjeuner (6 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/general-mills",
+   "categories": [
+    "biscuits_snacks",
+    "glaces_desserts",
+    "produits_laitiers",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 6.242
+  },
+  {
+   "nom": "Mondelēz International",
+   "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés), Glaces et desserts (7 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/mondelez",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "glaces_desserts",
+    "produits_laitiers"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 6.033
+  },
+  {
+   "nom": "Mars",
+   "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés), Glaces et desserts (6 produits sur 100 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 100 échantillonnés) ; commercialisée en FR.",
+   "source": "https://world.openfoodfacts.org/brand/mars",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "glaces_desserts",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "FR"
+   ],
+   "score": 5.858
+  }
+ ],
+ "fiches": [
+  {
+   "id": "9ca7ec09b8af741f--nestle",
+   "signal": {
+    "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-01T00:00:00",
+    "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5866,
+   "ce_que_ca_implique": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "faits": [
+    {
+     "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+     "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+     "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+     "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Nestlé",
+    "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Produits laitiers (yaourts, fromages, laits) (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 105 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/nestle",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "glaces_desserts",
+     "produits_laitiers",
+     "cereales_petit_dejeuner",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 7.776
+   },
+   "opportunite": {
+    "entreprise": "Nestlé",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Nestlé pourrait devoir reformuler les produits contenant plus de 23 % de sucre afin de réduire la teneur en sucre ou d’ajouter des arômes sucrés pour compenser, afin de préserver le niveau de douceur perçu.",
+    "fenetre_action": "0-12 mois (avant 2027)",
+    "question_client": "Quels produits de votre portefeuille dépassent le seuil de 23 % de sucre et comment envisagez‑vous d’ajuster leur goût sucré ?",
+    "faits_utilises": [
+     0,
+     3
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quels produits de votre portefeuille dépassent le seuil de 23 % de sucre et comment envisagez‑vous d’ajuster leur goût sucré ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/nestle"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "9ca7ec09b8af741f--carrefour-marques-propres",
+   "signal": {
+    "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-01T00:00:00",
+    "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5866,
+   "ce_que_ca_implique": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "faits": [
+    {
+     "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+     "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+     "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+     "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Carrefour (marques propres)",
+    "raison": "Catégories communes : Confiserie et chocolat (8 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (18 produits sur 200 échantillonnés), Glaces et desserts (10 produits sur 200 échantillonnés), Produits laitiers (yaourts, fromages, laits) (16 produits sur 200 échantillonnés), Plats préparés, soupes, sauces et condiments (18 produits sur 200 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/carrefour",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "glaces_desserts",
+     "produits_laitiers",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 6.318
+   },
+   "opportunite": {
+    "entreprise": "Carrefour (marques propres)",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Carrefour (marques propres) pourrait être amené à reformuler les références sucrées au‑dessus de 23 % de sucre, en utilisant des arômes sucrés ou des édulcorants pour maintenir la perception de douceur.",
+    "fenetre_action": "0-12 mois (avant 2027)",
+    "question_client": "Parmi vos marques propres, quelles références dépassent le seuil de sucre et quelles solutions de goût envisagez‑vous ?",
+    "faits_utilises": [
+     0,
+     3
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Parmi vos marques propres, quelles références dépassent le seuil de sucre et quelles solutions de goût envisagez‑vous ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Carrefour (marques propres) (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/carrefour"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "9ca7ec09b8af741f--general-mills",
+   "signal": {
+    "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-01T00:00:00",
+    "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5866,
+   "ce_que_ca_implique": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "faits": [
+    {
+     "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+     "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+     "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+     "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "entreprise": {
+    "nom": "General Mills",
+    "raison": "Catégories communes : Biscuits, snacks salés et sucrés (3 produits sur 100 échantillonnés), Glaces et desserts (81 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (59 produits sur 100 échantillonnés), Céréales du petit-déjeuner (6 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/general-mills",
+    "categories": [
+     "biscuits_snacks",
+     "glaces_desserts",
+     "produits_laitiers",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 6.242
+   },
+   "opportunite": {
+    "entreprise": "General Mills",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "General Mills pourrait devoir reformuler les produits sucrés au‑dessus de 23 % de sucre, en intégrant des arômes sucrés ou des substituts pour éviter la taxe tout en conservant le profil gustatif.",
+    "fenetre_action": "0-12 mois (avant 2027)",
+    "question_client": "Quels de vos produits sucrés sont susceptibles d’être impactés par le seuil de 23 % et quelles stratégies de goût avez‑vous envisagées ?",
+    "faits_utilises": [
+     0,
+     3
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quels de vos produits sucrés sont susceptibles d’être impactés par le seuil de 23 % et quelles stratégies de goût avez‑vous envisagées ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence General Mills (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/general-mills"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "9ca7ec09b8af741f--mondelez-international",
+   "signal": {
+    "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-01T00:00:00",
+    "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5866,
+   "ce_que_ca_implique": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "faits": [
+    {
+     "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+     "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+     "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+     "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mondelēz International",
+    "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés), Glaces et desserts (7 produits sur 100 échantillonnés), Produits laitiers (yaourts, fromages, laits) (3 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "glaces_desserts",
+     "produits_laitiers"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 6.033
+   },
+   "opportunite": {
+    "entreprise": "Mondelēz International",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mondelēz International pourrait être contraint de reformuler les confiseries et biscuits contenant plus de 23 % de sucre, en recourant à des arômes sucrés ou des édulcorants pour préserver la douceur attendue.",
+    "fenetre_action": "0-12 mois (avant 2027)",
+    "question_client": "Quelles gammes de confiserie ou biscuits dépassent le seuil de sucre et comment prévoyez‑vous d’ajuster leur goût ?",
+    "faits_utilises": [
+     0,
+     3
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles gammes de confiserie ou biscuits dépassent le seuil de sucre et comment prévoyez‑vous d’ajuster leur goût ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mondelez"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "9ca7ec09b8af741f--mars",
+   "signal": {
+    "titre": "Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+    "media": "LCP",
+    "date": "2026-10-01T00:00:00",
+    "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5866,
+   "ce_que_ca_implique": "Une future taxe sur les produits contenant plus de 23 % de sucre en France poussera les industriels à réduire le sucre ou à absorber la charge, entraînant des reformulations et un risque d’altération du goût sucré.",
+   "faits": [
+    {
+     "enonce": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "citation": "une nouvelle taxe sur les produits sucrés faisait \"partie des choses qui sont sur la table\" du gouvernement dans le budget 2027 qui sera présenté jeudi 1er octobre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe viserait certains produits transformés dépassant un seuil de sucre encore inconnu.",
+     "citation": "visera certains produits transformés à partir d'un certain seuil de sucre encore inconnu",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Le gouvernement espère récolter 200 millions d’euros grâce à cette taxe sucre.",
+     "citation": "Le gouvernement compte dégager ainsi 200 millions d'euros de recettes",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "citation": "cette nouvelle mesure concernerait les produits contenant plus de 23% de sucre",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "enonce": "La taxe existante sur les boissons sucrées a rapporté environ 800 millions d’euros en 2025.",
+     "citation": "Cette taxe a rapporté environ 800 millions d'euros en 2025",
+     "source_url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le ministre Serge Papin a indiqué qu’une taxe sur les produits sucrés est prévue dans le budget 2027 présenté le 1er octobre.",
+     "consequence": "Les fabricants devront réduire la teneur en sucre ou absorber la taxe, impactant les marges et la compétitivité.",
+     "impact_sensoriel": "Possible diminution du niveau de douceur perçu par le consommateur."
+    },
+    {
+     "fait": "Selon les déclarations, la mesure concernerait les produits contenant plus de 23 % de sucre.",
+     "consequence": "Les produits au‑dessus de ce seuil seront reformulés pour rester en dessous, ou subiront la taxe.",
+     "impact_sensoriel": "Recours à des édulcorants ou à des arômes sucrés pour compenser, pouvant modifier le goût et la texture."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mars",
+    "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés), Glaces et desserts (6 produits sur 100 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 100 échantillonnés) ; commercialisée en FR.",
+    "source": "https://world.openfoodfacts.org/brand/mars",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "glaces_desserts",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "FR"
+    ],
+    "score": 5.858
+   },
+   "opportunite": {
+    "entreprise": "Mars",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mars pourrait devoir reformuler les produits confiserie et biscuits au‑dessus de 23 % de sucre, en utilisant des arômes sucrés ou des substituts pour compenser la réduction de sucre et maintenir la perception de douceur.",
+    "fenetre_action": "0-12 mois (avant 2027)",
+    "question_client": "Parmi vos références sucrées, lesquelles sont concernées par le seuil de 23 % et quelles solutions de goût envisagez‑vous ?",
+    "faits_utilises": [
+     0,
+     3
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Parmi vos références sucrées, lesquelles sont concernées par le seuil de 23 % et quelles solutions de goût envisagez‑vous ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "LCP — Budget 2027: une \"taxe sucre\" envisagée par le gouvernement | LCP - Assemblée nationale",
+     "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mars (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mars"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

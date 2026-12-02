@@ -1,0 +1,43 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "737fe7a671478e46",
+  "titre": "Symrise finalise l'acquisition de Floral Concept",
+  "url": "https://www.specialchem.com/cosmetics/supplier/symrise/all-news?lr=177109",
+  "media": "SpecialChem",
+  "date": "2026-09-22T00:00:00",
+  "langue": "en",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4492,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3583,
+   "matieres_premieres_aromatiques": 0.338,
+   "tendances_gout_odorat": 0.414,
+   "mouvements_entreprises_ff": 0.4492,
+   "hors_perimetre": 0.3609
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [
+   "Titre relu impossible (page inaccessible) : titre saisi utilisé en repli."
+  ],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

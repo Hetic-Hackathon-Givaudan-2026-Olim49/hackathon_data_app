@@ -1,0 +1,697 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "3c228c4867969624",
+  "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+  "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper",
+  "media": "GOV.UK",
+  "date": "2026-07-13T00:00:00",
+  "langue": "en",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.521,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.521,
+   "matieres_premieres_aromatiques": 0.3809,
+   "tendances_gout_odorat": 0.4955,
+   "mouvements_entreprises_ff": 0.5009,
+   "hors_perimetre": 0.4236
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+    "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   {
+    "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+    "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   {
+    "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+    "citation": "The changes to the SDIL will have effect from 1 January 2028",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   {
+    "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+    "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   {
+    "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+    "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   {
+    "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+    "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+    "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "categories_produits": [
+    "boissons_sans_alcool",
+    "alternatives_vegetales",
+    "cafe_the"
+   ],
+   "pays": [
+    "UE"
+   ],
+   "ingredients_notes": [
+    "sucre ajouté",
+    "lait",
+    "substituts de lait"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Unilever",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Café et thé (9 produits sur 200 échantillonnés) ; commercialisée en BE, DE, ES, FR, GR, NL.",
+   "source": "https://world.openfoodfacts.org/brand/unilever",
+   "categories": [
+    "boissons_sans_alcool",
+    "cafe_the"
+   ],
+   "pays": [
+    "BE",
+    "DE",
+    "ES",
+    "FR",
+    "GR",
+    "NL"
+   ],
+   "score": 3.068
+  },
+  {
+   "nom": "Monster Beverage",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, SE.",
+   "source": "https://world.openfoodfacts.org/brand/monster-energy",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "IE",
+    "SE"
+   ],
+   "score": 2.617
+  },
+  {
+   "nom": "The Coca-Cola Company",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR.",
+   "source": "https://world.openfoodfacts.org/brand/coca-cola",
+   "categories": [
+    "boissons_sans_alcool"
+   ],
+   "pays": [
+    "BE",
+    "DE",
+    "ES",
+    "FR"
+   ],
+   "score": 2.483
+  },
+  {
+   "nom": "Lavazza",
+   "raison": "Catégories communes : Café et thé (52 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IT.",
+   "source": "https://world.openfoodfacts.org/brand/lavazza",
+   "categories": [
+    "cafe_the"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "score": 2.433
+  },
+  {
+   "nom": "JDE Peet's",
+   "raison": "Catégories communes : Café et thé (46 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, PL.",
+   "source": "https://world.openfoodfacts.org/brand/jacobs",
+   "categories": [
+    "cafe_the"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "IE",
+    "PL"
+   ],
+   "score": 2.383
+  }
+ ],
+ "fiches": [
+  {
+   "id": "3c228c4867969624--unilever",
+   "signal": {
+    "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+    "media": "GOV.UK",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.521,
+   "ce_que_ca_implique": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "faits": [
+    {
+     "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+     "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+     "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "citation": "The changes to the SDIL will have effect from 1 January 2028",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+     "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+     "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "entreprise": {
+    "nom": "Unilever",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Café et thé (9 produits sur 200 échantillonnés) ; commercialisée en BE, DE, ES, FR, GR, NL.",
+    "source": "https://world.openfoodfacts.org/brand/unilever",
+    "categories": [
+     "boissons_sans_alcool",
+     "cafe_the"
+    ],
+    "pays": [
+     "BE",
+     "DE",
+     "ES",
+     "FR",
+     "GR",
+     "NL"
+    ],
+    "score": 3.068
+   },
+   "opportunite": {
+    "entreprise": "Unilever",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Unilever devrait reformuler ses sodas et boissons sucrées afin de réduire le sucre en dessous de 4,5 g/100 ml, ce qui pourrait nécessiter l’ajout d’édulcorants ou d’arômes concentrés pour maintenir la douceur et la texture.",
+    "fenetre_action": "0-18 mois (jusqu'au 1 janvier 2028)",
+    "question_client": "Quel est le niveau de sucre actuel de vos boissons sucrées, et quels ajustements de goût ou de texture envisagez‑vous ?",
+    "faits_utilises": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel est le niveau de sucre actuel de vos boissons sucrées, et quels ajustements de goût ou de texture envisagez‑vous ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "GOV.UK — Changes to the Soft Drinks Industry Levy — policy paper",
+     "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/unilever"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3c228c4867969624--monster-beverage",
+   "signal": {
+    "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+    "media": "GOV.UK",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.521,
+   "ce_que_ca_implique": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "faits": [
+    {
+     "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+     "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+     "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "citation": "The changes to the SDIL will have effect from 1 January 2028",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+     "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+     "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "entreprise": {
+    "nom": "Monster Beverage",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (74 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, SE.",
+    "source": "https://world.openfoodfacts.org/brand/monster-energy",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "IE",
+     "SE"
+    ],
+    "score": 2.617
+   },
+   "opportunite": {
+    "entreprise": "Monster Beverage",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Monster Beverage pourrait devoir réduire le sucre de ses sodas et boissons énergisantes au‑delà du seuil de 4,5 g/100 ml, en intégrant des édulcorants ou des arômes concentrés pour compenser la perte de douceur.",
+    "fenetre_action": "0-18 mois (jusqu'au 1 janvier 2028)",
+    "question_client": "Comment prévoyez‑vous d’ajuster les recettes de vos boissons sucrées face à la nouvelle taxe ?",
+    "faits_utilises": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment prévoyez‑vous d’ajuster les recettes de vos boissons sucrées face à la nouvelle taxe ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "GOV.UK — Changes to the Soft Drinks Industry Levy — policy paper",
+     "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Monster Beverage (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/monster-energy"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3c228c4867969624--the-coca-cola-company",
+   "signal": {
+    "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+    "media": "GOV.UK",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.521,
+   "ce_que_ca_implique": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "faits": [
+    {
+     "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+     "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+     "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "citation": "The changes to the SDIL will have effect from 1 January 2028",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+     "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+     "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "entreprise": {
+    "nom": "The Coca-Cola Company",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (58 produits sur 100 échantillonnés) ; commercialisée en BE, DE, ES, FR.",
+    "source": "https://world.openfoodfacts.org/brand/coca-cola",
+    "categories": [
+     "boissons_sans_alcool"
+    ],
+    "pays": [
+     "BE",
+     "DE",
+     "ES",
+     "FR"
+    ],
+    "score": 2.483
+   },
+   "opportunite": {
+    "entreprise": "The Coca-Cola Company",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "The Coca-Cola Company devra reformuler ses sodas et boissons sucrées afin de rester sous le seuil de 4,5 g de sucre/100 ml, en recourant potentiellement à des édulcorants ou à des arômes intensifiés pour préserver le profil gustatif.",
+    "fenetre_action": "0-18 mois (jusqu'au 1 janvier 2028)",
+    "question_client": "Quelles stratégies envisagez‑vous pour réduire le sucre tout en conservant le goût caractéristique de vos marques ?",
+    "faits_utilises": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles stratégies envisagez‑vous pour réduire le sucre tout en conservant le goût caractéristique de vos marques ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "GOV.UK — Changes to the Soft Drinks Industry Levy — policy paper",
+     "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence The Coca-Cola Company (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/coca-cola"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3c228c4867969624--lavazza",
+   "signal": {
+    "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+    "media": "GOV.UK",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.521,
+   "ce_que_ca_implique": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "faits": [
+    {
+     "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+     "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+     "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "citation": "The changes to the SDIL will have effect from 1 January 2028",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+     "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+     "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lavazza",
+    "raison": "Catégories communes : Café et thé (52 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IT.",
+    "source": "https://world.openfoodfacts.org/brand/lavazza",
+    "categories": [
+     "cafe_the"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "score": 2.433
+   },
+   "opportunite": {
+    "entreprise": "Lavazza",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lavazza pourrait être amenée à reformuler ses boissons caféinées prêtes à boire contenant du sucre afin de rester sous le seuil de 4,5 g/100 ml, en ajoutant des édulcorants ou des arômes concentrés pour maintenir l’équilibre gustatif.",
+    "fenetre_action": "0-18 mois (jusqu'au 1 janvier 2028)",
+    "question_client": "Quel est le taux de sucre de vos boissons caféinées, et quelles solutions de substitution de goût explorez‑vous ?",
+    "faits_utilises": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quel est le taux de sucre de vos boissons caféinées, et quelles solutions de substitution de goût explorez‑vous ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "GOV.UK — Changes to the Soft Drinks Industry Levy — policy paper",
+     "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lavazza (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lavazza"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "3c228c4867969624--jde-peet-s",
+   "signal": {
+    "titre": "Changes to the Soft Drinks Industry Levy — policy paper",
+    "media": "GOV.UK",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.521,
+   "ce_que_ca_implique": "Les nouvelles règles de taxation incitent les fabricants à réduire le sucre des boissons sucrées, des milkshakes et des boissons végétales, sous peine d’augmentation de coûts ou de taxe dès 2028.",
+   "faits": [
+    {
+     "enonce": "La consultation du renforcement de la taxe sur les boissons sucrées a été publiée le 28 avril 2025 et clôturée le 21 juillet 2025.",
+     "citation": "The Strengthening the Soft Drinks Industry Levy consultation was published on 28 April 2025 and closed on 21 July 2025.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "La consultation technique sur le projet de loi a ouvert le 13 juillet 2026 et se clôturera le 6 septembre 2026 à 23 h 59.",
+     "citation": "The technical consultation on draft legislation opened on 13 July 2026 and will close on 6 September 2026 at 23:59.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "citation": "The changes to the SDIL will have effect from 1 January 2028",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Le seuil inférieur d’application de la taxe passe de 5 g à 4,5 g de sucre total par 100 ml.",
+     "citation": "The government is reducing the current lower threshold at which the SDIL applies from 5g of total sugar per 100ml to 4.5g of total sugar per 100ml.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "citation": "The government is removing the current exemption for milk-based drinks, introducing a tax incentive, for the producers of these drinks to reduce sugar in their recipes.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "enonce": "Les boissons végétales à base de substituts de lait contenant du sucre ajouté seront soumises à la taxe si elles contiennent 4,5 g ou plus de sucres totaux par 100 ml.",
+     "citation": "The government is removing the exemption for milk substitute drinks with added sugar aligning their treatment to their dairy equivalents.",
+     "source_url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Les nouvelles dispositions de la taxe entreront en vigueur le 1 janvier 2028.",
+     "consequence": "Obligation de reformuler les boissons contenant ≥4,5 g de sucre/100 ml pour éviter la taxe.",
+     "impact_sensoriel": "Possible diminution de la douceur perçue et ajustement de la texture, nécessitant l’ajout d’édulcorants ou de modificateurs de corps."
+    },
+    {
+     "fait": "L’exemption actuelle pour les boissons à base de lait est supprimée et une incitation fiscale est introduite pour les boissons préemballées contenant du sucre ajouté, comme les milkshakes en bouteille et les boissons caféinées.",
+     "consequence": "Hausse du prix des milkshakes et boissons caféinées sucrées, poussant les marques à revoir leurs recettes ou à repositionner leurs produits.",
+     "impact_sensoriel": "Risque de modification du profil aromatique et de la consistance, avec recours à des arômes concentrés ou des épaississants pour compenser la réduction de sucre."
+    }
+   ],
+   "entreprise": {
+    "nom": "JDE Peet's",
+    "raison": "Catégories communes : Café et thé (46 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, IE, PL.",
+    "source": "https://world.openfoodfacts.org/brand/jacobs",
+    "categories": [
+     "cafe_the"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "IE",
+     "PL"
+    ],
+    "score": 2.383
+   },
+   "opportunite": {
+    "entreprise": "JDE Peet's",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "JDE Peet's devra probablement reformuler ses boissons à base de thé ou de café contenant du sucre ajouté pour rester en dessous de 4,5 g/100 ml, en utilisant des édulcorants ou des arômes concentrés afin de préserver le profil aromatique.",
+    "fenetre_action": "0-18 mois (jusqu'au 1 janvier 2028)",
+    "question_client": "Comment prévoyez‑vous d’ajuster le sucre et les arômes de vos boissons café‑thé prêtes à consommer ?",
+    "faits_utilises": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment prévoyez‑vous d’ajuster le sucre et les arômes de vos boissons café‑thé prêtes à consommer ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "GOV.UK — Changes to the Soft Drinks Industry Levy — policy paper",
+     "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence JDE Peet's (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/jacobs"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

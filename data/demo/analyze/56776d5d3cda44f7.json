@@ -1,0 +1,617 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "56776d5d3cda44f7",
+  "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+  "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024",
+  "media": "France Épargne",
+  "date": "2026-06-02T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5349,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3718,
+   "matieres_premieres_aromatiques": 0.5349,
+   "tendances_gout_odorat": 0.3879,
+   "mouvements_entreprises_ff": 0.3469,
+   "hors_perimetre": 0.4471
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+    "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+    "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   {
+    "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+    "citation": "la fève culminait alors à 12 906 dollars la tonne",
+    "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   {
+    "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+    "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+    "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   {
+    "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+    "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+    "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   {
+    "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+    "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+    "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   }
+  ],
+  "hypotheses": {
+   "resume": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "categories_produits": [
+    "confiserie_chocolat",
+    "glaces_desserts",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "MONDE"
+   ],
+   "ingredients_notes": [
+    "cacao",
+    "chocolat"
+   ],
+   "confiance": "élevé"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Nestlé",
+   "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/nestle",
+   "categories": [
+    "confiserie_chocolat",
+    "glaces_desserts",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [],
+   "score": 5.06
+  },
+  {
+   "nom": "Mondelēz International",
+   "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Glaces et desserts (7 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/mondelez",
+   "categories": [
+    "confiserie_chocolat",
+    "glaces_desserts",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 4.508
+  },
+  {
+   "nom": "Mars",
+   "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Glaces et desserts (6 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/mars",
+   "categories": [
+    "confiserie_chocolat",
+    "glaces_desserts",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 4.292
+  },
+  {
+   "nom": "General Mills",
+   "raison": "Catégories communes : Glaces et desserts (81 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (3 produits sur 100 échantillonnés), Céréales du petit-déjeuner (6 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/general-mills",
+   "categories": [
+    "glaces_desserts",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [],
+   "score": 4.25
+  },
+  {
+   "nom": "Lindt & Sprüngli",
+   "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+   "source": "https://world.openfoodfacts.org/brand/lindt",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [],
+   "score": 3.717
+  }
+ ],
+ "fiches": [
+  {
+   "id": "56776d5d3cda44f7--nestle",
+   "signal": {
+    "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+    "media": "France Épargne",
+    "date": "2026-06-02T00:00:00",
+    "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5349,
+   "ce_que_ca_implique": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "faits": [
+    {
+     "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+     "citation": "la fève culminait alors à 12 906 dollars la tonne",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+     "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+     "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "entreprise": {
+    "nom": "Nestlé",
+    "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Glaces et desserts (26 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/nestle",
+    "categories": [
+     "confiserie_chocolat",
+     "glaces_desserts",
+     "biscuits_snacks",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [],
+    "score": 5.06
+   },
+   "opportunite": {
+    "entreprise": "Nestlé",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Nestlé pourrait être amené à réduire la teneur en cacao ou à ajuster le profil aromatique de ses produits chocolatés pour compenser la hausse du coût du cacao.",
+    "fenetre_action": "inconnu",
+    "question_client": "Envisagez-vous de modifier la proportion de cacao ou d’introduire des arômes pour maintenir le goût chocolaté face à la hausse des prix ?",
+    "faits_utilises": [
+     0,
+     4
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Envisagez-vous de modifier la proportion de cacao ou d’introduire des arômes pour maintenir le goût chocolaté face à la hausse des prix ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "France Épargne — Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+     "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/nestle"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "56776d5d3cda44f7--mondelez-international",
+   "signal": {
+    "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+    "media": "France Épargne",
+    "date": "2026-06-02T00:00:00",
+    "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5349,
+   "ce_que_ca_implique": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "faits": [
+    {
+     "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+     "citation": "la fève culminait alors à 12 906 dollars la tonne",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+     "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+     "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mondelēz International",
+    "raison": "Catégories communes : Confiserie et chocolat (27 produits sur 100 échantillonnés), Glaces et desserts (7 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (87 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/mondelez",
+    "categories": [
+     "confiserie_chocolat",
+     "glaces_desserts",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 4.508
+   },
+   "opportunite": {
+    "entreprise": "Mondelēz International",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mondelēz International pourrait chercher à diminuer la part de cacao ou à enrichir les arômes afin de préserver la richesse gustative de ses confiseries malgré la hausse du prix du cacao.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quel impact la hausse du cacao a-t-elle sur vos recettes chocolatées et prévoyez‑vous des ajustements de formulation ?",
+    "faits_utilises": [
+     0,
+     4
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel impact la hausse du cacao a-t-elle sur vos recettes chocolatées et prévoyez‑vous des ajustements de formulation ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "France Épargne — Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+     "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mondelēz International (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mondelez"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "56776d5d3cda44f7--mars",
+   "signal": {
+    "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+    "media": "France Épargne",
+    "date": "2026-06-02T00:00:00",
+    "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5349,
+   "ce_que_ca_implique": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "faits": [
+    {
+     "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+     "citation": "la fève culminait alors à 12 906 dollars la tonne",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+     "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+     "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mars",
+    "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Glaces et desserts (6 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/mars",
+    "categories": [
+     "confiserie_chocolat",
+     "glaces_desserts",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 4.292
+   },
+   "opportunite": {
+    "entreprise": "Mars",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mars pourrait être incité à reformuler ses produits chocolatés en réduisant la proportion de cacao ou en compensant par des arômes pour limiter l’augmentation du coût final.",
+    "fenetre_action": "inconnu",
+    "question_client": "Avez‑vous déjà envisagé de modifier la teneur en cacao ou d’ajouter des arômes pour maintenir le profil sensoriel face à la hausse des prix ?",
+    "faits_utilises": [
+     0,
+     4
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Avez‑vous déjà envisagé de modifier la teneur en cacao ou d’ajouter des arômes pour maintenir le profil sensoriel face à la hausse des prix ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "France Épargne — Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+     "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mars (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mars"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "56776d5d3cda44f7--general-mills",
+   "signal": {
+    "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+    "media": "France Épargne",
+    "date": "2026-06-02T00:00:00",
+    "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5349,
+   "ce_que_ca_implique": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "faits": [
+    {
+     "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+     "citation": "la fève culminait alors à 12 906 dollars la tonne",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+     "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+     "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "entreprise": {
+    "nom": "General Mills",
+    "raison": "Catégories communes : Glaces et desserts (81 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (3 produits sur 100 échantillonnés), Céréales du petit-déjeuner (6 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/general-mills",
+    "categories": [
+     "glaces_desserts",
+     "biscuits_snacks",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [],
+    "score": 4.25
+   },
+   "opportunite": {
+    "entreprise": "General Mills",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "General Mills pourrait ajuster la teneur en cacao ou renforcer les notes aromatiques de ses produits contenant du chocolat afin de compenser la hausse du prix du cacao.",
+    "fenetre_action": "inconnu",
+    "question_client": "Comment la hausse du prix du cacao influence‑t‑elle vos formulations chocolatées et quelles solutions envisagez‑vous ?",
+    "faits_utilises": [
+     0,
+     4
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Comment la hausse du prix du cacao influence‑t‑elle vos formulations chocolatées et quelles solutions envisagez‑vous ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "France Épargne — Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+     "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence General Mills (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/general-mills"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "56776d5d3cda44f7--lindt-sprungli",
+   "signal": {
+    "titre": "Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+    "media": "France Épargne",
+    "date": "2026-06-02T00:00:00",
+    "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+   },
+   "famille": "matieres_premieres_aromatiques",
+   "score_filtre": 0.5349,
+   "ce_que_ca_implique": "La hausse du prix du cacao entraîne une augmentation du coût des produits chocolatés, poussant les clients à ajuster leurs formulations ou à chercher des alternatives, ce qui peut affecter le goût et la perception du chocolat.",
+   "faits": [
+    {
+     "enonce": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "citation": "La tonne s'échangeait autour de 3 895 dollars le 1er juin 2026 sur les marchés de référence de Londres et New York",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "En décembre 2024, le prix du cacao avait atteint un pic de 12 906 dollars la tonne.",
+     "citation": "la fève culminait alors à 12 906 dollars la tonne",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "L'ICCO estimait un déficit de 489 000 tonnes pour les campagnes 2023 et 2024.",
+     "citation": "l'Organisation internationale du cacao (ICCO) chiffrait à 489 000 tonnes pour la campagne 2023 et 2024",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Les stocks certifiés à New York s'élevaient à environ 2,85 millions de sacs au 29 mai 2026.",
+     "citation": "Les inventaires certifiés sur la place new yorkaise ont atteint environ 2,85 millions de sacs au 29 mai 2026",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "enonce": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "citation": "à Pâques 2026, l'association UFC Que Choisir estimait que les friandises chocolatées coûtaient en moyenne 4 % de plus qu'un an plus tôt, et 36 % de plus qu'en 2022",
+     "source_url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 1er juin 2026, le prix du cacao était d'environ 3 895 dollars la tonne sur les marchés de Londres et New York.",
+     "consequence": "Coût de revient des produits à base de cacao en hausse, incitant à réduire la teneur en cacao ou à substituer partiellement.",
+     "impact_sensoriel": "Possible atténuation de l'intensité chocolatée et modification de la texture si la proportion de cacao diminue."
+    },
+    {
+     "fait": "Pour Pâques 2026, les friandises chocolatées coûtaient en moyenne 4 % plus cher qu'un an plus tôt et 36 % plus cher qu'en 2022, selon l'UFC Que Choisir.",
+     "consequence": "Pression sur les prix de vente finaux, risque de réduction des marges ou de hausse des prix au consommateur.",
+     "impact_sensoriel": "Risque de compromis sur la richesse aromatique ou la taille des portions pour maîtriser les coûts."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lindt & Sprüngli",
+    "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; pays cités = origine de la matière première, impact sur tous les marchés.",
+    "source": "https://world.openfoodfacts.org/brand/lindt",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [],
+    "score": 3.717
+   },
+   "opportunite": {
+    "entreprise": "Lindt & Sprüngli",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lindt & Sprüngli pourrait réduire légèrement la proportion de cacao ou enrichir le profil aromatique de ses confiseries pour atténuer l’impact du coût plus élevé du cacao.",
+    "fenetre_action": "inconnu",
+    "question_client": "Prévoyez‑vous des ajustements de teneur en cacao ou d’arômes pour préserver la qualité gustative de vos produits premium ?",
+    "faits_utilises": [
+     0,
+     4
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Prévoyez‑vous des ajustements de teneur en cacao ou d’arômes pour préserver la qualité gustative de vos produits premium ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "France Épargne — Cacao : la tonne sous 3 900 dollars, loin du pic 2024",
+     "url": "https://www.france-epargne.fr/news/cacao-la-tonne-retombe-sous-3-900-dollars-a-70-de-son-record-de-2024"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lindt & Sprüngli (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lindt"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

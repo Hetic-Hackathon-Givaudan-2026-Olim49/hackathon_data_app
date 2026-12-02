@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c3eae02697b0e8cb",
+  "titre": "Le groupe Mane dépasse les 2 milliards de chiffre d’affaires en 2025",
+  "url": "https://www.lejournaldesentreprises.com/breve/le-groupe-mane-depasse-les-2-milliards-de-chiffre-daffaires-en-2025-2141080",
+  "media": "Le Journal des Entreprises",
+  "date": null,
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.3894,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3124,
+   "matieres_premieres_aromatiques": 0.3894,
+   "tendances_gout_odorat": 0.3471,
+   "mouvements_entreprises_ff": 0.389,
+   "hors_perimetre": 0.3664
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}
