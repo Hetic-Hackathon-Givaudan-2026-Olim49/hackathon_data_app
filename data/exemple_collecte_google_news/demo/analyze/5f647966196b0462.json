@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "5f647966196b0462",
+  "titre": "Cette machine à café à grain présente le meilleur rapport qualité / prix de notre comparatif",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa0plTlI5ZFl3XzFLaGdiYW02RFpxYlBDTE5GcExsMlI2UUd3UFp5QzNuRGxtZHV3VGFFM2lvTEZRMmJBQVhSYzliekROVGpUMWJ0N3NHazVFNnBna2xRa3ZGSElBNWNQZ3BzaG5pandGOWs0bTdRSkhMbTJ3NGdHYW9SNzE1Y1hKY3V6WHl4UF9EVnFGYlBiQWZ6dGdRbjBtdEoxOXloVjR0WVJRNEVKM3pDeV9teFNBaHEzUEcwNnBWTldwd0hmSEJWYURqYUpNQ3dXNU9Eb0RhZEpiOGZwUDNMdllacHNFWmp6MGtjemtkZw?oc=5",
+  "media": "lesnumeriques.com",
+  "date": "2026-11-30T11:04:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4615,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3905,
+   "matieres_premieres_aromatiques": 0.4615,
+   "tendances_gout_odorat": 0.4118,
+   "mouvements_entreprises_ff": 0.4062,
+   "hors_perimetre": 0.4068
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

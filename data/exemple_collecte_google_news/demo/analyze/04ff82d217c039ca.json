@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "04ff82d217c039ca",
+  "titre": "\"Un cartel international des parfums\": l'UE inflige 471 millions d’euros d’amendes à trois géants accusés d'échanges secrets et de hausses de prix, au détriment des consommateurs",
+  "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPbmEyTWZLV0o3YjZxTklDbk0xY2xhTkkzNVBaZEZUdFhwbmFJbmZGNEp4RnhhRVRMVkpDZ1lUMEFxYmNTbWFZczlWcG82RS11Uy1aN3U1RWhaWkFFMDRRVVgzZ01FbUwzdTFpSkRRZThIX05QWUJ1dUdmdHNEQXlzV0VtU0NkSzJlTy1lYWZhRHIxOWpETWRLM1JSdDZUbEJkSlg1bjhIaV9YOG5MRUN3SkpHTHZ0UWphNERxcFdla3cwMjhFa2dYX1h4WF8tN1p3UlBaS2hiaERLZ1pKS0NMbkdyWDZTaW1xT2c2OUZ1b3pXaFQ1Tkp6cV9oMTdzeGFIQkFsRWFTUl8xUjQxbUdIcURVWklYNEZmYThFdFEwVkJzMnFlb3h4d1RfNnF3ZTN1RFc4Sm5TaGtmMjUyeUVxQXdOUUM5amt2WXRaUzROMG9lNHp2N0lQVW5vV1Z1UkE3OENSNDExYXRrMngtSWVNbmVOOVg0Zw?oc=5",
+  "media": "bfmtv.com",
+  "date": "2026-11-25T15:30:06Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5436,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5436,
+   "matieres_premieres_aromatiques": 0.4861,
+   "tendances_gout_odorat": 0.4739,
+   "mouvements_entreprises_ff": 0.5184,
+   "hors_perimetre": 0.4161
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

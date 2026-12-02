@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "1c05a8d58f2b0ab3",
+  "titre": "Knorr, Maggi… les bouillons cubes, une recette ancestrale, très peu de viande et beaucoup d'ingrédients ultra-transformés",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPemNqTHZ2UFpYdXlTZG95UDRxbDdlWnZhbm1nRDZ4SXY0VDA1OFlEelhtSHNPQVZMS1pQTEVSMjluakRWOGVPSTJrZVMxREE2RnQ0N2lNTUhoNTV4VmV5X1l4ajdwMjVFZV9zNUxJRzZaR3FiRWNFUHZzRXZubHVWZ2lzS0luZHlXSEhXdGhCMUhpRF81T0doNkZCT0xOTGxhckw0Q1V2TDBKaHVrYVdENDRXckVZeTRQa0FhVE5fSFQ4T3VOOUlRREs5dnRzWGpfdGY4RGpZUUNJcnlETTVQWmZEcTRnRjgtc0J1S0VXUjNidmtsMVkwdA?oc=5",
+  "media": "ladepeche.fr",
+  "date": "2026-11-28T06:43:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5036,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3859,
+   "matieres_premieres_aromatiques": 0.3523,
+   "tendances_gout_odorat": 0.5036,
+   "mouvements_entreprises_ff": 0.3848,
+   "hors_perimetre": 0.2991
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

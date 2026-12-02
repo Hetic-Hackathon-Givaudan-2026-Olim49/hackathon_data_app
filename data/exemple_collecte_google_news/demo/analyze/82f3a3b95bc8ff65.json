@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "82f3a3b95bc8ff65",
+  "titre": "Emballages cosmétiques : Aptar Beauty lance deux inserts spray pour les parfums sans éthanol",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQTdKcUxFME0yOWY5a0hHOWhDcU1PdGhGUTZ4NjQtMnh1a3BNU3ZpckMwejIwTVE0Y2NJRk1xa0g0dHFnc215Uy1Nel9EZGp4TEZhMF9WZGlPSk1qRUhKYVYtRVpyMVF1SGgzVEJQbEZxd2NJLXFNaU1tR2hLak45dzNOQUZOSk9QWllobURpa0JPWkVMSE9FMkFLM25jRlN4T2JvSV9SdVpBMEFjMVlVcWRnMEFERlpxdF9wTkx2aVVpcVNfNGJjX1FWOHhnanJSd0VsZVZQREx5eXVkaVdLOWx4dkRhdFdaWDl0N04zM3B6QTdw?oc=5",
+  "media": "usinenouvelle.com",
+  "date": "2026-11-30T09:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.6021,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5667,
+   "matieres_premieres_aromatiques": 0.427,
+   "tendances_gout_odorat": 0.5656,
+   "mouvements_entreprises_ff": 0.6021,
+   "hors_perimetre": 0.3928
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

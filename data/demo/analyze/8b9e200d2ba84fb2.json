@@ -1,0 +1,686 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8b9e200d2ba84fb2",
+  "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+  "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/",
+  "media": "Registrar Corp (blog)",
+  "date": "2026-07-13T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.6835,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.6835,
+   "matieres_premieres_aromatiques": 0.4844,
+   "tendances_gout_odorat": 0.5206,
+   "mouvements_entreprises_ff": 0.4941,
+   "hors_perimetre": 0.3214
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+    "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   {
+    "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+    "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   {
+    "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+    "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   {
+    "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+    "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   {
+    "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+    "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   {
+    "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+    "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+    "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "categories_produits": [
+    "parfumerie_fine",
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "UE"
+   ],
+   "ingredients_notes": [
+    "allergènes de parfum"
+   ],
+   "confiance": "élevé"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Coty",
+   "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés), Soins du visage et du corps, maquillage (23 produits sur 48 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 48 échantillonnés) ; commercialisée en ES, FR, NL.",
+   "source": "https://world.openbeautyfacts.org/brand/coty",
+   "categories": [
+    "parfumerie_fine",
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "ES",
+    "FR",
+    "NL"
+   ],
+   "score": 4.471
+  },
+  {
+   "nom": "LVMH (parfums et cosmétiques)",
+   "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés), Soins du visage et du corps, maquillage (9 produits sur 60 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 60 échantillonnés) ; commercialisée en FR, NL.",
+   "source": "https://world.openbeautyfacts.org/brand/dior",
+   "categories": [
+    "parfumerie_fine",
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "FR",
+    "NL"
+   ],
+   "score": 4.338
+  },
+  {
+   "nom": "Natura &Co",
+   "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés), Soins du visage et du corps, maquillage (10 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (7 produits sur 100 échantillonnés) ; commercialisée en ES, FR.",
+   "source": "https://world.openbeautyfacts.org/brand/natura",
+   "categories": [
+    "parfumerie_fine",
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "ES",
+    "FR"
+   ],
+   "score": 4.167
+  },
+  {
+   "nom": "Henkel",
+   "raison": "Catégories communes : Soins du visage et du corps, maquillage (4 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (37 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, NL.",
+   "source": "https://world.openbeautyfacts.org/brand/henkel",
+   "categories": [
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "NL"
+   ],
+   "score": 3.342
+  },
+  {
+   "nom": "L'Oréal",
+   "raison": "Catégories communes : Soins du visage et du corps, maquillage (16 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (19 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, NL.",
+   "source": "https://world.openbeautyfacts.org/brand/l-oreal",
+   "categories": [
+    "soins_visage_corps",
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR",
+    "NL"
+   ],
+   "score": 3.292
+  }
+ ],
+ "fiches": [
+  {
+   "id": "8b9e200d2ba84fb2--coty",
+   "signal": {
+    "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+    "media": "Registrar Corp (blog)",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6835,
+   "ce_que_ca_implique": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "faits": [
+    {
+     "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+     "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+     "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+     "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+     "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Parfumerie fine (6 produits sur 48 échantillonnés), Soins du visage et du corps, maquillage (23 produits sur 48 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 48 échantillonnés) ; commercialisée en ES, FR, NL.",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "parfumerie_fine",
+     "soins_visage_corps",
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES",
+     "FR",
+     "NL"
+    ],
+    "score": 4.471
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait devoir reformuler ses parfums et produits cosmétiques afin de réduire ou d’éliminer les 56 nouveaux allergènes ajoutés, ce qui pourrait modifier les profils olfactifs de certaines fragrances.",
+    "fenetre_action": "avant le 31 juillet 2026",
+    "question_client": "Comment envisagez‑vous d’ajuster vos formules pour répondre à l’obligation d’étiquetage de 82 allergènes dès juillet 2026 ?",
+    "faits_utilises": [
+     0,
+     1,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment envisagez‑vous d’ajuster vos formules pour répondre à l’obligation d’étiquetage de 82 allergènes dès juillet 2026 ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Registrar Corp (blog) — Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+     "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8b9e200d2ba84fb2--lvmh-parfums-et-cosmetiques",
+   "signal": {
+    "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+    "media": "Registrar Corp (blog)",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6835,
+   "ce_que_ca_implique": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "faits": [
+    {
+     "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+     "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+     "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+     "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+     "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "entreprise": {
+    "nom": "LVMH (parfums et cosmétiques)",
+    "raison": "Catégories communes : Parfumerie fine (15 produits sur 60 échantillonnés), Soins du visage et du corps, maquillage (9 produits sur 60 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 60 échantillonnés) ; commercialisée en FR, NL.",
+    "source": "https://world.openbeautyfacts.org/brand/dior",
+    "categories": [
+     "parfumerie_fine",
+     "soins_visage_corps",
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "FR",
+     "NL"
+    ],
+    "score": 4.338
+   },
+   "opportunite": {
+    "entreprise": "LVMH (parfums et cosmétiques)",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "LVMH (parfums et cosmétiques) devra probablement reformuler ses produits afin de limiter les composés allergènes au‑delà des seuils, ce qui pourrait impacter les notes olfactives de certaines créations.",
+    "fenetre_action": "avant le 31 juillet 2026",
+    "question_client": "Quelles stratégies prévoyez‑vous pour réduire la présence d’allergènes dans vos nouvelles fragrances avant l’entrée en vigueur du règlement ?",
+    "faits_utilises": [
+     0,
+     1,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles stratégies prévoyez‑vous pour réduire la présence d’allergènes dans vos nouvelles fragrances avant l’entrée en vigueur du règlement ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Registrar Corp (blog) — Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+     "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence LVMH (parfums et cosmétiques) (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/dior"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8b9e200d2ba84fb2--natura-co",
+   "signal": {
+    "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+    "media": "Registrar Corp (blog)",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6835,
+   "ce_que_ca_implique": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "faits": [
+    {
+     "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+     "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+     "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+     "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+     "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Parfumerie fine (3 produits sur 100 échantillonnés), Soins du visage et du corps, maquillage (10 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (7 produits sur 100 échantillonnés) ; commercialisée en ES, FR.",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "parfumerie_fine",
+     "soins_visage_corps",
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES",
+     "FR"
+    ],
+    "score": 4.167
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait être amenée à reformuler ses parfums afin de diminuer les allergènes récemment listés, ce qui risquerait d’altérer les profils aromatiques de certaines lignes.",
+    "fenetre_action": "avant le 31 juillet 2026",
+    "question_client": "Quel impact anticipez‑vous sur vos formules actuelles face à l’obligation d’étiquetage de 82 allergènes ?",
+    "faits_utilises": [
+     0,
+     1,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel impact anticipez‑vous sur vos formules actuelles face à l’obligation d’étiquetage de 82 allergènes ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Registrar Corp (blog) — Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+     "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8b9e200d2ba84fb2--henkel",
+   "signal": {
+    "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+    "media": "Registrar Corp (blog)",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6835,
+   "ce_que_ca_implique": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "faits": [
+    {
+     "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+     "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+     "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+     "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+     "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "entreprise": {
+    "nom": "Henkel",
+    "raison": "Catégories communes : Soins du visage et du corps, maquillage (4 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (37 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, NL.",
+    "source": "https://world.openbeautyfacts.org/brand/henkel",
+    "categories": [
+     "soins_visage_corps",
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "NL"
+    ],
+    "score": 3.342
+   },
+   "opportunite": {
+    "entreprise": "Henkel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Henkel devra probablement reformuler ses produits d’hygiène et de soins afin de réduire les allergènes au‑delà des seuils, ce qui pourrait modifier les profils olfactifs de certaines gammes.",
+    "fenetre_action": "avant le 31 juillet 2026",
+    "question_client": "Comment prévoyez‑vous d’ajuster vos formules pour être en conformité avec le nouveau seuil d’allergènes dès juillet 2026 ?",
+    "faits_utilises": [
+     0,
+     1,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment prévoyez‑vous d’ajuster vos formules pour être en conformité avec le nouveau seuil d’allergènes dès juillet 2026 ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Registrar Corp (blog) — Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+     "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Henkel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/henkel"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "8b9e200d2ba84fb2--l-oreal",
+   "signal": {
+    "titre": "Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+    "media": "Registrar Corp (blog)",
+    "date": "2026-07-13T00:00:00",
+    "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.6835,
+   "ce_que_ca_implique": "Les clients cosmétiques devront étiqueter 82 allergènes dès juillet 2026, ce qui imposera des reformulations et pourra altérer les profils olfactifs, avec un retrait des stocks non conformes d'ici 2028.",
+   "faits": [
+    {
+     "enonce": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "citation": "Le 31 juillet 2026 , l’Union européenne commence à appliquer le Règlement (UE) 2023/1545, qui étend l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Tout nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter chaque allergène au‑delà du seuil ou subir une détention douanière.",
+     "citation": "Chaque nouveau produit cosmétique mis sur le marché européen après cette date doit étiqueter individuellement chaque allergène déclaré au-dessus du seuil ou faire face à une détention douanière",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "citation": "La date limite du 31 juillet 2028 est la date limite de retrait du marché des stocks existants non conformes .",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "L’amendement de 2023 ajoute 56 nouveaux allergènes de parfum, portant la liste à environ 82 substances.",
+     "citation": "L’amendement de 2023 ajoute 56 allergènes de parfum nouvellement identifiés , portant la liste pratique des étiquettes à environ 82 substances",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les seuils d’étiquetage restent inchangés par rapport à 2003 et sont évalués par allergène individuel, pas par parfum.",
+     "citation": "Les seuils d’étiquetage sont inchangés par rapport au régime de 2003 et sont évalués par allergène individuel , non par parfum et non par produit.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "enonce": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles ou issus d’impuretés ou d’oxydation.",
+     "citation": "Les allergènes doivent être déclarés même lorsqu’ils sont naturellement présents dans les huiles essentielles, les traces d’impuretés des matières premières ou les sous‑produits d’oxydation des préhaptènes/prohaptènes.",
+     "source_url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le 31 juillet 2026, l’UE appliquera le règlement qui porte l’étiquetage obligatoire des allergènes de parfum de 26 à 82 substances.",
+     "consequence": "Obligation d’étiqueter chaque allergène dans les nouveaux cosmétiques, entraînant reformulation ou substitution pour réduire les allergènes dépassant le seuil.",
+     "impact_sensoriel": "Modification possible du profil olfactif si des composés allergènes sont diminués ou remplacés par d’autres notes."
+    },
+    {
+     "fait": "Les stocks existants non conformes doivent être retirés du marché au plus tard le 31 juillet 2028.",
+     "consequence": "Pression pour écouler ou reformuler les stocks avant la date, augmentant les coûts logistiques et les dépenses de R&D.",
+     "impact_sensoriel": "Retrait de produits peut réduire la disponibilité de certaines fragrances, poussant à développer de nouvelles compositions olfactives."
+    }
+   ],
+   "entreprise": {
+    "nom": "L'Oréal",
+    "raison": "Catégories communes : Soins du visage et du corps, maquillage (16 produits sur 100 échantillonnés), Hygiène, gels douche, shampoings, déodorants, dentifrices (19 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR, NL.",
+    "source": "https://world.openbeautyfacts.org/brand/l-oreal",
+    "categories": [
+     "soins_visage_corps",
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR",
+     "NL"
+    ],
+    "score": 3.292
+   },
+   "opportunite": {
+    "entreprise": "L'Oréal",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "L'Oréal pourrait devoir reformuler ses produits cosmétiques afin de limiter les 56 nouveaux allergènes, ce qui pourrait entraîner des changements dans les profils olfactifs de certaines fragrances.",
+    "fenetre_action": "avant le 31 juillet 2026",
+    "question_client": "Quelles mesures prenez‑vous pour adapter vos formules aux exigences d’étiquetage de 82 allergènes à partir de juillet 2026 ?",
+    "faits_utilises": [
+     0,
+     1,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quelles mesures prenez‑vous pour adapter vos formules aux exigences d’étiquetage de 82 allergènes à partir de juillet 2026 ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "Registrar Corp (blog) — Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juillet 2026 | Registrar Corp",
+     "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence L'Oréal (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/l-oreal"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

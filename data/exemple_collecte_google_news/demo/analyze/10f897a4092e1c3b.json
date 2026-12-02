@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "10f897a4092e1c3b",
+  "titre": "Grève à l'usine LU en Loire-Atlantique : \"voir ce qu'on est payé par rapport à ce qu'on fait, c'est indécent\"",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWDNiRjY3d01tTnl4WmJuNllVMTh3NE9BeG5UYmZFOGFVOHZWYjdiUUNFdFZjQjZDLWl5NnZHRlpVUE9HWVpsMFYwc0VLc2tuWUJWYnRFamJYYzc3YjVQbnVlT1pRYnRtTUhvNUMwM2FPdkhGR2tkdzFHMDRjTDYxZk9NODhJckdRbVUzMGU1NFduc2F3OHhCeGZkcXpOZ2xaU1hyYzFrWXpPZkk4TmhoalVJd3RfVTh2MzVzZmd1dkY3TXZySmg5ck9ISk02REJURWZ0LVlsZnJSX2o5aTlBNmN2N0RLdm5EM1ZWZDN6VDc1emp2TXRFdUFxcHo?oc=5",
+  "media": "ici.fr",
+  "date": "2026-12-01T18:23:03Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.3855,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3372,
+   "matieres_premieres_aromatiques": 0.3652,
+   "tendances_gout_odorat": 0.354,
+   "mouvements_entreprises_ff": 0.3855,
+   "hors_perimetre": 0.3689
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "54a08e2661f3f26a",
+  "titre": "Amazon brade le prix de la machine à café Krups numéro 1 des ventes avant la rupture",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeE5HTlFqaTRLRG5wMnB5bzZhSWptZWQ0a3pzLXZDRzRyZVJBOUU4bHp4bDhXVmJOVUR0MmJhX3ZYamhUemNjcExOUV80WkxTSkxUakhFZjYtbzZsVDlHMUtJYV9kT29GUXRnUVBiTXI4RDYxY3NMdzBrNkY3WE9WbFlCQW9LTDdrekh3djBaLUlkX2dkWVh1ZjJtcjR6c0dnNWM2SWJjbFc3SW1PTE5CMkZMLVY3alAxQks0YzlfMTFjSlZIVm80bGxyUllTQQ?oc=5",
+  "media": "ladepeche.fr",
+  "date": "2026-11-26T06:29:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5208,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3344,
+   "matieres_premieres_aromatiques": 0.5208,
+   "tendances_gout_odorat": 0.3471,
+   "mouvements_entreprises_ff": 0.4161,
+   "hors_perimetre": 0.4079
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

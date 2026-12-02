@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f0e2d14790b61b25",
+  "titre": "Marché mondial des émulsifiants huile-dans-eau : taille, tendances et prévisions jusqu’en 2035",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNmJvaHY4Z2NoYXY3ZklVYVpvYjlYOV8zSHNPd3NKckRsNjJReVdUS2xCMGR3S09xSE1JN0txV2N5cUxjZ0hRWmNFVEVJV0RlQ2V1WTRfSE90RlFrZ2liOUd1YXZ3OUhuV1FHTjJVQXY5Szl6NTNidFd0bzZkb3piYnhyeGMxbGpvTUVXMUFsMzY0VHJSbTJYYkZ2WEhOc1hxMmh5VXJDMjEwMW9rNUtsU0VsdUJ3bXNJcEc0OHdHZFlmQml5QUZKYlZINnVWVFBIYkhJdVlOWEVIYWoz?oc=5",
+  "media": "indexbox.io",
+  "date": "2026-11-29T00:11:05Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.3962,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3384,
+   "matieres_premieres_aromatiques": 0.3962,
+   "tendances_gout_odorat": 0.3623,
+   "mouvements_entreprises_ff": 0.3377,
+   "hors_perimetre": 0.3518
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

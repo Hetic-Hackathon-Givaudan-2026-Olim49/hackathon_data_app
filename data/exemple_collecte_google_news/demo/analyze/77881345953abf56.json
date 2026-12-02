@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "77881345953abf56",
+  "titre": "Information de Danone sur ses activités en Russie",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3V1UlNZd2lkc0gyMTdGWmRZYlRMX3lvNWF5S0xkQXVxX3pjdXoyaWtoQ0xiYWhwdWowTkdpeGJKMWhFdl9vRmdkQll0dFNibUEzLVU2SlRpV2ktQjdtTmNkT3V6WkxHc0RESTkyS3pISHBQak5qZ0RsTzNvdWhCdW1mOU5XeVZEUG1CQ1VlWHM1SEE1WGxTQ2xFX0pqUmtiZlRyUzN2bjJRdm5FVkJUeQ?oc=5",
+  "media": "danone.com",
+  "date": "2026-11-27T08:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4626,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4008,
+   "matieres_premieres_aromatiques": 0.3685,
+   "tendances_gout_odorat": 0.366,
+   "mouvements_entreprises_ff": 0.4626,
+   "hors_perimetre": 0.4062
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

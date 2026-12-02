@@ -1,0 +1,464 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "43b0ef7966c78eef",
+  "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5",
+  "media": "presseagence.fr",
+  "date": "2026-11-28T16:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5767,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5767,
+   "matieres_premieres_aromatiques": 0.5152,
+   "tendances_gout_odorat": 0.5312,
+   "mouvements_entreprises_ff": 0.4883,
+   "hors_perimetre": 0.3796
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+    "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   }
+  ],
+  "hypotheses": {
+   "resume": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "categories_produits": [
+    "entretien_maison",
+    "hygiene_capillaire",
+    "parfumerie_fine"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "ingredients_notes": [
+    "arômes"
+   ],
+   "confiance": "moyen"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Coty",
+   "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 48 échantillonnés), Parfumerie fine (6 produits sur 48 échantillonnés) ; commercialisée en ES.",
+   "source": "https://world.openbeautyfacts.org/brand/coty",
+   "categories": [
+    "hygiene_capillaire",
+    "parfumerie_fine"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "score": 3.132
+  },
+  {
+   "nom": "Natura &Co",
+   "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (7 produits sur 100 échantillonnés), Parfumerie fine (3 produits sur 100 échantillonnés) ; commercialisée en ES.",
+   "source": "https://world.openbeautyfacts.org/brand/natura",
+   "categories": [
+    "hygiene_capillaire",
+    "parfumerie_fine"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "score": 3.083
+  },
+  {
+   "nom": "Henkel",
+   "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (37 produits sur 100 échantillonnés) ; commercialisée en ES.",
+   "source": "https://world.openbeautyfacts.org/brand/henkel",
+   "categories": [
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "score": 2.308
+  },
+  {
+   "nom": "Colgate-Palmolive",
+   "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (29 produits sur 100 échantillonnés) ; commercialisée en ES.",
+   "source": "https://world.openbeautyfacts.org/brand/colgate",
+   "categories": [
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "score": 2.242
+  },
+  {
+   "nom": "L'Oréal",
+   "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (19 produits sur 100 échantillonnés) ; commercialisée en ES.",
+   "source": "https://world.openbeautyfacts.org/brand/l-oreal",
+   "categories": [
+    "hygiene_capillaire"
+   ],
+   "pays": [
+    "ES"
+   ],
+   "score": 2.158
+  }
+ ],
+ "fiches": [
+  {
+   "id": "43b0ef7966c78eef--coty",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Coty",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (3 produits sur 48 échantillonnés), Parfumerie fine (6 produits sur 48 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/coty",
+    "categories": [
+     "hygiene_capillaire",
+     "parfumerie_fine"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 3.132
+   },
+   "opportunite": {
+    "entreprise": "Coty",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Coty pourrait devoir reformuler certains de ses produits hygiène ou parfumerie fine en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Coty (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/coty"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--natura-co",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Natura &Co",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (7 produits sur 100 échantillonnés), Parfumerie fine (3 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/natura",
+    "categories": [
+     "hygiene_capillaire",
+     "parfumerie_fine"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 3.083
+   },
+   "opportunite": {
+    "entreprise": "Natura &Co",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Natura &Co pourrait être amenée à modifier la formulation de certains produits hygiène ou parfumerie fine en Espagne en cas d'interdiction des arômes.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Natura &Co (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/natura"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--henkel",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Henkel",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (37 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/henkel",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.308
+   },
+   "opportunite": {
+    "entreprise": "Henkel",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Henkel pourrait devoir ajuster la formulation de certains produits hygiène en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Henkel (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/henkel"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--colgate-palmolive",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "Colgate-Palmolive",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (29 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/colgate",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.242
+   },
+   "opportunite": {
+    "entreprise": "Colgate-Palmolive",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "Colgate-Palmolive pourrait être amenée à reformuler certains produits hygiène en Espagne en cas d'interdiction des arômes.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme sont à risque en cas de restriction sur les arômes ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Colgate-Palmolive (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/colgate"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "43b0ef7966c78eef--l-oreal",
+   "signal": {
+    "titre": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+    "media": "presseagence.fr",
+    "date": "2026-11-28T16:00:00Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5767,
+   "ce_que_ca_implique": "Les fabricants de e-liquides en Espagne doivent anticiper une réglementation plus stricte sur les arômes.",
+   "faits": [
+    {
+     "enonce": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "citation": "Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "L'industrie du vapotage en Espagne alerte sur une possible interdiction des arômes.",
+     "consequence": "Risque de restriction sur l'utilisation de certains arômes dans les e-liquides.",
+     "impact_sensoriel": "Modification nécessaire du profil aromatique pour respecter les nouvelles règles."
+    }
+   ],
+   "entreprise": {
+    "nom": "L'Oréal",
+    "raison": "Catégories communes : Hygiène, gels douche, shampoings, déodorants, dentifrices (19 produits sur 100 échantillonnés) ; commercialisée en ES.",
+    "source": "https://world.openbeautyfacts.org/brand/l-oreal",
+    "categories": [
+     "hygiene_capillaire"
+    ],
+    "pays": [
+     "ES"
+    ],
+    "score": 2.158
+   },
+   "opportunite": {
+    "entreprise": "L'Oréal",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Fragrance & Beauty",
+    "hypothese": "L'Oréal pourrait devoir ajuster la formulation de certains produits hygiène en Espagne si les arômes sont interdits.",
+    "fenetre_action": "inconnu",
+    "question_client": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+    "faits_utilises": [
+     0
+    ],
+    "confiance": "moyen"
+   },
+   "question_a_poser": "Quels produits de votre gamme utilisent des arômes et comment évaluez-vous leur conformité future ?",
+   "confiance": "moyen",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "presseagence.fr — Espagne : l'industrie du vapotage alerte sur l'interdiction des arômes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2xxcGc2RWZNcTFJeDlUcm8zc3A3VHMzVG1jTGhWTHR1aTdmaWprdmVqZXFVSjVqMlFiWGhQcXN6U1g3WW54X1BvUW9wRFlobkdnb0FaOFpwSEJtQUtFcm9WeU5ReExMczBYSUtuZF9iN2J2dHo3dFpGN21wRmswRC1QY212cTRTY0ItZzhqQll6YjY2elNJVGpOa0pmSTc3bUJqZzhNQm1VT1h2UG44RkF4V1p3eVdlQ2xlVTNtNUtQS0JiZ3YxdDg3UlI?oc=5"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence L'Oréal (Open Food/Beauty Facts)",
+     "url": "https://world.openbeautyfacts.org/brand/l-oreal"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "titre",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "ollama:qwen3:8b": 3
+  },
+  "bascules_llm": []
+ }
+}

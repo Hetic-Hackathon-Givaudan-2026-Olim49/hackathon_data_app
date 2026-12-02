@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "12e11fa90b3c2d5d",
+  "titre": "Danone a finalisé le rachat à 100% de sa filiale de produits laitiers frais en Australie",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM1UwaDdyLUZjRGVfV19kemtfdS1iSHZtaEd6SUNoeVVva0hRUXVwSzQ0aG9PNHlOLXUyaURibFJOZVpWcURDVmhYUXN3YUZpSGo2YTBUREhQWldwZ3RTdG84aUdEVF96WmpkWTFibGJDU2p3cl9OMXZvYWw5TTd3NmE3RTNUMHJ1R1pxUHZMUHRVQkpIUms0MV95dHNiRi15MF9xM3lDZjBVemktZ21RdndBTTFOZWNhUjVoSg?oc=5",
+  "media": "abcbourse.com",
+  "date": "2026-11-30T17:41:49Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4762,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.396,
+   "matieres_premieres_aromatiques": 0.4193,
+   "tendances_gout_odorat": 0.4069,
+   "mouvements_entreprises_ff": 0.4762,
+   "hors_perimetre": 0.3311
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

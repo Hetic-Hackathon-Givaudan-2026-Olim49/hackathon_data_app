@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "11214928bbc9d43f",
+  "titre": "Prix Nymphéas 2026 : Cyclevia, Café Joyeux, Coopérative U et la Fondation pour le Logement des Défavorisés décrochent l’or",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjJZaFJUek1Xb2Z3SUZaUVNDTzdvNXJVcXh5bm1oMUpiNUtXUGk2Y0pzdG5IMVV5TWJVRXpuaVFoZkF1UWRiN1drNDN3dXhOR0RERDBINS1ibEVhdjBPTEtJWWVwMWVoTU5nSFRpNUpyZXlYaHhVTnUtZGhrT2ZUNXJvXzhnamR2Z2lwTGNJUGFkRGlZeGFvT2RHejhSZkpTVXB6OWxnNTVrQmJmTFZTTUdLUnl3QnBFQVBHdmdod25PR1Z2NHBlZXJPSXVMd2dQRFM0?oc=5",
+  "media": "influencia.net",
+  "date": "2026-11-27T04:46:55Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.3709,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3451,
+   "matieres_premieres_aromatiques": 0.3709,
+   "tendances_gout_odorat": 0.3262,
+   "mouvements_entreprises_ff": 0.3483,
+   "hors_perimetre": 0.3782
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

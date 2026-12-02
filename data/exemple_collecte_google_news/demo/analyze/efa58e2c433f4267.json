@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "efa58e2c433f4267",
+  "titre": "Espagne : l’interdiction des arômes adoptée, mais ses bases juridiques sont fragiles",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00SjF4YnBVU3dWOGtibXp4WmltbUNtYzdkdHdSSHV6NXItaTQzRlFISjhCZXhRWXR4MDJuSDBRMF9LcGhEVGlFY0VNbnJwSHh0UV9MRHMzc2tFSC1PbHZNdl9SeG5BWHZpRVYyOTZlaWMyd2tj0gF6QVVfeXFMTmVJNVR0NmtUd1dqS1V0SkFkUjM2TFF5b3luVU51RTZDNkdfQjdIME40ck9pSi1neUFPeC1FNm9JR1lNZDlRTVozbGxWbC1Ba2RGVm5TbFZvNDc0ZFNhR1ZuaWlNclpZdlQwTk1zRUNSQk5xSnFUeVhYSlE?oc=5",
+  "media": "fr.vapingpost.com",
+  "date": "2026-11-26T13:42:40Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5109,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4953,
+   "matieres_premieres_aromatiques": 0.5109,
+   "tendances_gout_odorat": 0.4249,
+   "mouvements_entreprises_ff": 0.4174,
+   "hors_perimetre": 0.2775
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "49922ef7bad43f03",
+  "titre": "Pêches calédoniennes : un fruit rare, très prisé des consommateurs",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV04wOXV5QnNoREJnWmpmYjdjVDlxOXcxYUI4a3Y0azc3OWU1WFZraUEzUm1XWHpqM3FxaHRaZk9YWDhtTHBrV0ViSmdkcHdKTThPMDh0QjFyaG1od2lqZFN5NjRYUWtaR1FFTzcyWWp5U1Jibk9LWDF5LUNxTzNwTU0wMy1BU2thLW9rQjJPUmp0U1JCdnZ3SmdVZWd1bURpN1lRTkYybmEyY1ViSEVVZnk1LXBZNGNhWWVKaEt4QlI?oc=5",
+  "media": "la1ere.franceinfo.fr",
+  "date": "2026-11-27T23:29:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4871,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3265,
+   "matieres_premieres_aromatiques": 0.4376,
+   "tendances_gout_odorat": 0.4871,
+   "mouvements_entreprises_ff": 0.3993,
+   "hors_perimetre": 0.3531
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "842ccbcbbcb8e8e7",
+  "titre": "Robertet se diffuse en Inde | CFNEWS",
+  "url": "https://www.cfnews.net/L-actualite/International/Operations/M-A/Robertet-se-diffuse-en-Inde-464356",
+  "media": "CFNews",
+  "date": "2026-07-10T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.3987,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.2912,
+   "matieres_premieres_aromatiques": 0.3987,
+   "tendances_gout_odorat": 0.3309,
+   "mouvements_entreprises_ff": 0.3145,
+   "hors_perimetre": 0.2877
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

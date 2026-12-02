@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "fa7ae6b2cddf84bd",
+  "titre": "Nestlé Waters : 95 départs volontaires annoncés dans les Vosges",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSTFVUERjQ1puR3BjZUtva1hPMFEzSnNWODdib0plSzNvQm9MLUZ6anN3clVKT1paUmJXUDJ1Y2dCNllkc0dkc1ZIT180N0pTSmJGWFRCMDNrenBfeDdNUy1pQ3BPdnpELUVsWGVTMjQ2ZGliNzIwSXM0MUwtTTdyUkF2UDcwN3UxMmVMaGhEQ1l2V2tnVWJoQVVGUWlqQklmVHR0Zk5EeVlUZjlzcTdWTXA0WU83d3JrcnFURGdn?oc=5",
+  "media": "ici.fr",
+  "date": "2026-11-26T17:52:59Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.428,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.349,
+   "matieres_premieres_aromatiques": 0.3568,
+   "tendances_gout_odorat": 0.4224,
+   "mouvements_entreprises_ff": 0.428,
+   "hors_perimetre": 0.3495
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

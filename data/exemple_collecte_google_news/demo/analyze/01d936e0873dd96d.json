@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "01d936e0873dd96d",
+  "titre": "À Madagascar, le pari de la vanille éthique : « Pourquoi je devrais la vendre à un prix fixé par des étrangers ? »",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUDRQLTQ3SnNVTm92ZjF5cWUzbGY2TGFCZUM4QnlTLUpXZExWT1ZrQ00xVlg0TmpkeWtHRVpQN0pJREtOUW1INnQ1bER4cUtqSDk0U3hSbDIyeG8xczVrSVFiSXhMVWxuRXlPS0VyN3dnMEpJUFV2ZGVfTy04elpwMll5bzluRGF5Ujh5ekFPVmtPamgwaWVPaDA1YnByZk9IUGw5dTJCa2h0SlZ4SjU1NGxFUmlKLXpkeTlKY0dZVW1nckUyelNvbnBGOFYzN2o1anYtWFA5Y0VHWWpkSFlaOWVwbm15WmFX?oc=5",
+  "media": "la-croix.com",
+  "date": "2026-11-30T14:15:09Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5123,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3618,
+   "matieres_premieres_aromatiques": 0.5123,
+   "tendances_gout_odorat": 0.4599,
+   "mouvements_entreprises_ff": 0.4087,
+   "hors_perimetre": 0.3653
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

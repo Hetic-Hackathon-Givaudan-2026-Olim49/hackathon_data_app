@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "436aeec66a610751",
+  "titre": "« Cartel des parfums » : l’UE inflige près d’un demi-milliard d’euros d’amendes à trois industriels du secteur",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT0lXTWFleVl0VUtqY3YyUE91QlpUejFPbnNxa2FUNzRUSWZHU2RBMkxTZTEybEFuWDVLaDkyQ3FTNHZVRk83VU5IOGIxcmNrT2RJQy0wN1FVY2NBdDJsLWFLU2dxLWNPX0FseUdQc0VTVmc5cUM4bHFFMTA2SVZfcW5Qb285Q1Zlem1kdjVGYk1zSzhnUkYwLTE0SktUTUp5Y013bC1JU09qVUFBS0M4dFdSTE9DZVZvZ0xfdjVfMXFGb0VyazYyNmFadUZEZkVlQ0RTZm1CeXhtejBPeWhmWEp1N0lzbFQ5OUFMSW9xT3J5TkkxNlFVeFRDOG9JUlh1VWxR?oc=5",
+  "media": "lemonde.fr",
+  "date": "2026-11-25T15:26:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5595,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5595,
+   "matieres_premieres_aromatiques": 0.5122,
+   "tendances_gout_odorat": 0.5181,
+   "mouvements_entreprises_ff": 0.5455,
+   "hors_perimetre": 0.3809
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "31c9c935c7943fb3",
+  "titre": "Yvelines : ce chocolatier de Jouars-Pontchartrain récompensé pour son cacao transporté à la voile",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkgwc1Z3MTNuOTV0OWFET1hUWThqTldHVkVPTFJ3bUMtam4yamxUWmZfRDlHTkh3NUNfa21vclpETVlHMUVydjB2c29kYlpPY3gzTHRBdHB2UEs0WG1QOVVXcEsyVEI1VmJ5SF9QczZGeTJKOVQxbDh4RC04ejh3ZzRHNGdyeWQ4S1pkb2dPMFNaVXo3cXMwenl2U1FUZ0JPNE54NVd5Z3gtaXRKdTNZN1owZw?oc=5",
+  "media": "tv78.com",
+  "date": "2026-11-26T12:17:38Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4535,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3319,
+   "matieres_premieres_aromatiques": 0.4535,
+   "tendances_gout_odorat": 0.3592,
+   "mouvements_entreprises_ff": 0.3467,
+   "hors_perimetre": 0.3559
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -87,6 +87,20 @@ def url_ok(client: httpx.Client, url: str, cache: dict) -> bool:
     return cache[url]
 
 
+# Règles de l'étape 5 (veille/rules5.py), reconnues au libellé du rejet. La fenêtre d'action ne
+# rejette pas : elle est corrigée en « inconnu », comptée à part.
+RULES5 = {"gout_odeur_formulation": "hors goût", "sens_variation": "sens de variation",
+          "nombre_absent_des_faits": "prémisse absente", "fenetre_corrigee": "fenêtre d'action"}
+NOT_A_HYPOTHESIS = "aucune hypothèse valide"  # bilan par entreprise, pas un rejet d'hypothèse
+
+
+def rule_of(reject: str) -> str | None:
+    """Règle de l'étape 5 à l'origine d'un rejet (autres_etape5 si autre contrôle), None hors étape 5."""
+    if not reject.startswith("5 :") or NOT_A_HYPOTHESIS in reject:
+        return None
+    return next((rule for rule, label in RULES5.items() if label in reject), "autres_etape5")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Évaluation du pipeline sur le jeu de référence.")
     parser.add_argument("--api", default="http://localhost:8001")
@@ -106,6 +120,11 @@ def main() -> None:
     json_valid = json_invalid = 0
     expected_total = expected_found = 0
     errors, rows, url_cache = [], [], {}
+    providers: dict[str, int] = {}  # appels LLM par fournisseur : un run mélangé se voit
+    switches = 0
+    kept_hypotheses = 0
+    by_rule = {rule: 0 for rule in [*RULES5, "autres_etape5"]}
+    rule_examples: list[dict] = []
 
     for n, entry in enumerate(entries, 1):
         truth = entry["pertinente"].strip().lower() == "oui"
@@ -131,6 +150,16 @@ def main() -> None:
         diag = resp.get("diagnostic", {})
         json_valid += diag.get("json_valides", 0)
         json_invalid += diag.get("json_invalides", 0)
+        used = diag.get("llm_fournisseurs") or {}
+        for name, count in used.items():
+            providers[name] = providers.get(name, 0) + count
+        switches += len(diag.get("bascules_llm") or [])
+        kept_hypotheses += len(resp.get("fiches", []))
+        for reject in diag.get("rejets_validation") or []:
+            rule = rule_of(reject)
+            if rule:
+                by_rule[rule] += 1
+                rule_examples.append({"id_actualite": entry["id"], "regle": rule, "rejet": reject})
 
         returned = {c["nom"]: c for c in resp.get("entreprises", [])}
         for company in returned.values():
@@ -152,6 +181,7 @@ def main() -> None:
                 "division_givaudan": opp["division_givaudan"], "hypothese": opp["hypothese"],
                 "fenetre_action": opp["fenetre_action"], "question_client": opp["question_client"],
                 "confiance": opp["confiance"],
+                "fournisseurs_llm": ", ".join(sorted(used)) or "aucun",
                 "faits": " | ".join(f["enonce"] for f in fiche["faits"]),
                 "sources": " | ".join(s["url"] for s in fiche["sources"]),
                 "opportunite_attendue (annotation)": entry.get("opportunite_attendue", ""),
@@ -175,6 +205,8 @@ def main() -> None:
             "attendues_retrouvees_pct": pct(expected_found, expected_total),
         },
         "json": {"valides": json_valid, "invalides": json_invalid, "valides_pct": pct(json_valid, json_valid + json_invalid)},
+        "llm": {"appels_par_fournisseur": providers, "bascules": switches},
+        "etape5": step5_summary(kept_hypotheses, by_rule, rule_examples),
         "hypotheses_exportees": len(rows),
         "erreurs": errors,
     }
@@ -192,7 +224,23 @@ def main() -> None:
     print(f"Entreprises justifiées   : {e['justifiees_pct']} %  ({companies_justified}/{companies_total})")
     print(f"JSON valides             : {j['valides_pct']} %  ({json_valid}/{json_valid + json_invalid})")
     print(f"Entreprises attendues    : {e['attendues_retrouvees_pct']} % retrouvées")
+    print(f"Appels LLM               : {providers or 'aucun'} ; bascules : {switches}")
+    s5 = metrics["etape5"]
+    print(f"Étape 5                  : {s5['hypotheses_proposees']} hypothèses proposées, {s5['conservees']} conservées")
+    for rule, d in s5["par_regle"].items():
+        print(f"   {rule:<25}: {d['nombre']} ({d['pct_des_proposees']} %)")
     print(f"→ {RESULTS_OUT}\n→ {CSV_OUT} ({len(rows)} hypothèses à noter : plausible / non plausible)")
+
+
+def step5_summary(kept: int, by_rule: dict[str, int], examples: list[dict]) -> dict:
+    """Part des hypothèses proposées par le LLM que chaque règle rejette (ou corrige, pour la fenêtre)."""
+    rejected = sum(n for rule, n in by_rule.items() if rule != "fenetre_corrigee")
+    proposed = kept + rejected
+    return {
+        "hypotheses_proposees": proposed, "conservees": kept, "rejetees": rejected,
+        "par_regle": {rule: {"nombre": n, "pct_des_proposees": pct(n, proposed)} for rule, n in by_rule.items()},
+        "rejets": examples,
+    }
 
 
 if __name__ == "__main__":

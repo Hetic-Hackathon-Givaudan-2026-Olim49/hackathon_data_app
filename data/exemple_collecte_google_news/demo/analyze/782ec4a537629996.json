@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "782ec4a537629996",
+  "titre": "« L'Oréal n'est pas intéressé par le rachat intégral de Galderma », déclare son directeur financier",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNd2hlUEVqMFltdDJ0NjBHb0xtVnJYeDBGXzhkV0RFeURCVTBYRjF6YUE4N0l6QnNNb0szRk55LWVES2swS1VYRk9oRC1Hc3VNaWU5dHpGSTJfR3kwYVJpU0RlMEZ5MVd5SU4xVVF0aEtBTng1YUZscE5Xdjkyem9BdXh5Z01WLXFKNDVpTkdFaGNoSFRTcjM5eDBuV1dJcmVRbUFmcVcwdVhjQnhrTVhhTHF1RXZNTjVJZm9uSzd3b1Q4dUNGc2FqN0NzTFhuSFhUeXNVVlB4ZzlSMHF6ckc2dWNfbTBVeU5RNHkwS0lXSUt1MVdvb1pJM3FNWkFlUElTQzlrV1hKUdIBhwJBVV95cUxNd2hlUEVqMFltdDJ0NjBHb0xtVnJYeDBGXzhkV0RFeURCVTBYRjF6YUE4N0l6QnNNb0szRk55LWVES2swS1VYRk9oRC1Hc3VNaWU5dHpGSTJfR3kwYVJpU0RlMEZ5MVd5SU4xVVF0aEtBTng1YUZscE5Xdjkyem9BdXh5Z01WLXFKNDVpTkdFaGNoSFRTcjM5eDBuV1dJcmVRbUFmcVcwdVhjQnhrTVhhTHF1RXZNTjVJZm9uSzd3b1Q4dUNGc2FqN0NzTFhuSFhUeXNVVlB4ZzlSMHF6ckc2dWNfbTBVeU5RNHkwS0lXSUt1MVdvb1pJM3FNWkFlUElTQzlrV1hKUQ?oc=5",
+  "media": "boursorama.com",
+  "date": "2026-12-01T15:34:52Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4249,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4031,
+   "matieres_premieres_aromatiques": 0.3943,
+   "tendances_gout_odorat": 0.3665,
+   "mouvements_entreprises_ff": 0.4249,
+   "hors_perimetre": 0.3571
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

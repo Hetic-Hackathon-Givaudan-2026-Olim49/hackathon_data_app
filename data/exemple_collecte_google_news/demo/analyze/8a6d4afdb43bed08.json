@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8a6d4afdb43bed08",
+  "titre": "Sécurité des produits : les bons réflexes pour acheter vos cadeaux avant les fêtes",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRFJVcEhXN0xNSlN5bng4U3E5R0NXRUEwVGd2WGZpZlFWcDFMSFJwbVRjN09OVkJpUlNNN284RTBRbnd6aTFvbTJyWk50dVBKSF9nUEtUOFVxbUFNQ20za29RMzBhNWFkdFg4QjVyMDlRM253ZTRWZzh4enpaWkp6TGtIRy1nYjgwM0hRWjRkeTdjZnVqOHJ4eDFqdkllbV9yUHNJWnBPZDEzSllKeW9PcVphQ00zQUJUWS1kOVhmdWJJZFRIMUpscEhYMmZWek0?oc=5",
+  "media": "economie.gouv.fr",
+  "date": "2026-11-30T17:18:59Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4724,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4348,
+   "matieres_premieres_aromatiques": 0.4142,
+   "tendances_gout_odorat": 0.4724,
+   "mouvements_entreprises_ff": 0.4549,
+   "hors_perimetre": 0.4184
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

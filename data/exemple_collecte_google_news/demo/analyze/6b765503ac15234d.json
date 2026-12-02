@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "6b765503ac15234d",
+  "titre": "Adieu De’Longhi et Krups : Ninja fracasse le prix de sa machine à café à grains qui offre un café digne d’un barista",
+  "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPbjBiZ1FSLTczNmRWYTRPN1ZBLTZwYm90R1o2Q0J0TlRnV1N4LTFqX1IzVk4wVUwzUmVhVlZoSktjeXNPWlNfS25nRS1jYUljdVU0WThCMG9ZbGhKMHBiVXp0MXQxelF4N280Yy1qNUJXanRySDBFdERUXzhERmwycTBRVmk2UDNyVUhrTGRYOHg3a2tMRUV4ZTVCOU0teTlxQ19MNHp1Rl9INE04cGxJUjhQaW4yanFxNTVSYXNFa1R6S3hUNGdUUWlGWFNWX0d2Q1JTN1ktek95MTk5TVl5QzdmcE1YeGZoWkRmNGRxT09MWHg5ZkJiUlZZMTZDbVRQOEpDMjVzREdHSTZfZzUtRVVXemVONWF3VE9QVDJJaEJBVS02VS1wUkxEbmN6X01Qck16azdiWl8?oc=5",
+  "media": "leparisien.fr",
+  "date": "2026-11-27T09:45:57Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4902,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3764,
+   "matieres_premieres_aromatiques": 0.4902,
+   "tendances_gout_odorat": 0.3968,
+   "mouvements_entreprises_ff": 0.4674,
+   "hors_perimetre": 0.4328
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

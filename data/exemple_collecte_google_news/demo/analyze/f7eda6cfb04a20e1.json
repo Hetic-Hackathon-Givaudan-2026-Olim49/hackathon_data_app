@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f7eda6cfb04a20e1",
+  "titre": "Cartel des parfums: Givaudan et Firmenich sanctionnés par l'Europe",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1Vrb2ZZR1Y4Q3ZzQjY4Q3Q0S2pHcWhyWl9ZRFFEdG12cDBHc0lobFRrdjcwdjFHOWlTcmo1NzBKdmN4RkxidUNLSzZBX1YxT1gyOGZRdVJzTlp1ZkZaRnVsWVcxejI3OFZnWm1pNDBQZHlUenBuYnlHR3RKUDQ2N2E5ZnFOUWd5WUp0Y09WVDVUZkRWc1VCd016c3JQU01BUWhQLTdXT0NvYVp4WGZKYU83UjZjVTJE?oc=5",
+  "media": "lemanbleu.ch",
+  "date": "2026-11-25T15:08:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5163,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5163,
+   "matieres_premieres_aromatiques": 0.4637,
+   "tendances_gout_odorat": 0.4854,
+   "mouvements_entreprises_ff": 0.4867,
+   "hors_perimetre": 0.3459
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

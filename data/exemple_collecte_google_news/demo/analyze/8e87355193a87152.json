@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "8e87355193a87152",
+  "titre": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
+  "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNUxncWgtalQ4VWVhbkp6X0I1ZVpVZEtyc1JfWWh5ZncxM09zYVF2Sl8tNld2TV94OXBpWVltcEtkZFhiQ1RZVUF1OU9NVXVMdEotLVVKRzdacTVaMDJYZVJUUENRYnlsbmw0OGZDUUh3NFRPVmw3eDZOZlgyWUVaTEgtdUFOekxYZ2VPelAyOGFjSFFQN2E0d090R3BQZXlmZ1ZOWEJDb25yMlplSmRJVXlVd0hHOWo5NmFJZzNDZ05RWXJKbVhaT2NTZVI1TkhYSENHWC16VHZIRUtQaDZfNFNLRWlWTXFZd2ppaUEzREdGZjN0REZTUG95NF9yY0V3cUY0ZU8tUjQxQWZzeWxVTENLWjA0VzhWZkl2aVVESm1BOHExXzQ5cXZCZ1A2eV9mZ29R?oc=5",
+  "media": "lemonde.fr",
+  "date": "2026-11-30T10:15:25Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5085,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3946,
+   "matieres_premieres_aromatiques": 0.415,
+   "tendances_gout_odorat": 0.5044,
+   "mouvements_entreprises_ff": 0.5085,
+   "hors_perimetre": 0.3553
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

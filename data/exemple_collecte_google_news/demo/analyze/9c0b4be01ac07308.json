@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9c0b4be01ac07308",
+  "titre": "Black Friday : la machine à café Ninja Barista Pro voit son prix voler en éclats ce lundi, et les amateurs d’expresso se bousculent",
+  "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPdzZSd1I3T3pJWDlBaldYbU92d2pFVnVLSDM4R3BBY2tiZ2VyaElCQlNHejBRZmtxSHAyUE9mMTROMkZBWkpqVTFnM2pRaUd3YzlIZHJFSkVMbmxaWC1TbTBkNk5sVl9kZUVuNFpyYUZSQ284enN3Z3VNcFpEbHJfR0h1SWwtejdMeDIwTW9RbVpzSW9hR3FlU01wWmgxV1FzakQ0U1hwY3FabFQ0UHpFem5feHNFVHVKMXQzZnVsM1JuRGlhZmZqSXgxc3RGMXdleGMwTHdnb2l1WDJVVmJxX3B3TFVGalJvZGxlWFh0eFUyYjhCVlI3dGk2eEZQVmtGQ1hxZG1nYzBtdWFObFhPcTZvVUNZNmFsbHUtMHRONXpIbGxtUDFWWVJBMDJLbVRPZm55SERxRGpPZw?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-29T18:14:02Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5764,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3239,
+   "matieres_premieres_aromatiques": 0.5764,
+   "tendances_gout_odorat": 0.4246,
+   "mouvements_entreprises_ff": 0.4151,
+   "hors_perimetre": 0.4378
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

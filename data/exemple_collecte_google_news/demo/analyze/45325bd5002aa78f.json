@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "45325bd5002aa78f",
+  "titre": "La cession de Colman's pourrait dissiper les inquiétudes concernant l'accord entre Unilever et McCormick dans",
+  "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxObGl6M3k3WXZBXzg2MDJnQU5lMTZnTENqQnZZdWpoM0xObWNKWmNVbzQ1dEtnNzAzSjBwcVFjN2NITzQyMl9Ud2NWVlZwSkM4RW9wenBOMUtMclVlZl9vRHN4Y0pfLUc3QmE2LTRGQlZaNmRtMXNxY1dGUTN5VWkzRFBsWXp5dVZXR3FBNWYwdC1oYUdDYXdjV0ZNbFRJX2tLN2drY2JKcktQWEtBZEY3WDRsVk13M0txT1lKM0VyTVJISklJWnk0ZmcxZkZ1clA3Q0ZvQ2M3UC0zZ0VzeTRJYjE5aHhkdERqSmxzRGtUWEsyOTdpekFPSGNFSHdtLUpkenlhTmlKUG81bTRsQlNxTF90eXQ1ZVUzYzg5VkdfdzZJVzBpdFRPMFdiRmw3akF1ejFWZ1JBa3Vfdm4yT2NhcjV2bEhJdFMxVmxBVnJlblBncUxad0VHYXdIMVJtOXAzalc1VXVn0gHrAkFVX3lxTE5XNklTem9aT3VDdk9ZTlo3TmNsLWZYNjVROFp0WDItRHVaU25ZTlpsOUo5bmFsNUh0Vmw4UkliTHdsbXN6TXBlZ1k2dkRncTB6ZzdvalZEeHFaNU9ZMEY3T2V5SWN3aGYyQTYtelc2eUlzVDJDN1AzOExiLU9fNEJRZUEtaHBhNFdJZUhiSnVoSG9NakQzUUt3akhvZ1FGMjBCNFAyLXlHWEZYVGxmRFdxYy1zVTk5SkNzTS1TUEVnWWt4dllycWpkMEhuT0JiamhELThNUkRSbmlLQ2xyZmVGWVUwdWNoWXlKQk9TZXZDUWZOa1gtUFlfSm1nUklxc2IwVWZVckRsRlpMY21fUldobHZUVUVRN3pqRk9wbS1feFd1VXROdjVYSm8yQVlCQldvclJsZ3I0eGJVSll6WmF1cmFibk4tcmpTS2FZWmdSUmRENTVpR3NJNWpTSV8zQzRHUWYzdXpETGVpcw?oc=5",
+  "media": "boursorama.com",
+  "date": "2026-11-25T09:36:45Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4642,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3904,
+   "matieres_premieres_aromatiques": 0.3917,
+   "tendances_gout_odorat": 0.413,
+   "mouvements_entreprises_ff": 0.4642,
+   "hors_perimetre": 0.3347
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

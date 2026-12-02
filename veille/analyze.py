@@ -22,6 +22,7 @@ import unicodedata
 from pydantic import BaseModel, Field
 
 from veille import llm, vocab
+from veille.prompting import DATA_RULE, as_data
 from veille.llm import LLMStats
 from veille.models import INCONNU, Actualite, Analyse, AnalyseImpact, Fait
 
@@ -50,7 +51,8 @@ Tâche : extraire les FAITS présents dans l'article fourni. Règles strictes :
 - 1 à 6 faits, les plus utiles pour comprendre l'impact sur des produits alimentaires,
   boissons, cosmétiques ou parfums.
 - Si l'article ne contient que son titre, extrais les faits du titre.
-Réponds uniquement en JSON."""
+Réponds uniquement en JSON.
+""" + DATA_RULE
 
 FEWSHOT_FAITS = [
     (
@@ -95,7 +97,8 @@ des clients (agroalimentaire, boissons, cosmétique, parfumerie, entretien). Rè
   de raisonnement, "spéculatif" sinon.
 - Si une information manque, écris "inconnu" ou laisse la liste vide. N'invente rien.
 - `resume` : une ou deux phrases en français : ce que ça implique pour les clients.
-Réponds uniquement en JSON, en français."""
+Réponds uniquement en JSON, en français.
+{DATA_RULE}"""
 
 
 FEWSHOT_IMPACT = [
@@ -138,6 +141,22 @@ FEWSHOT_IMPACT = [
 ]
 
 
+def _fewshot_impact_as_data(q: str) -> str:
+    titre_line, famille_line, faits = q.split("\n", 2)
+    return impact_prompt(titre_line.removeprefix("Titre : "), famille_line.removeprefix("Famille détectée : "),
+                         faits.removeprefix("Faits :\n"))
+
+
+def impact_prompt(titre: str, famille: str, faits: str) -> str:
+    """Famille = donnée interne (filtre) ; titre et faits viennent de l'article : encadrés comme données."""
+    return f"Famille détectée : {famille}\n" + as_data(f"Titre : {titre}\nFaits :\n{faits}")
+
+
+# Les exemples suivent le même format que les vraies requêtes (contenu d'article encadré comme donnée).
+FEWSHOT_FAITS = [(as_data(q), a) for q, a in FEWSHOT_FAITS]
+FEWSHOT_IMPACT = [(_fewshot_impact_as_data(q), a) for q, a in FEWSHOT_IMPACT]
+
+
 def _messages(system: str, fewshot: list[tuple[str, dict]], user: str) -> list[dict]:
     messages = [{"role": "system", "content": system}]
     for question, answer in fewshot:
@@ -172,7 +191,7 @@ MAILLON_MIN_OVERLAP = 0.5
 # Étape 3
 # ----------------------------------------------------------------------------------------
 def extract_facts(item: Actualite, text: str, stats: LLMStats, rejects: list[str]) -> list[Fait]:
-    user = f"Titre : {item.titre}\nTexte : {text}"
+    user = as_data(f"Titre : {item.titre}\nTexte : {text}")
     raw = llm.generate(FaitsLLM, _messages(SYSTEM_FAITS, FEWSHOT_FAITS, user), stats, label="3a-faits")
     source = f"{item.titre}\n{text}"
     facts = []
@@ -189,7 +208,7 @@ def infer_impact(item: Actualite, famille: str | None, facts: list[Fait], stats:
     if not facts:
         return AnalyseImpact(resume=INCONNU, confiance=INCONNU)
     listed = "\n".join(f"{i}. {f.enonce}" for i, f in enumerate(facts))
-    user = f"Titre : {item.titre}\nFamille détectée : {famille or INCONNU}\nFaits :\n{listed}"
+    user = impact_prompt(item.titre, famille or INCONNU, listed)
     enums = {"categories_produits": list(vocab.categories()), "pays": list(vocab.countries())}
     impact = llm.generate(AnalyseImpact, _messages(_system_impact(), FEWSHOT_IMPACT, user), stats,
                           enums=enums, label="3b-impact")

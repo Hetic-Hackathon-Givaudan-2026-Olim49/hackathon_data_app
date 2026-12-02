@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "bb2e12c463f922fb",
+  "titre": "Entre dentelle et transparence, Lily-Rose Depp remet la tendance lingerie au goût du jour",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmlpNjk0NzVUZXE0LWw4R3VQTENHTFFLWHUwaTV3eWZ1YS1fOC1sTTZaRWFNaTNwOGF5REV5N0Fia0VjSFMzNFJKZGFUSU1mRThxckpZb1ZramJmWHNtM2xpMG9iZm5EU3Vic0RzaUFkci1ZbW1XRmhVQnMwdkxvS0pRTUYzdjJaTlVRS08yVkptX3BNZ2EzYWVGOVkwMUVPMEpNZXN0cHplMVpaU0E2QV9Fb0s0cUNzSlFJNnE3LTk5UC12dWR4Mw?oc=5",
+  "media": "marieclaire.fr",
+  "date": "2026-12-01T16:06:46Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.521,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4121,
+   "matieres_premieres_aromatiques": 0.3416,
+   "tendances_gout_odorat": 0.4847,
+   "mouvements_entreprises_ff": 0.521,
+   "hors_perimetre": 0.4038
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

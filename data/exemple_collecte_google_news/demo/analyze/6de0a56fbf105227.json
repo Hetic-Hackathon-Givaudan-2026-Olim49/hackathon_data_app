@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "6de0a56fbf105227",
+  "titre": "Jugé à Caen après avoir dérobé près de 350 € de cosmétiques au Printemps",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTHdXZ0JOU0lwWnRPZkZJTlNsX0xzdVI0SFdia0NCczk0TnlTdEZZaXhHOUxqaHVZWVlKaHFlT1lsdC1fLU44d3ZObmd0dXVIaUhRYUlzdTVSZFJDS3pZd3Q1SkdqMlkwZ3MzOFlHUk53alZMZURhcHMwb0RuTkFNQmc5ZDJLUUtwdTZWbEtjeGZrQWIxWlBKMTBaSG92N0V0TjNsbVBHQmF4VXpOeHhrVWFWVU1VQWZCbjZMX2ZpcHJjTnFOWjU1Ry04WjVoWDRNU3VpSU1BTmlrRnRQX0g2SGJPSmtlRE1mY2w3MjRn?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-27T13:33:19Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.4637,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4587,
+   "matieres_premieres_aromatiques": 0.4093,
+   "tendances_gout_odorat": 0.418,
+   "mouvements_entreprises_ff": 0.4637,
+   "hors_perimetre": 0.3702
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

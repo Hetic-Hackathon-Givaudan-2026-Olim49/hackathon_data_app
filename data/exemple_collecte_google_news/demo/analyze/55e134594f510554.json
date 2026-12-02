@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "55e134594f510554",
+  "titre": "Danone ouvre le nouveau chapitre de sa stratégie Renew, projetant l'entreprise dans le futur de la santé et de la nutrition",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkxzY1RvVlhvNklWNWF5NGptSGktdVJrQ1lFRTVPVDB4eThGclRHN2tmREdseUJmQ0Rta1BXR2V2QktvRVh3WUw5V0d2M2NhLVNqVXh4RG51OWlxWlNRMWJnb2gxMWszS29iNlltMzNzWG5WTTI5dlRTQWwzWWdlTFJrRUhWWDVUOHAta2gycGVOMkF3azZSNHZ6c0M3VWxhQkZIX1FwampMY1lmUkJ6Yi03dG56bFhlcHRSY2t3OTNwTC1Ld1dpUjRKdm9STGpfdk50WmN0OVhORmtSUVFieVdCemhtR202UWZIZHFyTkFYclpYN1lVWnBfZ2xIclNSaG5OcTFJQUpFX2VqUXhNbjZDZGk?oc=5",
+  "media": "danone.com",
+  "date": "2026-11-27T08:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.5664,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5231,
+   "matieres_premieres_aromatiques": 0.3615,
+   "tendances_gout_odorat": 0.5256,
+   "mouvements_entreprises_ff": 0.5664,
+   "hors_perimetre": 0.4496
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

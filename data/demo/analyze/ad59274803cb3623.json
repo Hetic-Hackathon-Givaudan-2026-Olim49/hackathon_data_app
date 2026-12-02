@@ -1,0 +1,43 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "ad59274803cb3623",
+  "titre": "Robertet confirme ses ambitions annuelles après son premier semestre 2026",
+  "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-09-17-robertet-confirme-ses-ambitions-annuelles.html",
+  "media": "Option Finance (Zonebourse)",
+  "date": "2026-09-17T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.324,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.2807,
+   "matieres_premieres_aromatiques": 0.2922,
+   "tendances_gout_odorat": 0.3198,
+   "mouvements_entreprises_ff": 0.324,
+   "hors_perimetre": 0.2972
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [
+   "Titre relu impossible (page inaccessible) : titre saisi utilisé en repli."
+  ],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

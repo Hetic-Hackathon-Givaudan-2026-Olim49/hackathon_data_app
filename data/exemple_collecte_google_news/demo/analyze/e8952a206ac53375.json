@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "e8952a206ac53375",
+  "titre": "La Delonghi Magnifica S s’affiche à un prix qui pourrait bien vous faire craquer",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlFveGZRajNhWEYtZUNveUdQWFl4RllLTzlkaXJPMEZkMnc4bzBxaS10cW5pZEx0WkNQZHhoZGc1QzFVVy16djFESUZoaVhSMWpMR2ZpTTFiTXVvd0s2WG1UNzRiQ2lFOFg0MzYtcHFGUjdqQWZOMGtVUFJSUDZfSTljS0dieVYzOGRoTFIxcjdqRXhUZVNQMVBZdWZlSENzUGpZ?oc=5",
+  "media": "labomaison.com",
+  "date": "2026-11-30T09:12:45Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4289,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.275,
+   "matieres_premieres_aromatiques": 0.4289,
+   "tendances_gout_odorat": 0.3891,
+   "mouvements_entreprises_ff": 0.3703,
+   "hors_perimetre": 0.3965
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

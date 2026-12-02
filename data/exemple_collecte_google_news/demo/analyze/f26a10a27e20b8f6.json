@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "f26a10a27e20b8f6",
+  "titre": "À Noël, la châtaigne aura toujours le goût de terroir, mais pas forcément l'origine française",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSHNPMXdVQ3B2UGY1ckhaeWQyV19RRmJEU0lkRmVRLWdKcWRORzdLaklVQzZ4WmpDSDdrWVBoQTA4QllqNl9Pa3pJSE5ZOEhxbXFDN3JFSGZIUko3RWdKRHVKQlFEdGhaX29VcjhrT3Y4UFJkRDlxbGdBdy1MbTNiVXpDSjQxV0pwV18zX1VJd3F1b0Q2c3JlcUN1N082RHpwWWd0MWY2WndnaW9SS0laTWozSENxU1Bfc012NFZYakYwWklGXzlV?oc=5",
+  "media": "pleinchamp.com",
+  "date": "2026-11-27T09:46:30Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5101,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3632,
+   "matieres_premieres_aromatiques": 0.4071,
+   "tendances_gout_odorat": 0.5101,
+   "mouvements_entreprises_ff": 0.378,
+   "hors_perimetre": 0.3018
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

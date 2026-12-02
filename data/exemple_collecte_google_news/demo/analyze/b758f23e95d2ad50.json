@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "b758f23e95d2ad50",
+  "titre": "Le gouvernement durcit les normes de composition des sauces et accorde 6 mois de répit aux opérateurs",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1hUXzFZQmlYY2N0TXEwNy1Sd2U4QWc2bE9mNmVKc3RyRUM5S0tJbV85akp2TDlFZjNZdE5wajR2UEZTdVJRaWJSQkpzSUw5bFZjSmRHdzJGc1I4T0YtS3hibEVzYV9IZzROM0owems5b01JaGlvUmdBT3VqNE15UURXUkd1dTZMOHQtRFVQWTFqdnF0MXBXUXBtSXAzZnd1YmxCWkw5NDIyMURBY0JFYW5HdnRYX01Wek9PUExZMlBpbzRoeUpGUFBkeFpSNVo3UHNZ?oc=5",
+  "media": "fr.hespress.com",
+  "date": "2026-11-29T19:02:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4937,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4937,
+   "matieres_premieres_aromatiques": 0.4279,
+   "tendances_gout_odorat": 0.4899,
+   "mouvements_entreprises_ff": 0.4836,
+   "hors_perimetre": 0.3837
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

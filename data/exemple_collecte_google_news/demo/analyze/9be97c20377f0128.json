@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9be97c20377f0128",
+  "titre": "Des procédures d'exportation de cosmétiques à la réglementation des ingrédients : lancement de la plateforme « Cosview AI »",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTFktZXA4SlVRVlNTSUhJWE5mdV9xeF9tUi1meDZEZHltZy1ad0Q4QUlxT093TGxCN2Y4Q1E4R0RGbFNCaWE4blE0SVk2RnhYbkE5UTQxa3RBS2N0RzM0aQ?oc=5",
+  "media": "news.jkn.co.kr",
+  "date": "2026-12-01T08:25:17Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5225,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5225,
+   "matieres_premieres_aromatiques": 0.4379,
+   "tendances_gout_odorat": 0.4564,
+   "mouvements_entreprises_ff": 0.4811,
+   "hors_perimetre": 0.4535
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

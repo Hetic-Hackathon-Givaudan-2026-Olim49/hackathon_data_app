@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "bf76be3ba8f4ff09",
+  "titre": "Grève pour une hausse des salaires à l’usine LU : la production des biscuits est toujours ralentie",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZDRibllCRUNFbVNpcnZGdGJiNUIzYVZxR0dvcll4TkRSNWVFLW5WWXZ1SFFjWlVSbEdLa1VWSzBQVHJvMXB1SFZTRWdTNXhwRWswZk1hSG5xN0JkQVhZV1ZXUERoTU1jcElST0wwNWdxMWNWU1o1S1QwMENBd0J4X01yRV9Jdnpqa0RlMVN4V0VlNmlRbTJWZ2EwSk5BMVZkU0NONGdFUGROY2RzN3dzTjBfWDh0cURlaGpYNzhEQ3lMTmFvaUF2LVd3UUt1NVF1azNMVkRienRwaW8waEswQlNvVENZNnF1dEtBWHVKY3pVZWRrOWVOcG9fM0ZJZGZyYlVtS3pn?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-12-01T16:11:31Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.436,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3644,
+   "matieres_premieres_aromatiques": 0.4091,
+   "tendances_gout_odorat": 0.3806,
+   "mouvements_entreprises_ff": 0.436,
+   "hors_perimetre": 0.3763
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

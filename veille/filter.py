@@ -83,19 +83,30 @@ class FamilyFilter:
             out.append({k: round(v, 4) for k, v in scores.items()})
         return out
 
-    def apply(self, items: list[Actualite]) -> list[ResultatFiltre]:
+    def apply(self, items: list[Actualite], familles_ciblees: frozenset[str] | set[str] | None = None,
+              vectors: list[list[float]] | None = None) -> list[ResultatFiltre]:
+        """`familles_ciblees` : union des profils actifs (None = toutes). La famille retenue est la
+        meilleure PARMI les familles ciblées ; une actualité qu'aucune ne peut retenir est `visee=False`.
+        `vectors` : embeddings déjà calculés (évite un second appel)."""
         if not items:
             return []
-        vectors = self.embedder([self.text_of(i) for i in items])
+        vectors = vectors if vectors is not None else self.embedder([self.text_of(i) for i in items])
         results = []
         for item, scores in zip(items, self.score_vectors(vectors)):
             hors = scores.get(HORS_PERIMETRE, -1.0)
             familles = {k: v for k, v in scores.items() if k != HORS_PERIMETRE}
-            famille, score = max(familles.items(), key=lambda kv: kv[1])
+            ciblees = {k: v for k, v in familles.items() if familles_ciblees is None or k in familles_ciblees}
             seuil = settings.threshold_for(item.langue)
+            best_famille, best = max(familles.items(), key=lambda kv: kv[1])
+            pertinente = best >= seuil and best > hors  # verdict sans ciblage
+            if ciblees:
+                famille, score = max(ciblees.items(), key=lambda kv: kv[1])
+                retenue = score >= seuil and score > hors
+            else:  # aucune famille ciblée : on informe de la plus proche, sans retenir
+                famille, score, retenue = best_famille, best, False
             results.append(ResultatFiltre(
-                retenue=score >= seuil and score > hors, famille=famille, score=round(score, 4),
-                seuil=seuil, scores_par_famille=scores,
+                retenue=retenue, famille=famille, score=round(score, 4),
+                seuil=seuil, scores_par_famille=scores, visee=retenue or not pertinente,
             ))
         return results
 

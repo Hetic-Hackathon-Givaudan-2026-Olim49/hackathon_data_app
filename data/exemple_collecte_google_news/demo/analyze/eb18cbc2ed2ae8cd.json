@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "eb18cbc2ed2ae8cd",
+  "titre": "Prix du café au Vietnam, 29 Nov 2026 : EUR 6.87/kg FOB — CMB News",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcERrbkpXYjFrRGVXV181Q3VaRG0tNU5ZTkw2OWRUNEZYUlFneEtZNlE0TGlJVWtDNUxENy12b2RhX21pYl84SVZNRFpNU2p6aENPZUZRQndqOTJmMVJ4ZThtREdFcUR3TE95VTl0dC15aW5UanNLSFF5SnUzRm9hUEV0enhCVnJYajBsYVV6US0zTmUtbEh0Q3JVbkttWlAzNGJBVzd1NVozQTNlZ2dDTXZR?oc=5",
+  "media": "commodity-board.com",
+  "date": "2026-11-29T02:00:20Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5264,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3516,
+   "matieres_premieres_aromatiques": 0.5264,
+   "tendances_gout_odorat": 0.3303,
+   "mouvements_entreprises_ff": 0.3277,
+   "hors_perimetre": 0.4123
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

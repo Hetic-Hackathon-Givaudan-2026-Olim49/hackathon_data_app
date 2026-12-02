@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c850134de0ae7449",
+  "titre": "Cocoa Futures at Over 4-Month Low",
+  "url": "https://tradingeconomics.com/commodity/cocoa/news/599132",
+  "media": "Trading Economics",
+  "date": "2026-11-06T00:00:00",
+  "langue": "en",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4663,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.35,
+   "matieres_premieres_aromatiques": 0.4663,
+   "tendances_gout_odorat": 0.3527,
+   "mouvements_entreprises_ff": 0.3527,
+   "hors_perimetre": 0.3941
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "7f894a9729bcb12b",
+  "titre": "De Téhéran à Casablanca, révélations sur l’affaire The Untamed",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjNzMmNEWlFaTW10MnNYdnVfOHl5d2FiNmg4ZWZHdll0RFNaTEV0d1V1TEFqNC0wQ0RKQWYtOVlxQzZKX05XSE94bm95SzRwOW05TGR1Z0hGbFZrNVdzWDJvdFdYWnJCSFRueHlDUm44NDRwNUZqSlpFQXBLbkVNd0ZQNmoydXhUNi0wVkZhN19IdFZV?oc=5",
+  "media": "ledesk.ma",
+  "date": "2026-11-28T20:06:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.2999,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.261,
+   "matieres_premieres_aromatiques": 0.2971,
+   "tendances_gout_odorat": 0.2943,
+   "mouvements_entreprises_ff": 0.2999,
+   "hors_perimetre": 0.3218
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

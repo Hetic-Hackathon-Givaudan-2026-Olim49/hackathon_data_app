@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "65e3ba893efeac60",
+  "titre": "Directive tabac : seize eurodéputés appellent à interdire arômes, filtres et cigarettes électroniques jetables",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdUpGOVgtdzJ6dkhNcGZWSnFtYUJiY3YzLTdXVzZYNnlsSEhGWV8tQ2w3N21teXBWYlJ0NWItT1dUWlJEdHFxSGRKNlVBUkMyUDI3MTJuT3dkMElxcGtJZHBWbDFmR09obXJKeXlRa2gzVHVYRldlZW5iLVM3dFlSbGJhTkI4aWZXaTlZYjlUV2NDUjdtWHhlQ212YU55OUh0a0NVSGx1Mk0zbHNZaGpqbWtIX3hlWjRhOHZaSE90YUxvSWlzbDhPdFJVby1PX3dPX1NjUUJTOEFyMnl0Y09YS240N2ducXc4X0JLZWkyQQ?oc=5",
+  "media": "generationsanstabac.org",
+  "date": "2026-11-27T06:08:20Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.523,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.523,
+   "matieres_premieres_aromatiques": 0.366,
+   "tendances_gout_odorat": 0.4134,
+   "mouvements_entreprises_ff": 0.3379,
+   "hors_perimetre": 0.3399
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

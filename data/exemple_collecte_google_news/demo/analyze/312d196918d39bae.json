@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "312d196918d39bae",
+  "titre": "Les non-fumeurs applaudissent l’interdiction des saveurs dans les vapos et réclament que la santé publique passe avant les affaires",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWZvbHFHSnFSWDRVLV9IMzBHLTFhRFFVZDJfeXk1eEFCV2xqenFXem9SRU95Q2ZKLWdsZnRvSDl0OWlNNmstSmdtajd4QnhQejdLbDdnb2dMczZJVjIwRUZ5RmV3Rl9MTnNPSkpuTE9fQVZMR3JwXzZYS1lHZDVBMTlUbWdCcUM5UXBiOUhaX3NBdDZqU2VnbzYyeUpKMXF4M09VdS1xRkhJSXliaXB3UGNQOE9aanNXSWl6NDNGREpoWGdkZWVGWk13TDN5Z1RncDEwaVVUdUxneWQxZ01wck0yS0VJRjhzZTRRM1dTTVFWQVhUTnJyd1JB0gH_AUFVX3lxTE5iVFFLd09fak0ycDJIRlhqcFhaX0EwY3F6eE5hcW9XcHk2cGwyR1FKY3hmOEN6ZXE2ZEpOeTRneE5FZlNRNkZhaDlESFdRVnZ1eXpid0ZJN3VJcFZ0QWkzMnY3bWdxVnkzVWhWSHJYQU9qcFhKU2dVZ2l1VHVmU3FwM1FZNTB2YVlqejh3LUFnU1dnRkpEbzctUUJzZ3JXcTNOeUtraG04YU5NNk40RllCNXV1V3hfRFVxblBhaV9QTDlrNWpzblhDUmRta21XYlNlamdoSTBQaXRYZGFyckJsQXhTd2FrTGprbnA2eVpycTZmVmYwbWRnaW9sV2ZhMA?oc=5",
+  "media": "democrata.es",
+  "date": "2026-11-25T13:50:42Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5257,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4772,
+   "matieres_premieres_aromatiques": 0.4172,
+   "tendances_gout_odorat": 0.5257,
+   "mouvements_entreprises_ff": 0.451,
+   "hors_perimetre": 0.348
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

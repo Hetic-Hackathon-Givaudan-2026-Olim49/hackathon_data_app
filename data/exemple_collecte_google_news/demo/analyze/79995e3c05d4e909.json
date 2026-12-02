@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "79995e3c05d4e909",
+  "titre": "Ils ont repris le Café des Sports d’un village de 140 habitants et décrochent déjà un prix gastronomique",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSVJ5MlRZanJMTXY0QWRvSjhzeEZ0bHh4Vjh6WV9kSVBFQkxyZkdXR2ttYjNaSkJmdC1tbWxLRDdGdWl4dTZ4RnJmcmVFb19HazZHbkJwd2FzY3k1akpVa0kwV0VQQUN1LURESFlvZkVUSW0wSUVRZmxFcjZxMzJLd09fWXBZOFpRYjgtOEdUTDBDSXpMQUpQZHNLM0dYLTdMWWxpSlpQazlrajhOSmVub2VjVHl2QzJUMW1PbGlSTFdLQXY0X2hESmljTkQwenU4Z0VDS1laM3VsQ3FqS01xYmJoY0Q2YThMVy04enlza3FqYjJGeWpkMTRHNDJFN1FI?oc=5",
+  "media": "actu.fr",
+  "date": "2026-11-26T05:02:01Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "tendances_gout_odorat",
+  "score": 0.4882,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3727,
+   "matieres_premieres_aromatiques": 0.4122,
+   "tendances_gout_odorat": 0.4882,
+   "mouvements_entreprises_ff": 0.4398,
+   "hors_perimetre": 0.4092
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

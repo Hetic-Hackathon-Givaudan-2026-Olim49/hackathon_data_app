@@ -1,0 +1,707 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "fb919431ec77bb15",
+  "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+  "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp",
+  "media": "consoGlobe",
+  "date": "2026-05-27T00:00:00",
+  "langue": "fr",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "manuel"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.5389,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.5389,
+   "matieres_premieres_aromatiques": 0.3494,
+   "tendances_gout_odorat": 0.4082,
+   "mouvements_entreprises_ff": 0.3979,
+   "hors_perimetre": 0.3552
+  },
+  "visee": true
+ },
+ "analyse": {
+  "faits": [
+   {
+    "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+    "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   {
+    "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+    "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   {
+    "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+    "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   {
+    "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+    "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   {
+    "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+    "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   {
+    "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+    "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+    "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   }
+  ],
+  "hypotheses": {
+   "resume": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "categories_produits": [
+    "boissons_sans_alcool",
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "FR",
+    "UE"
+   ],
+   "ingredients_notes": [
+    "sucre",
+    "sel",
+    "graisses saturées",
+    "additifs",
+    "édulcorants"
+   ],
+   "confiance": "élevé"
+  }
+ },
+ "entreprises": [
+  {
+   "nom": "Nestlé",
+   "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 105 échantillonnés) ; commercialisée en ES, FR.",
+   "source": "https://world.openfoodfacts.org/brand/nestle",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "ES",
+    "FR"
+   ],
+   "score": 5.416
+  },
+  {
+   "nom": "PepsiCo",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (26 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (58 produits sur 100 échantillonnés), Céréales du petit-déjeuner (15 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT, PT.",
+   "source": "https://world.openfoodfacts.org/brand/pepsico",
+   "categories": [
+    "boissons_sans_alcool",
+    "biscuits_snacks",
+    "cereales_petit_dejeuner"
+   ],
+   "pays": [
+    "BE",
+    "ES",
+    "FR",
+    "IT",
+    "PT"
+   ],
+   "score": 4.825
+  },
+  {
+   "nom": "Mars",
+   "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR.",
+   "source": "https://world.openfoodfacts.org/brand/mars",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "DE",
+    "ES",
+    "FR"
+   ],
+   "score": 4.808
+  },
+  {
+   "nom": "Unilever",
+   "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (7 produits sur 200 échantillonnés), Plats préparés, soupes, sauces et condiments (42 produits sur 200 échantillonnés) ; commercialisée en BE, DE, ES, FR, GR, NL.",
+   "source": "https://world.openfoodfacts.org/brand/unilever",
+   "categories": [
+    "boissons_sans_alcool",
+    "biscuits_snacks",
+    "plats_prepares_sauces"
+   ],
+   "pays": [
+    "BE",
+    "DE",
+    "ES",
+    "FR",
+    "GR",
+    "NL"
+   ],
+   "score": 4.25
+  },
+  {
+   "nom": "Lindt & Sprüngli",
+   "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; commercialisée en AT, DE, ES, FR.",
+   "source": "https://world.openfoodfacts.org/brand/lindt",
+   "categories": [
+    "confiserie_chocolat",
+    "biscuits_snacks"
+   ],
+   "pays": [
+    "AT",
+    "DE",
+    "ES",
+    "FR"
+   ],
+   "score": 4.217
+  }
+ ],
+ "fiches": [
+  {
+   "id": "fb919431ec77bb15--nestle",
+   "signal": {
+    "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+    "media": "consoGlobe",
+    "date": "2026-05-27T00:00:00",
+    "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5389,
+   "ce_que_ca_implique": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "faits": [
+    {
+     "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+     "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+     "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+     "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+     "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "entreprise": {
+    "nom": "Nestlé",
+    "raison": "Catégories communes : Confiserie et chocolat (17 produits sur 105 échantillonnés), Biscuits, snacks salés et sucrés (19 produits sur 105 échantillonnés), Céréales du petit-déjeuner (8 produits sur 105 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 105 échantillonnés) ; commercialisée en ES, FR.",
+    "source": "https://world.openfoodfacts.org/brand/nestle",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "cereales_petit_dejeuner",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "ES",
+     "FR"
+    ],
+    "score": 5.416
+   },
+   "opportunite": {
+    "entreprise": "Nestlé",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Nestlé pourrait reformuler ses produits sucrés (confiserie, biscuits, céréales) afin d’améliorer leur Nutri‑score en réduisant sucre, sel ou graisses, ce qui impacterait le goût.",
+    "fenetre_action": "0-24 mois",
+    "question_client": "Quels produits sucrés envisageriez‑vous de reformuler pour améliorer leur Nutri‑score en France ?",
+    "faits_utilises": [
+     0,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quels produits sucrés envisageriez‑vous de reformuler pour améliorer leur Nutri‑score en France ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "consoGlobe — Nutri-score : pourquoi la France ne peut pas l’imposer",
+     "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Nestlé (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/nestle"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "fb919431ec77bb15--pepsico",
+   "signal": {
+    "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+    "media": "consoGlobe",
+    "date": "2026-05-27T00:00:00",
+    "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5389,
+   "ce_que_ca_implique": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "faits": [
+    {
+     "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+     "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+     "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+     "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+     "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "entreprise": {
+    "nom": "PepsiCo",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (26 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (58 produits sur 100 échantillonnés), Céréales du petit-déjeuner (15 produits sur 100 échantillonnés) ; commercialisée en BE, ES, FR, IT, PT.",
+    "source": "https://world.openfoodfacts.org/brand/pepsico",
+    "categories": [
+     "boissons_sans_alcool",
+     "biscuits_snacks",
+     "cereales_petit_dejeuner"
+    ],
+    "pays": [
+     "BE",
+     "ES",
+     "FR",
+     "IT",
+     "PT"
+    ],
+    "score": 4.825
+   },
+   "opportunite": {
+    "entreprise": "PepsiCo",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "PepsiCo pourrait ajuster la formulation de ses biscuits et boissons afin de réduire le sucre ou d’ajouter des ingrédients perçus comme plus sains pour obtenir un meilleur Nutri‑score.",
+    "fenetre_action": "0-24 mois",
+    "question_client": "Comment la nouvelle pondération du Nutri‑score influence vos projets de reformulation sur les snacks et boissons ?",
+    "faits_utilises": [
+     0,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Comment la nouvelle pondération du Nutri‑score influence vos projets de reformulation sur les snacks et boissons ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "consoGlobe — Nutri-score : pourquoi la France ne peut pas l’imposer",
+     "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence PepsiCo (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/pepsico"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "fb919431ec77bb15--mars",
+   "signal": {
+    "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+    "media": "consoGlobe",
+    "date": "2026-05-27T00:00:00",
+    "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5389,
+   "ce_que_ca_implique": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "faits": [
+    {
+     "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+     "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+     "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+     "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+     "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "entreprise": {
+    "nom": "Mars",
+    "raison": "Catégories communes : Confiserie et chocolat (41 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (48 produits sur 100 échantillonnés), Plats préparés, soupes, sauces et condiments (8 produits sur 100 échantillonnés) ; commercialisée en DE, ES, FR.",
+    "source": "https://world.openfoodfacts.org/brand/mars",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "DE",
+     "ES",
+     "FR"
+    ],
+    "score": 4.808
+   },
+   "opportunite": {
+    "entreprise": "Mars",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Mars pourrait réduire le sucre ou les graisses de ses confiseries et snacks afin d’améliorer le Nutri‑score, ce qui nécessiterait un ajustement du profil gustatif.",
+    "fenetre_action": "0-24 mois",
+    "question_client": "Quels segments de vos produits sucrés sont les plus concernés par le nouveau calcul du Nutri‑score ?",
+    "faits_utilises": [
+     0,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quels segments de vos produits sucrés sont les plus concernés par le nouveau calcul du Nutri‑score ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "consoGlobe — Nutri-score : pourquoi la France ne peut pas l’imposer",
+     "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Mars (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/mars"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "fb919431ec77bb15--unilever",
+   "signal": {
+    "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+    "media": "consoGlobe",
+    "date": "2026-05-27T00:00:00",
+    "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5389,
+   "ce_que_ca_implique": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "faits": [
+    {
+     "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+     "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+     "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+     "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+     "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "entreprise": {
+    "nom": "Unilever",
+    "raison": "Catégories communes : Boissons sans alcool (sodas, jus, eaux aromatisées) (6 produits sur 200 échantillonnés), Biscuits, snacks salés et sucrés (7 produits sur 200 échantillonnés), Plats préparés, soupes, sauces et condiments (42 produits sur 200 échantillonnés) ; commercialisée en BE, DE, ES, FR, GR, NL.",
+    "source": "https://world.openfoodfacts.org/brand/unilever",
+    "categories": [
+     "boissons_sans_alcool",
+     "biscuits_snacks",
+     "plats_prepares_sauces"
+    ],
+    "pays": [
+     "BE",
+     "DE",
+     "ES",
+     "FR",
+     "GR",
+     "NL"
+    ],
+    "score": 4.25
+   },
+   "opportunite": {
+    "entreprise": "Unilever",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Unilever pourrait reformuler ses sauces, soupes et snacks pour diminuer le sel ou le sucre, afin d’obtenir un meilleur Nutri‑score en France.",
+    "fenetre_action": "0-24 mois",
+    "question_client": "Quel est votre planning de reformulation pour répondre aux exigences du Nutri‑score ?",
+    "faits_utilises": [
+     0,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Quel est votre planning de reformulation pour répondre aux exigences du Nutri‑score ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "consoGlobe — Nutri-score : pourquoi la France ne peut pas l’imposer",
+     "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Unilever (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/unilever"
+    }
+   ],
+   "groupe": null
+  },
+  {
+   "id": "fb919431ec77bb15--lindt-sprungli",
+   "signal": {
+    "titre": "Nutri-score : pourquoi la France ne peut pas l’imposer",
+    "media": "consoGlobe",
+    "date": "2026-05-27T00:00:00",
+    "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+   },
+   "famille": "reglementation_sensorielle",
+   "score_filtre": 0.5389,
+   "ce_que_ca_implique": "En France, la contrainte réglementaire et le nouveau calcul du Nutri‑score incitent les marques à reformuler (réduction sucre, sel, graisses, additifs) et à repenser leur stratégie d’étiquetage volontaire pour rester attractives.",
+   "faits": [
+    {
+     "enonce": "La France ne peut pas imposer unilatéralement le Nutri‑score à cause du cadre réglementaire européen.",
+     "citation": "le cadre réglementaire européen interdit aux États membres d’imposer unilatéralement un système d’étiquetage nutritionnel",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Une pétition en faveur du Nutri‑score a déjà recueilli plus de 58 000 signatures.",
+     "citation": "déjà recueilli plus de 58.000 signatures sur le site de l’Assemblée nationale",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le Nutri‑score est volontaire depuis son lancement en 2017.",
+     "citation": "Depuis sa mise en place en 2017, le Nutri-score fonctionne sur la base du volontariat",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "citation": "De nombreuses multinationales — Coca‑Cola, Mars, Mondelez ou Ferrero — refusent catégoriquement d’afficher le Nutri‑score",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "citation": "Le nouveau système pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "enonce": "Le règlement européen 1169/2011 interdit aux États membres de rendre obligatoire l’affichage du Nutri‑score sans harmonisation européenne.",
+     "citation": "le règlement européen 1169/2011 ... leur interdit formellement d’en rendre l’affichage obligatoire sans harmonisation préalable",
+     "source_url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    }
+   ],
+   "chaine_impact": [
+    {
+     "fait": "Le nouveau calcul du Nutri‑score de 2024 pénalise davantage les produits sucrés, ultra‑transformés ou contenant des additifs.",
+     "consequence": "Pression pour reformuler afin d’améliorer le score et de répondre aux attentes des consommateurs français.",
+     "impact_sensoriel": "Réduction du niveau de sucre, de sel ou de graisses, possible modification de la texture et du goût pour conserver l’équilibre sensoriel."
+    },
+    {
+     "fait": "Des multinationales comme Coca‑Cola, Mars, Mondelez ou Ferrero refusent d’afficher le Nutri‑score.",
+     "consequence": "Ces acteurs privilégieront d’autres arguments marketing ou des allégations santé alternatives, impactant la communication produit.",
+     "impact_sensoriel": "Peut conduire à l’ajout d’ingrédients perçus comme « sains » (ex. fibres, édulcorants) pour compenser l’absence d’étiquette Nutri‑score."
+    }
+   ],
+   "entreprise": {
+    "nom": "Lindt & Sprüngli",
+    "raison": "Catégories communes : Confiserie et chocolat (72 produits sur 100 échantillonnés), Biscuits, snacks salés et sucrés (74 produits sur 100 échantillonnés) ; commercialisée en AT, DE, ES, FR.",
+    "source": "https://world.openfoodfacts.org/brand/lindt",
+    "categories": [
+     "confiserie_chocolat",
+     "biscuits_snacks"
+    ],
+    "pays": [
+     "AT",
+     "DE",
+     "ES",
+     "FR"
+    ],
+    "score": 4.217
+   },
+   "opportunite": {
+    "entreprise": "Lindt & Sprüngli",
+    "type_opportunite": "reformulation",
+    "division_givaudan": "Taste & Wellbeing",
+    "hypothese": "Lindt & Sprüngli pourrait envisager de réduire le sucre de ses chocolats afin d’améliorer le Nutri‑score, ce qui impacterait le profil gustatif.",
+    "fenetre_action": "0-24 mois",
+    "question_client": "Êtes‑vous prêts à ajuster le niveau de sucre de vos chocolats pour répondre aux nouvelles exigences du Nutri‑score ?",
+    "faits_utilises": [
+     0,
+     4,
+     5
+    ],
+    "confiance": "élevé"
+   },
+   "question_a_poser": "Êtes‑vous prêts à ajuster le niveau de sucre de vos chocolats pour répondre aux nouvelles exigences du Nutri‑score ?",
+   "confiance": "élevé",
+   "sources": [
+    {
+     "type": "article",
+     "libelle": "consoGlobe — Nutri-score : pourquoi la France ne peut pas l’imposer",
+     "url": "https://www.consoglobe.com/nutri-score-obligatoire-france-blocage-europeen-cg?amp"
+    },
+    {
+     "type": "base_entreprises",
+     "libelle": "Référence Lindt & Sprüngli (Open Food/Beauty Facts)",
+     "url": "https://world.openfoodfacts.org/brand/lindt"
+    }
+   ],
+   "groupe": null
+  }
+ ],
+ "diagnostic": {
+  "json_valides": 3,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": "article",
+  "duree_s": null,
+  "llm_fournisseurs": {
+   "groq:openai/gpt-oss-120b": 3
+  },
+  "bascules_llm": []
+ }
+}

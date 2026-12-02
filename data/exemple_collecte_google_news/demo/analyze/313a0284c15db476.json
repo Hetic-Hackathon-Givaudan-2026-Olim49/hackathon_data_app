@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "313a0284c15db476",
+  "titre": "Le retour des barbiers, une vraie tendance",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY21JY2N4cEYxU0RwckR3UWdoWVZiaUFyd0VtcU1wMDRxeHhvaFdweFRoNklEcmpCOTJLeldJZDM1alQ3cVplX2hGY1dWN0hQVDROWDZjUkM1VENqbUNCTXdETFhtNTFMbUFCQVo2VXlFN2JxclU4RDdQUGRFRW12Z1F6VzdQS2UxLXBfeFUwY0RYWlk4bE40WG0wTVdwc19QZTMxM1lKaW9DNUpJTHVKNXJuaUlYZHJkNWNwWllR?oc=5",
+  "media": "magazine-avantages.fr",
+  "date": "2026-11-27T03:13:25Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5077,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3628,
+   "matieres_premieres_aromatiques": 0.4295,
+   "tendances_gout_odorat": 0.5077,
+   "mouvements_entreprises_ff": 0.4406,
+   "hors_perimetre": 0.3855
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

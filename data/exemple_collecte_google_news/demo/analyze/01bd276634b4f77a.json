@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "01bd276634b4f77a",
+  "titre": "Indonésie : la vape déclarée haram, la cigarette épargnée",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ob1FKOWxJZ0VBWTF5bnI3V1BqWENxeTdCT2J2TDdYWGtMaHJoNm5scjZtd0JscTVGSWk0ODBVc19rWWpJaEdMWWlIMjlpaUQtMVNVTVR3bjFEcU8zQkxrR2FRYzBWWXNZREpqOUFhTFY0bEx1d01PSGtiV0lUa3fSAX9BVV95cUxOaG9RSjlsSWdFQVkxeW5yN1dQalhDcXk3Qk9idkw3WFhrTGhyaDZubHI2bXdCbHE1RklpNDgwVXNfa1lqSWhHTFlpSDI5aWlELTFTVU1Ud24xRHFPM0JMa0dhUWMwVllzWURKajlBYUxWNGxMdXdNT0hrYldJVGt3?oc=5",
+  "media": "fr.vapingpost.com",
+  "date": "2026-11-27T08:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "reglementation_sensorielle",
+  "score": 0.4242,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4242,
+   "matieres_premieres_aromatiques": 0.4163,
+   "tendances_gout_odorat": 0.3819,
+   "mouvements_entreprises_ff": 0.3177,
+   "hors_perimetre": 0.3225
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

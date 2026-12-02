@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "eb5e673e216df9df",
+  "titre": "La production d'agrumes de l'hémisphère Nord devrait augmenter de 10,72 % en 2026-2027",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW1LdFV0R1drQ0NtRDBsSUJuZVRrUWpITnhQaDJQT2lTVElURlp1bUpuWm5oNU84V2RqRl96MVNlNXN2ZmRsbU5kdmNsaHV3dVVxWVFmV2EzVHVpTGsxWXVrU0lqT05CU1M0VnlHY0pFdng2c0Exdm9odXNmXzZJRmlrVzRGYTE4V2pwZTYxNEJEOWxzc2dZZ2RCOGZHZHhSbElOTVBiN2FqUUdtdVRfY2hJVXNmNWl0ZDJVWWpScXhacEZxb1E?oc=5",
+  "media": "freshplaza.fr",
+  "date": "2026-12-01T12:54:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4563,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3593,
+   "matieres_premieres_aromatiques": 0.4563,
+   "tendances_gout_odorat": 0.4116,
+   "mouvements_entreprises_ff": 0.395,
+   "hors_perimetre": 0.3634
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

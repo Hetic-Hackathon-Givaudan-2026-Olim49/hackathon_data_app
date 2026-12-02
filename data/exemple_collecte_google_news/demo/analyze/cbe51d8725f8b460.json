@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "cbe51d8725f8b460",
+  "titre": "Connaissez-vous l'histoire sanglante derrière le succès des Pumpkin Spice Latte?",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUFY1NU16OHp6NmZzSmx2NXhrbHc4VkhqQnBVU1RLUjVWYjRKLWtOQjY1RkVNM2I4WlZkZW15ZXpVeGprYnZmV3FzODNqVklKak53VE5IUHNtMC1aS29RamRGckp5SEVzUi1CZjZFanRWckdFQURvckZGNURra0laZDEtN1E3eWJoNjRzclRSYVJ1aGplSloxb0h5a1cyT05LX1BJT3dNS2J1RDVLSlR5WDFJODA2WFU2RmlYLTBERGhBYkg1WTJQdHJQb3BpVzRXLWZBdGVZeGctZFo2UlFRSFVjOVBKZXFJcVV3YXdxQW8yLVXSAfgBQVVfeXFMTmtBQTJqdmRkUXdRMloyeEw1dXl5OEdKMUFxdG9XTFV4cWhDSEZUOEIzbU0wMTJsc0duZXMyQzI5dlVuTTlTd1ZkTzBFNFp3REhGY3JsakRJTG1DTHVVNU0zaGpKclB5R0kyZzlGU2hlZUszSjRVRkU2ZHBUYS14MjBrQjF2QWIyQ2ZqRFAyQl9yRll3cGFJcnY1dGFaazZQOFBDQkctYWZKWDFNWklXVGotUUJFU055ck45b3BEamxqck1zdTlaLW9YWkNTRWt4V0ZnT0ZPVUlYYjR3QkJMUHNMV3RpN2xwRGpiNGZ2TE44MlpDckRqQlQ?oc=5",
+  "media": "slate.fr",
+  "date": "2026-11-28T15:55:02Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.3946,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3426,
+   "matieres_premieres_aromatiques": 0.3946,
+   "tendances_gout_odorat": 0.3766,
+   "mouvements_entreprises_ff": 0.3595,
+   "hors_perimetre": 0.2817
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

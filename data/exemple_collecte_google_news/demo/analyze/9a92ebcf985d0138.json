@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9a92ebcf985d0138",
+  "titre": "Regards des vapoteurs sur les produits de vapotage, leur cadre législatif et son évolution",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3FhNTRnRzVIeUx2Nkd0VzNHeTF0eUsyME9ZSkZIbi05cnhsWlN3RUtZQlE0Y0M5WHNVVjdST1ZCQW9YekM0ZDNUOFpqS3BEMENtcTJCN1lIWndXRmIxSjI1WlNfaFF3Uko5VTNEeFNTbnRsRFh4bWJtdW5SUWlJeGNsbGRpQjBXVmRiNW5fcFpHQ2V0VDkwRW96MVlxX2t3ZC1RMjctbDl6Yzh2YU9Ic1ZxbGQ0a000U3Y5eFAyTmg?oc=5",
+  "media": "tolunacorporate.com",
+  "date": "2026-11-26T08:18:16Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "tendances_gout_odorat",
+  "score": 0.5133,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4548,
+   "matieres_premieres_aromatiques": 0.4595,
+   "tendances_gout_odorat": 0.5133,
+   "mouvements_entreprises_ff": 0.4231,
+   "hors_perimetre": 0.4711
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

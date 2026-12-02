@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "9d4af374962c7c71",
+  "titre": "L'Oréal pas intéressé par un rachat de l'ensemble des activités de Galderma -Dir.Financier",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQllEejVzaVFFNDFFYlpLVHpjLXd1V1pOOTBJRUZqRVJkWk11bEo5UnI2cUFBdTBiM3pIMmw1TEo0NDUyQjBmX0Q2V1lmMldod2lGM3hwLUlUbnpaOTBMb2FFOW1Wa0dYU2w2cUI4ZG1OU2NzMVFQejZaMUE1c3BzYlROeWQ1LUJhUVBPN3NDY3ZKcWJ3emE3SldvV3hMZVVYQ3JSbHRwRWVQNHlLekhhZk0yZmdtbm9nckNTSGYxTUQxRGktWWtBU3Jrd0NsRkk0dWI2ellreEl6a0tvd0lUc1NRRQ?oc=5",
+  "media": "ch.zonebourse.com",
+  "date": "2026-12-01T13:39:12Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "mouvements_entreprises_ff",
+  "score": 0.3907,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3761,
+   "matieres_premieres_aromatiques": 0.3374,
+   "tendances_gout_odorat": 0.3437,
+   "mouvements_entreprises_ff": 0.3907,
+   "hors_perimetre": 0.313
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

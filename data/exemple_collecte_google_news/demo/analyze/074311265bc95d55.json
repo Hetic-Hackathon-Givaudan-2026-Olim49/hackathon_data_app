@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "074311265bc95d55",
+  "titre": "Les cigarettes électroniques aromatisées sont-elles interdites ? Qu’est-ce qui change en Espagne",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcW9xMG83MXd1NXV1UFhiWWpRR2RkQ1lBcFQ2ckt1a2RWaWFIdy15WXp1b3Rqa2pDa0luQl9NN1owM1ZySkV6cWpvLW82SE14ZUNHZHkydmduaFRGZVdEeUhKb3lmQTZ2aUJhdHd6aHBQUHBLNjNpbUV2STNqSHJOY0xheG1jVjhnZ1FUaVNtZW1Cc281emVsLWowYktwdm9od3R4M0Q0dUhEQlVjeThVdjJhUXdlSE5ON2ZSbFVCYkdzVUN0VTdIRVhIRFpCd9IB0wFBVV95cUxPbG5SMldicEo3NW9WdkJkcWFRd2VqdS04X3J4dTBtZjc1dHBnX3N4Nnl4bUN1OUZLcHBsUUVhM29PR05aclBNdnVLb09RNE9ySHdhM1c3UEt2ZTNOcFhKWDRicHFDU2hzWTM3bnA1N21ZNHhBMEZUMzlhQlZZZ25KZFk2WFZyUXlITkV0cDRpdGN2bHJtdVdaazJnQWhKRFdNdFBwcEtaYk05dlFNU0dLRGtrTXBsUVlHQmtEcFo5OHVxZTZ5R1hLSE82UDZiTVd3Zmdv?oc=5",
+  "media": "democrata.es",
+  "date": "2026-11-28T11:37:22Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "reglementation_sensorielle",
+  "score": 0.555,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.555,
+   "matieres_premieres_aromatiques": 0.4042,
+   "tendances_gout_odorat": 0.4566,
+   "mouvements_entreprises_ff": 0.3992,
+   "hors_perimetre": 0.3798
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

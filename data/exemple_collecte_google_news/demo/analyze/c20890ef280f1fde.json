@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "c20890ef280f1fde",
+  "titre": "Taille du marché des ingrédients actifs cosmétiques : rapport et prévisions 2026-2035",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSUZKSFNkVTNHaGx3WnFGN2lyaWVDX08zVHNQWnBvLVhadHpTWEZMVk9iZ0M5X3ppSS1CZ0RMUE5rR0t4V09EVHVtMlhTOWp3RnRsSk0wa2tXM0E3cGRUNGUxZ1R3alJsWkFqMi1BY2lOWHk5UnVPRlprWHJPNTNtUXlFVHpySkhWM3Vr?oc=5",
+  "media": "gminsights.com",
+  "date": "2026-11-30T08:00:00Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": false,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.4749,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.4649,
+   "matieres_premieres_aromatiques": 0.4749,
+   "tendances_gout_odorat": 0.4396,
+   "mouvements_entreprises_ff": 0.4617,
+   "hors_perimetre": 0.3012
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}

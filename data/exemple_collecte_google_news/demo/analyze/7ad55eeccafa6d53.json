@@ -1,0 +1,41 @@
+{
+ "mode": "demo",
+ "actualite": {
+  "id": "7ad55eeccafa6d53",
+  "titre": "Lidl passe le marché des cafetières au broyeur ce samedi 28 novembre avec sa machine à café De’Longhi à prix record",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdms4cVhvZE9qdURmYjEzMEJnQ2s0UHVMU3l2LUx2ZnlGaG1BenhSR09Ib3ZwdmVlbVJ3NTZ5eXJxeGdCUWktRmlUYTloelNXLVRPNElKa0FjY19WVm0yRW0wa1NlaFRtMFVkM3RuRVpfSnZpTTZOOHNvZzZGVnhGbXd2M005eS1PNzVHY0RHSXZBNGpXZGZ0WXZ4Z0dsWXFhbC03Wm9LYjRGYnhJN0JfWGltZHQydU5lWTAyWUM4Y3FaMXI4b1g4Ul9TUGFsUEJURERxeERfeXJKem8zNnBxYmJkVmtpV3ExWE4zUFExMlVLb0R3SHc2X3plVk03NFVaOW1sYTNKWXFSRU55Y2RqTjVKMml2YWlEcncxWF9zMkE3czBEODh5Mw?oc=5",
+  "media": "ouest-france.fr",
+  "date": "2026-11-27T20:12:02Z",
+  "langue": "french",
+  "pays_media": "inconnu",
+  "description": null,
+  "source_api": "googlenews"
+ },
+ "filtre": {
+  "retenue": true,
+  "famille": "matieres_premieres_aromatiques",
+  "score": 0.5564,
+  "seuil": 0.5,
+  "scores_par_famille": {
+   "reglementation_sensorielle": 0.3617,
+   "matieres_premieres_aromatiques": 0.5564,
+   "tendances_gout_odorat": 0.391,
+   "mouvements_entreprises_ff": 0.4291,
+   "hors_perimetre": 0.3846
+  },
+  "visee": true
+ },
+ "analyse": null,
+ "entreprises": [],
+ "fiches": [],
+ "diagnostic": {
+  "json_valides": 0,
+  "json_invalides": 0,
+  "rejets_validation": [],
+  "erreurs": [],
+  "texte_analyse": null,
+  "duree_s": null,
+  "llm_fournisseurs": {},
+  "bascules_llm": []
+ }
+}
