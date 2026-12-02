@@ -1,0 +1,342 @@
+# Soutenance — Veille par impact
+
+Aide-mémoire pour défendre la brique Data. Chaque affirmation renvoie au fichier qui la porte ou à
+la mesure qui l'établit. Détails : [README.md](README.md), [VERIFICATION.md](VERIFICATION.md),
+[API.md](API.md).
+
+**La proposition en une phrase** : détecter les actualités qui vont changer les produits des
+clients de Givaudan **même quand elles ne les citent pas**, et remettre au commercial une fiche
+sourcée : ce qui se passe, ce que ça implique, quels clients, quelle question leur poser.
+
+---
+
+## 1. Le pipeline en une page
+
+```
+1. Collecte ──► 2. Filtre ──► 3. Analyse ──► 4. Jointure ──► 5. Hypothèses ──► Fiche
+   GDELT /       embeddings    LLM (2 appels)  déterministe    LLM (1 appel)     /report
+   Google News   sans LLM      faits, impact   sans LLM        + contrôles
+```
+
+| Étape | Ce qu'elle fait | LLM ? | Fichier |
+|---|---|---|---|
+| 1. Collecte | Requêtes par famille (GDELT, repli Google News), déduplication par URL normalisée. En continu toutes les 15 min, avec recouvrement de 180 min. | non | `veille/collect/` (`gdelt.py`, `googlenews.py`, `__init__.py`), `veille/worker.py` |
+| 2. Filtre | Similarité cosinus (bge-m3, local) entre le titre et des descriptions de référence des 4 familles ; retenue si ≥ 0,50 **et** au-dessus des contre-exemples « hors périmètre ». | non | `veille/filter.py`, `data/families.json` |
+| Regroupement | Les articles du même événement (similarité ≥ 0,75 avec le meneur, 72 h) forment un groupe ; seul le meneur est analysé. | non | `veille/cluster.py` |
+| 3a. Faits | Extrait les faits de l'article, chacun avec sa citation ; une citation introuvable dans le texte est rejetée. | oui | `veille/analyze.py` |
+| 3b. Impact | Chaîne fait → conséquence → impact sensoriel ; catégories de produits et pays imposés par un vocabulaire contrôlé. | oui | `veille/analyze.py`, `data/vocab.json` |
+| 4. Jointure | Rattache les entreprises par catégories et pays communs, avec la raison et la source (Open Food Facts / Open Beauty Facts). 5 au plus. | non | `veille/match.py`, `data/companies.json` |
+| 5. Hypothèses | Une hypothèse d'opportunité par entreprise, une question client, une fenêtre d'action ; puis contrôles après coup (entreprise, faits, règles de l'étape 5). | oui | `veille/opportunities.py`, `veille/rules5.py` |
+| Restitution | Fiches stockées (SQLite), filtrées par profil, une par événement et par entreprise. | non | `veille/repository.py`, `veille/profiles.py`, `veille/api.py` |
+
+Orchestration : `veille/pipeline.py` (à la demande) et `veille/worker.py` (en continu). Client LLM
+multi-fournisseur avec bascule : `veille/llm.py`. Back-office : `veille/kpi.py`,
+`veille/admin_*.py`.
+
+---
+
+## 2. Choix techniques : alternative écartée et pourquoi
+
+| Choix | Alternative écartée | Pourquoi |
+|---|---|---|
+| **Embeddings pour filtrer** (bge-m3) | LLM classifieur, mots-clés, modèle entraîné | Voir section 3 : rapide, reproductible, explicable, sans données d'entraînement. |
+| **bge-m3** | `nomic-embed-text` (celui du RAG d'origine) | Multilingue : une description française reconnaît un titre anglais. nomic est surtout anglophone. |
+| **Embeddings locaux** (Ollama) | Embeddings hébergés | Quelques millisecondes par titre ; en changer obligerait à recalibrer les seuils (0,50 et 0,75) pour un gain nul. |
+| **LLM hébergé** pour les étapes 3 et 5 (Groq aujourd'hui, Mistral en cible, Ollama en secours) | LLM local seul (`qwen3:8b`) | 12 s par actualité avec Groq contre 112 à 140 s en local (mesuré) : c'est ce qui rend possible la collecte continue. Le local reste en secours. |
+| **Mistral comme cible** | Groq comme fournisseur principal | Offre gratuite à 1 requête/s, sortie JSON contrainte par schéma, hébergement européen. Groq : quota de jetons quotidien vite épuisé. Mistral attend l'activation de l'offre (erreur 402). |
+| **Analyse en 2 appels** (faits, puis impact) | Un seul appel | Séparer strictement ce qui est établi (faits cités) de ce qui est supposé (hypothèses). |
+| **Jointure déterministe** (étape 4) | Laisser le LLM choisir les entreprises | Un LLM peut inventer un lien plausible mais faux. Ici chaque rattachement a une raison et une URL vérifiable. |
+| **Open Food Facts / Open Beauty Facts** | Base commerciale (Kompass, Orbis), CRM | Ouvertes (ODbL), vérifiables produit par produit, disponibles pendant le hackathon. Le CRM Givaudan est la cible. |
+| **GDELT** + repli **Google News** | NewsAPI, RSS choisis à la main, scraping, Factiva | NewsAPI : usage en production interdit en gratuit, 24 h de retard. RSS manuels : couverture arbitraire. Scraping : fragile. Factiva : payant. |
+| **Sortie contrainte par JSON Schema** (Pydantic) | Texte libre analysé après coup | Le format est garanti ; le même schéma documente l'API. |
+| **Contrôles après coup sans LLM** | Faire relire le LLM par un LLM | Déterministes, testés, gratuits ; un second LLM a les mêmes biais. |
+| **Une analyse pour tous les profils** (union) | Une analyse par commercial | Coût et quotas multipliés par le nombre de profils pour des analyses presque identiques. |
+| **SQLite** | PostgreSQL | Zéro installation pour un prototype mono-machine. PostgreSQL est le chemin d'évolution. |
+| **Pages HTML autonomes** pour le back-office | Tableau de bord (Grafana, Metabase), front séparé | Aucune dépendance, servies par la même API, utilisables via ngrok. |
+| **Réutilisation du RAG existant** (ChromaDB, client Ollama) | Nouvelle pile | Moins de code, collections séparées, le RAG d'origine n'est pas modifié. |
+
+---
+
+## 3. La pertinence
+
+Deux notions distinctes, souvent confondues.
+
+### 3.1 Pertinence d'un article (étape 2)
+
+- **Ce que c'est** : un article est retenu si son titre est assez proche (cosinus ≥ 0,50) d'au
+  moins une description de référence d'une famille ciblée, **et** plus proche de cette famille que
+  des contre-exemples « hors périmètre » (tech, sport, politique, énergie…).
+- **Le score représente** une **proximité sémantique** entre le titre et des descriptions rédigées
+  à la main (le maximum sur les descriptions de la famille).
+- **Il ne représente pas** une probabilité, ni une importance business, ni une urgence. Un score de
+  0,68 n'est pas « plus important » qu'un score de 0,52 : il est plus proche d'un exemple type.
+- **Fichiers** : `veille/filter.py` (`FamilyFilter.apply`), `data/families.json`.
+
+### 3.2 Ordre des fiches
+
+- **Rapport** (`/report`) : **date du signal décroissante**, les plus récentes d'abord. Une seule
+  fiche par événement et par entreprise.
+- **Recherche ponctuelle** (`/opportunities`) : une actualité par famille à tour de rôle, par score
+  décroissant dans chaque famille, pour qu'une famille très présente n'occupe pas toutes les
+  analyses.
+- **Ce qui n'intervient jamais dans l'ordre** : le nombre de médias qui reprennent l'événement. Un
+  signal faible (un seul média spécialisé) peut être le plus utile ; c'est le cœur de la solution.
+- **Entreprises d'une actualité** : classées par score de jointure (catégories communes pondérées
+  par la part de produits, + pays) ; une entreprise citée dans le titre passe en tête.
+
+### 3.3 Pourquoi des embeddings
+
+| Option | Pour | Contre (pourquoi écartée) |
+|---|---|---|
+| **Mots-clés** | Simple, explicable | Ne voit pas l'implicite (« taxe sur les sodas » sans le mot « sucre ») ; listes à maintenir dans chaque langue ; synonymes. |
+| **LLM classifieur** | Comprend le sens | 100 fois plus lent par titre (des centaines par passage), coûte des quotas sur des articles qu'on va écarter, non reproductible à l'identique, score non calibré. |
+| **Modèle entraîné** (classifieur supervisé) | Le meilleur à terme | Exige des centaines d'exemples annotés par des experts ; nous en avons 20. C'est l'évolution prévue, alimentée par les retours des commerciaux. |
+| **Embeddings + descriptions de référence** (retenu) | Rapide (millisecondes), reproductible, multilingue, explicable (un score par famille), modifiable sans réentraîner (on édite une description) | Sensible à la formulation des titres ; seuil réglé sur peu d'exemples. |
+
+---
+
+## 4. Les seuils
+
+| Seuil | Valeur | Comment il a été fixé | Sur quelles données | Limites |
+|---|---|---|---|---|
+| Filtre | **0,50** | Réglé à la main sur les scores de titres types, puis confronté au jeu de référence. Les deux erreurs V2 sont de part et d'autre, à moins de 0,03 : le monter perdrait n03 (vanille, 0,506, pertinente), le baisser rapprocherait n02 (non pertinente, 0,462). | Jeu de référence : 20 actualités (13 pertinentes, 7 non). | Trop peu d'exemples pour l'optimiser sans surapprendre ; réglable par langue (`FILTER_THRESHOLD_FR/EN`). |
+| Regroupement | **0,75** | Le seuil le plus bas sans regroupement erroné : à 0,80 on manque des reprises, à 0,72 on mélange deux promotions De'Longhi distinctes. Comparaison au seul meneur (évite l'effet de chaîne). | Démo figée : 58 articles, groupes vérifiés à la main (cacao 4, cordons-bleus 3, agrumes 2). | Entre deux erreurs, on préfère le doublon manqué (une analyse de trop) au faux regroupement (un événement masqué). |
+| Zone de validation | **0,62–0,88** | Encadre la zone d'incertitude observée (0,64–0,74), où vrais doublons à titres différents et événements distincts du même thème se mélangent. Les paires de cette zone sont présentées pour annotation. | 63 paires pré-annotées par un LLM ; 51 à revoir dans `/admin/clusters`. | Le seuil proposé par le LLM (0,656) est trop indulgent : il reste indicatif tant que les avis humains sont rares. Jamais appliqué automatiquement. |
+
+---
+
+## 5. Méthode d'évaluation
+
+- **Jeu de référence** : 20 actualités réelles (`eval/reference_set.json`), 13 pertinentes, 7 non.
+- **Qui a annoté** : un LLM indépendant du pipeline (Claude, pas le modèle qui produit les fiches),
+  aligné ensuite sur les noms de la base. **Pas d'expert métier Givaudan** (indisponible pendant le
+  hackathon). Les scores mesurent l'accord avec un analyste généraliste, pas la vérité terrain.
+- **Principe** : le pipeline n'écrit jamais d'annotation (sinon il s'évaluerait lui-même).
+- **Métriques** : précision et rappel du filtre, famille exacte, entreprises justifiées (raison +
+  URL), JSON valides, entreprises attendues retrouvées, hypothèses plausibles (notation humaine du
+  CSV).
+
+| Critère | V2 (`qwen3:8b` local) | V3 (Groq `gpt-oss-120b`, règles de l'étape 5) |
+|---|---|---|
+| Précision du filtre | 92,3 % | **100 %** |
+| Rappel du filtre | 92,3 % | 84,6 % |
+| Famille exacte | 91,7 % | 90,9 % |
+| Entreprises justifiées | 100 % (60/60) | 100 % (55/55) |
+| JSON valides | 100 % | 100 % (33/33) |
+| Entreprises attendues retrouvées | 36,7 % | **40,8 %** |
+| Hypothèses plausibles | 43 % (25/58) | en cours de notation (52 hypothèses) |
+
+**Limites à dire d'emblée** :
+
+1. **Petit échantillon** : 20 actualités ; une erreur = 5 à 8 points.
+2. **Titres modifiés** : en V3, `/analyze` relit le titre sur la page ; deux pages ont changé depuis
+   l'annotation (n10 cacao devenu « Cocoa Futures at Over 4-Month Low », n11). Le filtre n'a pas
+   changé, ses entrées oui.
+3. **Modèle changé** : V2 et V3 n'utilisent pas le même LLM ; l'écart mêle modèle et règles. Une
+   évaluation V3 avec `qwen3:8b` isole l'effet des règles (voir README, section 7).
+4. **Annotation sans expert métier**, et score mesuré sur le jeu qui a servi aux corrections
+   (optimiste) ; un jeu de test séparé reste à constituer.
+
+**Règles de l'étape 5** (V3) : 0 rejet pour « nombre absent des faits » (contrôle pas trop strict),
+2 faux rejets du « sens de variation » corrigés (la règle confondait « augmenter le dosage » et une
+hausse de prix), 5 fenêtres d'action remises à « inconnu » faute de date dans les faits.
+
+---
+
+## 6. Retours des commerciaux
+
+- **Stockage** : table `retours` (fiche, avis utile / pas utile, commentaire facultatif, profil
+  facultatif, date). Tous les avis sont conservés ; le **dernier** compte. `veille/repository.py`.
+- **Garde-fous** : aucune donnée personnelle (le profil est un ciblage, pas une personne) ; le
+  commentaire n'est **jamais** envoyé au LLM (aucun module LLM ne lit la table) ; l'interface
+  rappelle de ne saisir ni nom ni coordonnées ; refusé en mode démo (409).
+- **Exploitation actuelle** : KPI « taux de fiches utiles » ; page `/admin/retours` (avis,
+  commentaire, fiche) ; signalements de doublons comptés dans le calibrage du regroupement.
+- **Exploitation prévue** :
+  1. **ajuster les profils** (un commercial qui rejette toujours un type d'opportunité) ;
+  2. **ajuster les prompts et les règles** à partir des commentaires relus par l'équipe Data ;
+  3. **recalibrer le seuil du filtre** sur les fiches jugées inutiles (faux positifs) ;
+  4. à terme, **entraîner un classifieur** de pertinence sur les avis accumulés (quelques centaines
+     nécessaires), en remplacement ou en complément des embeddings.
+
+---
+
+## 7. Cadrage par pays
+
+- **Ce qui existe** : l'étape 3 extrait les pays où les produits sont touchés (codes ISO, `UE`,
+  `MONDE`) ; la base d'entreprises connaît leurs pays de commercialisation (nombre de produits par
+  pays, Open Food Facts) ; la jointure exige un pays commun quand l'actualité est localisée. GDELT
+  donne le pays du média (`sourcecountry`), aujourd'hui non utilisé.
+- **Évolution prévue** : un critère « pays » dans les profils (« mes clients en France et en
+  Allemagne »), appliqué à la restitution comme les autres critères.
+- **Pièges** :
+  1. **pays du média ≠ pays concerné** : un média américain parle d'une réglementation européenne ;
+     filtrer par `sourcecountry` ferait perdre l'essentiel ;
+  2. **origine des matières premières** : la récolte de cacao en Côte d'Ivoire touche les
+     chocolatiers du monde entier ; pour cette famille, le pays est un pays d'origine, pas un marché
+     (critère pays neutralisé, `veille/match.py`) ;
+  3. **impacts mondiaux** : une tendance ou une pénurie n'a pas de pays ; « MONDE » ne doit pas
+     exclure les profils localisés ;
+  4. **biais des données** : Open Food Facts est surtout alimenté en France, les autres pays sont
+     sous-représentés.
+
+---
+
+## 8. Scalabilité
+
+**Chiffres mesurés** (VERIFICATION.md, point f) :
+
+| Mesure | Valeur |
+|---|---|
+| Appels LLM par article analysé | 3 (4 si l'entreprise citée doit être imposée) ; 0 pour un article écarté |
+| Jetons par appel | ≈ 2 000 en entrée, ≈ 500 en sortie ; ≈ 7 500 par article |
+| Durée par article | Groq : 12 s (43 s avec pause de quota) ; Ollama local : 112 à 140 s |
+| Collecte réelle (01/12, 3 passages) | 133 collectés, 119 nouveaux, 36 retenus (30 %) |
+| File | 36 articles analysés en 77 min (bascules et attentes de quota comprises) |
+| Quotas Groq gratuits | 1 000 requêtes/jour, 8 000 jetons/min, quota journalier de jetons atteint en une après-midi |
+
+**Ce qui passe déjà à l'échelle** :
+
+- **une analyse pour tous les profils** : 100 commerciaux coûtent autant qu'un seul ;
+- **regroupement** : une analyse par événement, pas par article ;
+- **filtre sans LLM** : 70 % des articles sont écartés en millisecondes, sans appel payant ;
+- **fournisseur par configuration** : passer à une offre payante ou à un autre fournisseur =
+  changer `.env`, aucun code.
+
+**Goulots d'étranglement** :
+
+| Goulot | Pourquoi | Évolution |
+|---|---|---|
+| Quotas LLM | Offres gratuites : quelques dizaines d'articles par jour | API payante (≈ 7 500 jetons par article) |
+| Traitement en série | Une analyse à la fois (file unique) | Workers parallèles, file de messages |
+| GDELT | Limite de débit, refus depuis une IP partagée, réponses vides, 2 h 15 de retard | Source sous licence (agence, agrégateur payant) |
+| SQLite | Un seul écrivain, une seule machine | PostgreSQL |
+| Base d'entreprises | 45 groupes, échantillons Open Food Facts | CRM Givaudan (clients réels, contacts, historique) |
+| Machine locale | Mise en veille = collecte arrêtée | Serveur ou conteneur dans le cloud |
+
+---
+
+## 9. Le back-office
+
+- **À quoi il sert** : piloter la qualité de la veille et régler ce qui doit l'être (seuil de
+  regroupement), sans toucher au code.
+- **Qui l'utilise** : l'équipe Data uniquement. Jamais intégré à la plateforme des commerciaux ;
+  protégé par un jeton (`ADMIN_TOKEN`), puisque l'API peut être exposée via ngrok.
+- **Ce qu'il affiche** (menu commun) :
+  - `/admin` : KPI (cartes, courbes par jour, tableau, définitions) ;
+  - `/admin/sante` : passages de collecte, réponses des sources (articles, vide, refus), bascules et
+    appels LLM, file d'attente ;
+  - `/admin/clusters` : seuil appliqué et proposé, paires incertaines à annoter, doublons signalés ;
+  - `/admin/retours` : avis des commerciaux, commentaires, fiches concernées.
+
+## 10. Les KPI
+
+| KPI | Définition | Limite |
+|---|---|---|
+| Taux de pertinence | Articles retenus par le filtre / articles collectés | Dépend du seuil et des profils actifs |
+| Taux de correspondance | Actualités retenues et traitées avec ≥ 1 opportunité validée rattachée à une division / actualités retenues traitées | La file en attente n'est pas au dénominateur |
+| Entreprises avec opportunité | Entreprises distinctes avec ≥ 1 opportunité justifiée (raison + source) | Ne dit rien de la qualité de l'hypothèse |
+| Entreprises sourcées | Part des entreprises avec une source | Garde-fou : 100 % par construction |
+| Taux de fiches utiles | Fiches jugées utiles / fiches notées (dernier avis) | Seules les fiches lues et notées comptent |
+| Santé de la collecte | Articles par source, réponses GDELT (1re et 2e tentative), bascules et appels LLM, articles regroupés, fiches sur titre seul, file | Indicateurs techniques, pas de qualité |
+
+---
+
+## 11. Données et RGPD
+
+| Donnée | Source | Licence / conditions |
+|---|---|---|
+| Actualités | GDELT (libre, citer GDELT) ; Google News RSS en repli | Google News : usage non commercial ; source sous contrat nécessaire en production |
+| Texte des articles | Sites des médias | Lu en mémoire pour l'analyse, jamais republié ; fiches limitées à de courtes citations sourcées |
+| Entreprises | Open Food Facts, Open Beauty Facts | ODbL (attribution, partage à l'identique de la base dérivée) |
+
+- **Envoyé au LLM hébergé** : titre et texte d'**actualités publiques**, faits extraits, liste des
+  entreprises rattachées (issue de bases publiques). Le contenu des articles est encadré comme une
+  donnée, jamais exécuté comme une instruction.
+- **Jamais envoyé** : commentaires et avis des commerciaux, profils, texte saisi par un utilisateur
+  (un `texte` fourni à `/analyze` n'est utilisé qu'avec un LLM local), clés d'API.
+- **Formulation retenue** : analyse confiée à un fournisseur d'IA hébergé (Groq aujourd'hui,
+  Mistral en cible), sur des actualités publiques uniquement, sans donnée personnelle.
+- **En production** : offre payante avec engagement de non-réutilisation des données ;
+  entraînement sur les données désactivé dans la console du fournisseur.
+
+---
+
+## 12. Les 10 questions probables du jury
+
+1. **« Comment savez-vous qu'une actualité est pertinente ? »** — Par similarité sémantique entre son
+   titre et des descriptions types de 4 familles, au-dessus de 0,50 et au-dessus des
+   contre-exemples. Précision mesurée : 100 % en V3 sur 20 actualités, avec un rappel de 84,6 %.
+2. **« Le LLM n'invente-t-il pas des faits ou des clients ? »** — Les faits doivent être cités et la
+   citation retrouvée dans l'article ; les entreprises viennent d'une jointure déterministe, pas du
+   LLM ; toute hypothèse citant une entreprise ou un nombre absent des entrées est rejetée. 100 % des
+   entreprises ont une raison et une source.
+3. **« Pourquoi pas un LLM pour tout ? »** — Le filtre doit trier des centaines de titres en
+   secondes, de façon reproductible ; la jointure doit être vérifiable. Le LLM n'intervient que là où
+   il faut comprendre et rédiger (3 appels par article retenu).
+4. **« Vos 20 actualités suffisent-elles ? »** — Non pour optimiser, oui pour détecter les défauts :
+   elles ont révélé le contresens sur les prix, les hypothèses hors métier, les fenêtres d'action
+   fausses, que les règles de l'étape 5 corrigent. Un jeu de test séparé annoté par Givaudan est la
+   prochaine étape.
+5. **« Qui a annoté, et est-ce fiable ? »** — Un LLM indépendant du pipeline, sans expert métier :
+   nous le disons dans le README. C'est un accord avec un généraliste ; les retours des commerciaux
+   prendront le relais.
+6. **« Combien ça coûte, combien ça tient ? »** — ≈ 7 500 jetons par article analysé, 3 appels ;
+   70 % des articles écartés sans LLM ; une seule analyse pour tous les profils et par événement.
+   Le goulot est le quota gratuit, levé par une offre payante.
+7. **« Et les données personnelles ? »** — Aucune : actualités publiques et bases publiques vers le
+   LLM ; les commentaires des commerciaux ne quittent jamais la base.
+8. **« Comment le système s'améliore-t-il ? »** — Avis des commerciaux (fiches utiles), annotation
+   des paires et doublons (seuil de regroupement), puis ajustement des profils, des prompts, du
+   seuil, et à terme un classifieur entraîné sur ces avis.
+9. **« Pourquoi une fiche affiche-t-elle "inconnu" ? »** — Parce que le système préfère dire qu'il ne
+   sait pas : une fenêtre d'action sans date dans les faits devient « inconnu » au lieu d'être
+   devinée ; la confiance est plafonnée à « moyen » si seul le titre a été lu.
+10. **« Que faut-il pour passer en production ? »** — Une source d'actualités sous licence, une API
+    LLM payante, un serveur (la collecte s'arrête si la machine se met en veille), PostgreSQL, le CRM
+    à la place d'Open Food Facts, et un jeu d'évaluation annoté par les experts.
+
+---
+
+## 13. Commandes pour la démo
+
+```bash
+cd hackathon_data_app && source .venv/bin/activate
+
+# Vérifier l'environnement (Ollama, bge-m3, clés LLM présentes)
+python -m veille.check_env
+
+# Démo fiable, sans réseau ni LLM : jeu figé (data/demo/)
+DEMO_MODE=true caffeinate -i python -m veille.api      # http://localhost:8001/docs
+
+# Pipeline réel (LLM hébergé, collecte continue)
+CONTINUOUS_MODE=true caffeinate -i python -m veille.api
+
+# Back-office : ouvrir une fois dans le navigateur (le jeton est dans .env, ADMIN_TOKEN)
+open "http://localhost:8001/admin?token=$(grep '^ADMIN_TOKEN=' .env | cut -d= -f2-)"
+
+# Exemples d'appels
+curl -s "http://localhost:8001/report?limite=3"
+curl -s -X POST http://localhost:8001/analyze -H 'Content-Type: application/json' -d '{"url": "<url d’article>"}'
+
+# Exposer l'API (autre terminal) ; ajouter l'en-tête ngrok-skip-browser-warning: 1 aux appels
+ngrok http 8001
+```
+
+`caffeinate -i` (macOS) empêche la mise en veille pendant la démo. Le mode démo renvoie 409 aux
+avis des commerciaux (fiches figées, non stockées) : le dire si on montre ce bouton.
+
+---
+
+## 14. Visite guidée du code (pour s'entraîner)
+
+Une étape à la fois, sur un article réel. Commandes utiles :
+
+| Étape | Commande ou point d'entrée |
+|---|---|
+| 2. Filtre | `python -m veille.filter "Le prix du cacao s'envole"` (scores par famille) |
+| 1 à 5 | `POST /analyze` avec une URL : la réponse contient `filtre`, `analyse` (faits, impact), `entreprises`, `fiches` et `diagnostic` (appels LLM, rejets) |
+| 4. Jointure | `veille/match.py`, `match()` : lire la `raison` de chaque entreprise |
+| 5. Règles | `tests/test_rules5.py` : un test par règle, dont le cas n03 |
+| Regroupement | `tests/test_cluster.py`, `/admin/clusters` |
+| Continu | `python -m veille.worker --once` (un passage, vide la file) |
