@@ -1,0 +1,2869 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Veille par impact — API",
+        "description": "Brique Data du hackathon Givaudan (thématique 01). Détecte les actualités qui impactent les produits des clients **sans forcément les citer**, puis propose des hypothèses d'opportunités sourcées.\n\nPipeline : **1. collecte** (GDELT) → **2. filtre** (embeddings, sans LLM) → **3. analyse implicite** (LLM) → **4. jointure entreprises** (déterministe) → **5. hypothèses d'opportunités** (LLM).\n\nChaque fiche contient ses `sources` (article + base d'entreprises). Les champs `faits` sont vérifiables ; `chaine_impact` et `opportunite` sont des hypothèses avec une `confiance`.\n\n**Mode dummy** : ajoutez `?dummy=true` à n'importe quel endpoint (ou `DUMMY_MODE=true`) pour obtenir une réponse factice conforme au contrat.\n\n**Via ngrok** : ajoutez l'en-tête `ngrok-skip-browser-warning: 1` aux appels programmatiques.",
+        "version": "2.0.0"
+    },
+    "paths": {
+        "/health": {
+            "get": {
+                "tags": [
+                    "système"
+                ],
+                "summary": "Health",
+                "description": "État du service : Ollama, modèles, mode actif, réglages effectifs (sans secret).",
+                "operationId": "health_health_get",
+                "parameters": [
+                    {
+                        "name": "dummy",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "boolean",
+                            "description": "Ignoré : présent pour l'homogénéité des appels.",
+                            "default": false,
+                            "title": "Dummy"
+                        },
+                        "description": "Ignoré : présent pour l'homogénéité des appels."
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HealthResponse"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/analyze": {
+            "post": {
+                "tags": [
+                    "veille"
+                ],
+                "summary": "Analyze",
+                "description": "Analyse **une** actualité (objet `actualite` ou simple `url`) à travers les étapes 2 à 5.\n\nSi le filtre l'écarte, la réponse contient le score mais pas d'analyse (sauf `forcer=true`).",
+                "operationId": "analyze_analyze_post",
+                "parameters": [
+                    {
+                        "name": "dummy",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "boolean",
+                            "description": "Réponse factice conforme au contrat.",
+                            "default": false,
+                            "title": "Dummy"
+                        },
+                        "description": "Réponse factice conforme au contrat."
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AnalyzeRequest"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AnalyzeResponse"
+                                },
+                                "example": {
+                                    "mode": "dummy",
+                                    "actualite": {
+                                        "id": "dummy-0001",
+                                        "titre": "[DUMMY] Un pays européen relève la taxe sur les boissons sucrées en 2027",
+                                        "url": "https://example.org/dummy/article",
+                                        "media": "example.org",
+                                        "date": "2026-11-12T08:00:00Z",
+                                        "langue": "french",
+                                        "pays_media": "FR",
+                                        "source_api": "dummy"
+                                    },
+                                    "filtre": {
+                                        "retenue": true,
+                                        "famille": "reglementation_sensorielle",
+                                        "score": 0.71,
+                                        "seuil": 0.55,
+                                        "scores_par_famille": {
+                                            "reglementation_sensorielle": 0.71,
+                                            "matieres_premieres_aromatiques": 0.48,
+                                            "tendances_gout_odorat": 0.52,
+                                            "mouvements_entreprises_ff": 0.39
+                                        },
+                                        "visee": true
+                                    },
+                                    "analyse": {
+                                        "faits": [
+                                            {
+                                                "enonce": "[DUMMY] Une taxe plus élevée s'appliquera aux boissons contenant plus de 5 g de sucre / 100 ml.",
+                                                "citation": "[DUMMY] « le barème sera relevé au 1er janvier 2027 »",
+                                                "source_url": "https://example.org/dummy/article"
+                                            }
+                                        ],
+                                        "hypotheses": {
+                                            "resume": "[DUMMY] Les fabricants de boissons vont chercher à réduire le sucre sans perdre le goût.",
+                                            "chaine_impact": [
+                                                {
+                                                    "fait": "[DUMMY] Taxe relevée au-delà de 5 g de sucre / 100 ml.",
+                                                    "consequence": "Reformulation des boissons sucrées pour passer sous le seuil.",
+                                                    "impact_sensoriel": "Perte de rondeur et de sucrosité à compenser (modulateurs de goût, arômes)."
+                                                }
+                                            ],
+                                            "categories_produits": [
+                                                "boissons"
+                                            ],
+                                            "pays": [
+                                                "FR"
+                                            ],
+                                            "ingredients_notes": [
+                                                "sucre",
+                                                "édulcorants"
+                                            ],
+                                            "confiance": "moyen"
+                                        }
+                                    },
+                                    "entreprises": [
+                                        {
+                                            "nom": "[DUMMY] Exemple Agro SA",
+                                            "raison": "Catégorie « boissons » commune ; pays FR commun.",
+                                            "source": "https://example.org/dummy/base-entreprises/exemple-agro",
+                                            "categories": [
+                                                "boissons"
+                                            ],
+                                            "pays": [
+                                                "FR"
+                                            ],
+                                            "score": 2.0
+                                        }
+                                    ],
+                                    "fiches": [
+                                        {
+                                            "id": "dummy-0001--exemple-agro",
+                                            "signal": {
+                                                "titre": "[DUMMY] Un pays européen relève la taxe sur les boissons sucrées en 2027",
+                                                "media": "example.org",
+                                                "date": "2026-11-12T08:00:00Z",
+                                                "url": "https://example.org/dummy/article"
+                                            },
+                                            "famille": "reglementation_sensorielle",
+                                            "score_filtre": 0.71,
+                                            "ce_que_ca_implique": "[DUMMY] Les fabricants de boissons vont chercher à réduire le sucre sans perdre le goût.",
+                                            "faits": [
+                                                {
+                                                    "enonce": "[DUMMY] Une taxe plus élevée s'appliquera aux boissons contenant plus de 5 g de sucre / 100 ml.",
+                                                    "citation": "[DUMMY] « le barème sera relevé au 1er janvier 2027 »",
+                                                    "source_url": "https://example.org/dummy/article"
+                                                }
+                                            ],
+                                            "chaine_impact": [
+                                                {
+                                                    "fait": "[DUMMY] Taxe relevée au-delà de 5 g de sucre / 100 ml.",
+                                                    "consequence": "Reformulation des boissons sucrées pour passer sous le seuil.",
+                                                    "impact_sensoriel": "Perte de rondeur et de sucrosité à compenser (modulateurs de goût, arômes)."
+                                                }
+                                            ],
+                                            "entreprise": {
+                                                "nom": "[DUMMY] Exemple Agro SA",
+                                                "raison": "Catégorie « boissons » commune ; pays FR commun.",
+                                                "source": "https://example.org/dummy/base-entreprises/exemple-agro",
+                                                "categories": [
+                                                    "boissons"
+                                                ],
+                                                "pays": [
+                                                    "FR"
+                                                ],
+                                                "score": 2.0
+                                            },
+                                            "opportunite": {
+                                                "entreprise": "[DUMMY] Exemple Agro SA",
+                                                "type_opportunite": "reformulation",
+                                                "division_givaudan": "Taste & Wellbeing",
+                                                "hypothese": "[DUMMY] Proposer des solutions de réduction de sucre pour les gammes de boissons concernées.",
+                                                "fenetre_action": "avant l'entrée en vigueur (janvier 2027)",
+                                                "question_client": "[DUMMY] Quelles références de votre gamme dépassent aujourd'hui 5 g de sucre / 100 ml ?",
+                                                "faits_utilises": [
+                                                    0
+                                                ],
+                                                "confiance": "moyen"
+                                            },
+                                            "question_a_poser": "[DUMMY] Quelles références de votre gamme dépassent aujourd'hui 5 g de sucre / 100 ml ?",
+                                            "confiance": "moyen",
+                                            "sources": [
+                                                {
+                                                    "type": "article",
+                                                    "libelle": "example.org — [DUMMY] Un pays européen relève la taxe sur les boissons sucrées en 2027",
+                                                    "url": "https://example.org/dummy/article"
+                                                },
+                                                {
+                                                    "type": "base_entreprises",
+                                                    "libelle": "Référence [DUMMY] Exemple Agro SA",
+                                                    "url": "https://example.org/dummy/base-entreprises/exemple-agro"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "diagnostic": {
+                                        "json_valides": 3,
+                                        "json_invalides": 0,
+                                        "rejets_validation": [],
+                                        "erreurs": [],
+                                        "duree_s": 0.0,
+                                        "llm_fournisseurs": {},
+                                        "bascules_llm": []
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Requête invalide (ni `actualite` ni `url`, ou les deux)."
+                    },
+                    "502": {
+                        "description": "Ollama ou la source d'actualité a échoué."
+                    }
+                }
+            }
+        },
+        "/opportunities": {
+            "get": {
+                "tags": [
+                    "veille"
+                ],
+                "summary": "Opportunities",
+                "description": "Pipeline complet sur une requête et une période : collecte → filtre → analyse → jointure → hypothèses.\n\nEn mode live, compter environ une minute par actualité analysée (LLM local). En mode démo, la réponse\nfigée est renvoyée telle quelle (les paramètres sont ignorés).",
+                "operationId": "opportunities_opportunities_get",
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Mots-clés GDELT. Vide : requêtes par défaut des 4 familles.",
+                            "examples": [
+                                "édulcorant"
+                            ],
+                            "title": "Q"
+                        },
+                        "description": "Mots-clés GDELT. Vide : requêtes par défaut des 4 familles."
+                    },
+                    {
+                        "name": "periode",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^\\d+(min|h|d|w|m)$",
+                            "description": "Fenêtre GDELT : 24h, 3d, 7d, 2w…",
+                            "default": "7d",
+                            "title": "Periode"
+                        },
+                        "description": "Fenêtre GDELT : 24h, 3d, 7d, 2w…"
+                    },
+                    {
+                        "name": "langues",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Ex. `french,english`. Défaut : NEWS_LANGUAGES.",
+                            "title": "Langues"
+                        },
+                        "description": "Ex. `french,english`. Défaut : NEWS_LANGUAGES."
+                    },
+                    {
+                        "name": "max_articles",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 250,
+                            "minimum": 1,
+                            "description": "Articles collectés par requête et par langue.",
+                            "default": 50,
+                            "title": "Max Articles"
+                        },
+                        "description": "Articles collectés par requête et par langue."
+                    },
+                    {
+                        "name": "max_fiches",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 100,
+                            "minimum": 1,
+                            "default": 20,
+                            "title": "Max Fiches"
+                        }
+                    },
+                    {
+                        "name": "max_actualites",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 30,
+                            "minimum": 1,
+                            "description": "Actualités retenues analysées par le LLM. Les autres restent comptées dans `nb_retenues`.",
+                            "default": 5,
+                            "title": "Max Actualites"
+                        },
+                        "description": "Actualités retenues analysées par le LLM. Les autres restent comptées dans `nb_retenues`."
+                    },
+                    {
+                        "name": "profil_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Ne renvoie que les fiches de ce profil (voir /profiles). Vide : toutes les fiches.",
+                            "examples": [
+                                "tout"
+                            ],
+                            "title": "Profil Id"
+                        },
+                        "description": "Ne renvoie que les fiches de ce profil (voir /profiles). Vide : toutes les fiches."
+                    },
+                    {
+                        "name": "dummy",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "boolean",
+                            "description": "Réponse factice conforme au contrat.",
+                            "default": false,
+                            "title": "Dummy"
+                        },
+                        "description": "Réponse factice conforme au contrat."
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/OpportunitiesResponse"
+                                },
+                                "example": {
+                                    "mode": "dummy",
+                                    "requete": "édulcorant",
+                                    "periode": "7d",
+                                    "langues": [
+                                        "french"
+                                    ],
+                                    "genere_le": "2026-12-02T01:19:09.740003Z",
+                                    "nb_collectees": 42,
+                                    "nb_retenues": 1,
+                                    "fiches": [
+                                        {
+                                            "id": "dummy-0001--exemple-agro",
+                                            "signal": {
+                                                "titre": "[DUMMY] Un pays européen relève la taxe sur les boissons sucrées en 2027",
+                                                "media": "example.org",
+                                                "date": "2026-11-12T08:00:00Z",
+                                                "url": "https://example.org/dummy/reglementation-edulcorant"
+                                            },
+                                            "famille": "reglementation_sensorielle",
+                                            "score_filtre": 0.71,
+                                            "ce_que_ca_implique": "[DUMMY] Les fabricants de boissons vont chercher à réduire le sucre sans perdre le goût.",
+                                            "faits": [
+                                                {
+                                                    "enonce": "[DUMMY] Une taxe plus élevée s'appliquera aux boissons contenant plus de 5 g de sucre / 100 ml.",
+                                                    "citation": "[DUMMY] « le barème sera relevé au 1er janvier 2027 »",
+                                                    "source_url": "https://example.org/dummy/reglementation-edulcorant"
+                                                }
+                                            ],
+                                            "chaine_impact": [
+                                                {
+                                                    "fait": "[DUMMY] Taxe relevée au-delà de 5 g de sucre / 100 ml.",
+                                                    "consequence": "Reformulation des boissons sucrées pour passer sous le seuil.",
+                                                    "impact_sensoriel": "Perte de rondeur et de sucrosité à compenser (modulateurs de goût, arômes)."
+                                                }
+                                            ],
+                                            "entreprise": {
+                                                "nom": "[DUMMY] Exemple Agro SA",
+                                                "raison": "Catégorie « boissons » commune ; pays FR commun.",
+                                                "source": "https://example.org/dummy/base-entreprises/exemple-agro",
+                                                "categories": [
+                                                    "boissons"
+                                                ],
+                                                "pays": [
+                                                    "FR"
+                                                ],
+                                                "score": 2.0
+                                            },
+                                            "opportunite": {
+                                                "entreprise": "[DUMMY] Exemple Agro SA",
+                                                "type_opportunite": "reformulation",
+                                                "division_givaudan": "Taste & Wellbeing",
+                                                "hypothese": "[DUMMY] Proposer des solutions de réduction de sucre pour les gammes de boissons concernées.",
+                                                "fenetre_action": "avant l'entrée en vigueur (janvier 2027)",
+                                                "question_client": "[DUMMY] Quelles références de votre gamme dépassent aujourd'hui 5 g de sucre / 100 ml ?",
+                                                "faits_utilises": [
+                                                    0
+                                                ],
+                                                "confiance": "moyen"
+                                            },
+                                            "question_a_poser": "[DUMMY] Quelles références de votre gamme dépassent aujourd'hui 5 g de sucre / 100 ml ?",
+                                            "confiance": "moyen",
+                                            "sources": [
+                                                {
+                                                    "type": "article",
+                                                    "libelle": "example.org — [DUMMY] Un pays européen relève la taxe sur les boissons sucrées en 2027",
+                                                    "url": "https://example.org/dummy/reglementation-edulcorant"
+                                                },
+                                                {
+                                                    "type": "base_entreprises",
+                                                    "libelle": "Référence [DUMMY] Exemple Agro SA",
+                                                    "url": "https://example.org/dummy/base-entreprises/exemple-agro"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "diagnostic": {
+                                        "json_valides": 3,
+                                        "json_invalides": 0,
+                                        "rejets_validation": [],
+                                        "erreurs": [],
+                                        "duree_s": 0.0,
+                                        "llm_fournisseurs": {},
+                                        "bascules_llm": []
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "502": {
+                        "description": "Ollama ou GDELT a échoué."
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/report": {
+            "get": {
+                "tags": [
+                    "veille"
+                ],
+                "summary": "Report",
+                "description": "Fiches déjà calculées (collecte continue + appels à la demande), sans relancer le pipeline.\n\nLecture seule et instantanée. En mode démo : les fiches du jeu figé.",
+                "operationId": "report_report_get",
+                "parameters": [
+                    {
+                        "name": "profil_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Ne renvoie que les fiches de ce profil.",
+                            "examples": [
+                                "tout"
+                            ],
+                            "title": "Profil Id"
+                        },
+                        "description": "Ne renvoie que les fiches de ce profil."
+                    },
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Date du signal ≥ debut (ISO 8601).",
+                            "examples": [
+                                "2026-11-01"
+                            ],
+                            "title": "Debut"
+                        },
+                        "description": "Date du signal ≥ debut (ISO 8601)."
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Date du signal ≤ fin (ISO 8601).",
+                            "examples": [
+                                "2026-12-31"
+                            ],
+                            "title": "Fin"
+                        },
+                        "description": "Date du signal ≤ fin (ISO 8601)."
+                    },
+                    {
+                        "name": "limite",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "maximum": 1000,
+                            "minimum": 1,
+                            "default": 100,
+                            "title": "Limite"
+                        }
+                    },
+                    {
+                        "name": "dummy",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "boolean",
+                            "description": "Réponse factice conforme au contrat.",
+                            "default": false,
+                            "title": "Dummy"
+                        },
+                        "description": "Réponse factice conforme au contrat."
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ReportResponse"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/opportunities/{fiche_id}/feedback": {
+            "post": {
+                "tags": [
+                    "veille"
+                ],
+                "summary": "Feedback",
+                "description": "Avis d'un commercial sur une fiche (`id` d'une fiche de /report ou /opportunities) : utile ou non.\n\nAlimente le KPI « fiches jugées utiles » (dernier avis par fiche). Aucune donnée personnelle n'est\nstockée en dehors d'un identifiant de profil facultatif ; le commentaire n'est jamais envoyé au LLM.",
+                "operationId": "feedback_opportunities__fiche_id__feedback_post",
+                "parameters": [
+                    {
+                        "name": "fiche_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "title": "Fiche Id"
+                        }
+                    },
+                    {
+                        "name": "dummy",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "boolean",
+                            "description": "Réponse factice.",
+                            "default": false,
+                            "title": "Dummy"
+                        },
+                        "description": "Réponse factice."
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RetourEntree"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RetourReponse"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Fiche ou profil inconnu."
+                    },
+                    "409": {
+                        "description": "Mode démo : les fiches figées ne sont pas en base."
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/kpis": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Kpis",
+                "description": "KPI par jour et sur la période : pertinence, correspondance actualité / offre, entreprises,\nfiches utiles, et santé de la collecte (sources, réponses GDELT, bascules LLM, file d'attente).\nLes définitions et limites de chaque KPI sont renvoyées dans `definitions`.",
+                "operationId": "admin_kpis_admin_kpis_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Début (ISO 8601). Défaut : fin − 30 jours.",
+                            "examples": [
+                                "2026-11-01"
+                            ],
+                            "title": "Debut"
+                        },
+                        "description": "Début (ISO 8601). Défaut : fin − 30 jours."
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "description": "Fin (ISO 8601, une date seule couvre la journée). Défaut : maintenant.",
+                            "examples": [
+                                "2026-12-01"
+                            ],
+                            "title": "Fin"
+                        },
+                        "description": "Fin (ISO 8601, une date seule couvre la journée). Défaut : maintenant."
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/KpiResponse"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Page",
+                "description": "Page HTML autonome (tableau + courbes par jour), sans dépendance externe.",
+                "operationId": "admin_page_admin_get",
+                "parameters": [
+                    {
+                        "name": "debut",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Debut"
+                        }
+                    },
+                    {
+                        "name": "fin",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string",
+                                    "format": "date-time"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "title": "Fin"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "text/html": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/clusters": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Clusters Page",
+                "description": "Paires incertaines à annoter (même événement / différent), proposition du LLM, seuil proposé\net bouton « appliquer ce seuil ». Page autonome.",
+                "operationId": "admin_clusters_page_admin_clusters_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "text/html": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/clusters/data": {
+            "get": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Clusters Data",
+                "description": "Même contenu que la page, en JSON : seuil appliqué, seuil proposé, paires à annoter.",
+                "operationId": "admin_clusters_data_admin_clusters_data_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/clusters/avis": {
+            "post": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Clusters Avis",
+                "description": "Avis humain sur une paire (source = « humain », prioritaire sur l'avis du LLM).",
+                "operationId": "admin_clusters_avis_admin_clusters_avis_post",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AvisPaire"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "204": {
+                        "description": "Successful Response"
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/admin/clusters/seuil": {
+            "post": {
+                "tags": [
+                    "back-office"
+                ],
+                "summary": "Admin Clusters Seuil",
+                "description": "Applique un seuil de regroupement (action explicite : jamais automatique).",
+                "operationId": "admin_clusters_seuil_admin_clusters_seuil_post",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/SeuilRegroupement"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/opportunities/{fiche_id}/doublon": {
+            "post": {
+                "tags": [
+                    "veille"
+                ],
+                "summary": "Doublon",
+                "description": "Signale que deux fiches décrivent le même événement. Crée une paire annotée « même\névénement » (source = humain), utilisée pour calibrer le seuil de regroupement.",
+                "operationId": "doublon_opportunities__fiche_id__doublon_post",
+                "parameters": [
+                    {
+                        "name": "fiche_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "title": "Fiche Id"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Doublon"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Fiche inconnue."
+                    },
+                    "422": {
+                        "description": "Même article."
+                    }
+                }
+            }
+        },
+        "/profiles": {
+            "get": {
+                "tags": [
+                    "profils"
+                ],
+                "summary": "List Profiles",
+                "description": "Tous les profils (le profil « tout », sans restriction, existe toujours).",
+                "operationId": "list_profiles_profiles_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "items": {
+                                        "$ref": "#/components/schemas/ProfilCiblage"
+                                    },
+                                    "type": "array",
+                                    "title": "Response List Profiles Profiles Get"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "profils"
+                ],
+                "summary": "Create Profile",
+                "description": "Crée un profil. Listes vides = aucune restriction sur ce critère. Aucune donnée personnelle.",
+                "operationId": "create_profile_profiles_post",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ProfilCiblageEntree"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "201": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ProfilCiblage"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/profiles/{profil_id}": {
+            "get": {
+                "tags": [
+                    "profils"
+                ],
+                "summary": "Get Profile",
+                "operationId": "get_profile_profiles__profil_id__get",
+                "parameters": [
+                    {
+                        "name": "profil_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "title": "Profil Id"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ProfilCiblage"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "profils"
+                ],
+                "summary": "Update Profile",
+                "description": "Remplace un profil (y compris « tout », qu'on peut désactiver avec `actif: false`).",
+                "operationId": "update_profile_profiles__profil_id__put",
+                "parameters": [
+                    {
+                        "name": "profil_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "title": "Profil Id"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ProfilCiblageEntree"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ProfilCiblage"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "profils"
+                ],
+                "summary": "Delete Profile",
+                "operationId": "delete_profile_profiles__profil_id__delete",
+                "parameters": [
+                    {
+                        "name": "profil_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "title": "Profil Id"
+                        }
+                    }
+                ],
+                "responses": {
+                    "204": {
+                        "description": "Successful Response"
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Actualite": {
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "title": "Id",
+                        "description": "Identifiant stable (hash de l'URL normalisée)."
+                    },
+                    "titre": {
+                        "type": "string",
+                        "title": "Titre"
+                    },
+                    "url": {
+                        "type": "string",
+                        "title": "Url"
+                    },
+                    "media": {
+                        "type": "string",
+                        "title": "Media",
+                        "description": "Nom de domaine du média.",
+                        "default": "inconnu"
+                    },
+                    "date": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Date",
+                        "description": "Date de publication (UTC) si connue."
+                    },
+                    "langue": {
+                        "type": "string",
+                        "title": "Langue",
+                        "description": "Langue de l'article (french, english…).",
+                        "default": "inconnu"
+                    },
+                    "pays_media": {
+                        "type": "string",
+                        "title": "Pays Media",
+                        "description": "Pays du média selon la source.",
+                        "default": "inconnu"
+                    },
+                    "description": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Description",
+                        "description": "Chapeau / description si la source le fournit."
+                    },
+                    "source_api": {
+                        "type": "string",
+                        "enum": [
+                            "gdelt",
+                            "googlenews",
+                            "gnews",
+                            "manuel",
+                            "demo",
+                            "dummy"
+                        ],
+                        "title": "Source Api",
+                        "default": "manuel"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "id",
+                    "titre",
+                    "url"
+                ],
+                "title": "Actualite",
+                "description": "Une actualité telle que collectée (ou fournie à /analyze)."
+            },
+            "ActualiteEntree": {
+                "properties": {
+                    "titre": {
+                        "type": "string",
+                        "minLength": 3,
+                        "title": "Titre"
+                    },
+                    "url": {
+                        "type": "string",
+                        "maxLength": 2083,
+                        "minLength": 1,
+                        "format": "uri",
+                        "title": "Url"
+                    },
+                    "media": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Media"
+                    },
+                    "date": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Date"
+                    },
+                    "langue": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Langue"
+                    },
+                    "texte": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Texte",
+                        "description": "Texte de l'article ; sinon il est récupéré depuis l'URL."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "titre",
+                    "url"
+                ],
+                "title": "ActualiteEntree",
+                "description": "Actualité fournie directement (tous les champs sauf titre et url sont optionnels)."
+            },
+            "Analyse": {
+                "properties": {
+                    "faits": {
+                        "items": {
+                            "$ref": "#/components/schemas/Fait"
+                        },
+                        "type": "array",
+                        "title": "Faits"
+                    },
+                    "hypotheses": {
+                        "$ref": "#/components/schemas/AnalyseImpact"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "faits",
+                    "hypotheses"
+                ],
+                "title": "Analyse",
+                "description": "Analyse complète d'une actualité (3a + 3b)."
+            },
+            "AnalyseImpact": {
+                "properties": {
+                    "resume": {
+                        "type": "string",
+                        "title": "Resume",
+                        "description": "Ce que ça implique, en une ou deux phrases.",
+                        "default": "inconnu"
+                    },
+                    "chaine_impact": {
+                        "items": {
+                            "$ref": "#/components/schemas/MaillonImpact"
+                        },
+                        "type": "array",
+                        "title": "Chaine Impact"
+                    },
+                    "categories_produits": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Categories Produits",
+                        "description": "Ex. boissons, confiserie, parfumerie fine."
+                    },
+                    "pays": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Pays",
+                        "description": "Codes ISO 3166-1 alpha-2 ou noms de pays."
+                    },
+                    "ingredients_notes": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Ingredients Notes",
+                        "description": "Ingrédients / notes touchés (vanille, menthe…)."
+                    },
+                    "confiance": {
+                        "type": "string",
+                        "enum": [
+                            "élevé",
+                            "moyen",
+                            "spéculatif",
+                            "inconnu"
+                        ],
+                        "title": "Confiance",
+                        "default": "inconnu"
+                    }
+                },
+                "type": "object",
+                "title": "AnalyseImpact",
+                "description": "Sortie de l'appel 3b : hypothèses d'impact, toujours qualifiées."
+            },
+            "AnalyzeRequest": {
+                "properties": {
+                    "actualite": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/components/schemas/ActualiteEntree"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ]
+                    },
+                    "url": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "maxLength": 2083,
+                                "minLength": 1,
+                                "format": "uri"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Url",
+                        "description": "Raccourci : seule l'URL est fournie, le titre est récupéré."
+                    },
+                    "forcer": {
+                        "type": "boolean",
+                        "title": "Forcer",
+                        "description": "Analyser même si le filtre écarte l'actualité.",
+                        "default": false
+                    }
+                },
+                "type": "object",
+                "title": "AnalyzeRequest",
+                "examples": [
+                    {
+                        "actualite": {
+                            "langue": "french",
+                            "titre": "L'UE restreint l'usage d'un allergène parfumant dans les cosmétiques",
+                            "url": "https://example.org/article-ue-allergenes"
+                        }
+                    },
+                    {
+                        "url": "https://example.org/article-cacao-prix"
+                    }
+                ]
+            },
+            "AnalyzeResponse": {
+                "properties": {
+                    "mode": {
+                        "type": "string",
+                        "enum": [
+                            "live",
+                            "demo",
+                            "dummy"
+                        ],
+                        "title": "Mode"
+                    },
+                    "actualite": {
+                        "$ref": "#/components/schemas/Actualite"
+                    },
+                    "filtre": {
+                        "$ref": "#/components/schemas/ResultatFiltre"
+                    },
+                    "analyse": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/components/schemas/Analyse"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Absente si l'actualité est écartée par le filtre."
+                    },
+                    "entreprises": {
+                        "items": {
+                            "$ref": "#/components/schemas/EntrepriseConcernee"
+                        },
+                        "type": "array",
+                        "title": "Entreprises"
+                    },
+                    "fiches": {
+                        "items": {
+                            "$ref": "#/components/schemas/FicheOpportunite"
+                        },
+                        "type": "array",
+                        "title": "Fiches"
+                    },
+                    "diagnostic": {
+                        "$ref": "#/components/schemas/Diagnostic"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "mode",
+                    "actualite",
+                    "filtre"
+                ],
+                "title": "AnalyzeResponse"
+            },
+            "AvisPaire": {
+                "properties": {
+                    "cle": {
+                        "type": "string",
+                        "title": "Cle",
+                        "description": "Clé de la paire (ids des deux articles, triés, séparés par « | »)."
+                    },
+                    "meme": {
+                        "type": "boolean",
+                        "title": "Meme",
+                        "description": "True : même événement ; False : événements différents."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "cle",
+                    "meme"
+                ],
+                "title": "AvisPaire",
+                "examples": [
+                    {
+                        "cle": "3f1a…|9b2c…",
+                        "meme": true
+                    }
+                ]
+            },
+            "Diagnostic": {
+                "properties": {
+                    "json_valides": {
+                        "type": "integer",
+                        "title": "Json Valides",
+                        "default": 0
+                    },
+                    "json_invalides": {
+                        "type": "integer",
+                        "title": "Json Invalides",
+                        "default": 0
+                    },
+                    "rejets_validation": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Rejets Validation",
+                        "description": "Sorties LLM rejetées et pourquoi."
+                    },
+                    "erreurs": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Erreurs"
+                    },
+                    "texte_analyse": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "enum": [
+                                    "article",
+                                    "titre",
+                                    "fourni"
+                                ]
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Texte Analyse",
+                        "description": "Ce que le LLM a lu : texte de l'article, titre seul (confiance plafonnée à « moyen ») ou texte fourni."
+                    },
+                    "duree_s": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Duree S"
+                    },
+                    "llm_fournisseurs": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Llm Fournisseurs",
+                        "description": "Appels LLM validés par fournisseur:modèle (traçabilité de la bascule)."
+                    },
+                    "bascules_llm": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Bascules Llm",
+                        "description": "Bascules vers un fournisseur de secours, et pourquoi."
+                    }
+                },
+                "type": "object",
+                "title": "Diagnostic",
+                "description": "Traçabilité technique, utile à l'évaluation."
+            },
+            "Doublon": {
+                "properties": {
+                    "fiche_id": {
+                        "type": "string",
+                        "title": "Fiche Id",
+                        "description": "Fiche qui décrit le même événement que celle de l'URL."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "fiche_id"
+                ],
+                "title": "Doublon",
+                "examples": [
+                    {
+                        "fiche_id": "9b2c4e…--nestle"
+                    }
+                ]
+            },
+            "EntrepriseConcernee": {
+                "properties": {
+                    "nom": {
+                        "type": "string",
+                        "title": "Nom"
+                    },
+                    "raison": {
+                        "type": "string",
+                        "title": "Raison",
+                        "description": "Pourquoi elle est rattachée (critères de jointure qui ont matché)."
+                    },
+                    "source": {
+                        "type": "string",
+                        "title": "Source",
+                        "description": "URL de la donnée de référence qui justifie le rattachement."
+                    },
+                    "categories": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Categories"
+                    },
+                    "pays": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Pays"
+                    },
+                    "score": {
+                        "type": "number",
+                        "title": "Score",
+                        "description": "Score de jointure (plus haut = plus pertinent)."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "nom",
+                    "raison",
+                    "source",
+                    "score"
+                ],
+                "title": "EntrepriseConcernee"
+            },
+            "Fait": {
+                "properties": {
+                    "enonce": {
+                        "type": "string",
+                        "title": "Enonce",
+                        "description": "Le fait, reformulé en français."
+                    },
+                    "citation": {
+                        "type": "string",
+                        "title": "Citation",
+                        "description": "Extrait de l'article qui l'établit.",
+                        "default": "inconnu"
+                    },
+                    "source_url": {
+                        "type": "string",
+                        "title": "Source Url",
+                        "description": "URL de l'article dont provient le fait."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "enonce",
+                    "source_url"
+                ],
+                "title": "Fait",
+                "description": "Fait vérifiable, présent dans l'article."
+            },
+            "FicheOpportunite": {
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "title": "Id"
+                    },
+                    "signal": {
+                        "$ref": "#/components/schemas/Signal"
+                    },
+                    "famille": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "enum": [
+                                    "reglementation_sensorielle",
+                                    "matieres_premieres_aromatiques",
+                                    "tendances_gout_odorat",
+                                    "mouvements_entreprises_ff"
+                                ]
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Famille"
+                    },
+                    "score_filtre": {
+                        "type": "number",
+                        "title": "Score Filtre"
+                    },
+                    "ce_que_ca_implique": {
+                        "type": "string",
+                        "title": "Ce Que Ca Implique"
+                    },
+                    "faits": {
+                        "items": {
+                            "$ref": "#/components/schemas/Fait"
+                        },
+                        "type": "array",
+                        "title": "Faits",
+                        "description": "Faits sourcés (issus de l'article)."
+                    },
+                    "chaine_impact": {
+                        "items": {
+                            "$ref": "#/components/schemas/MaillonImpact"
+                        },
+                        "type": "array",
+                        "title": "Chaine Impact",
+                        "description": "Hypothèses d'impact (non vérifiées)."
+                    },
+                    "entreprise": {
+                        "$ref": "#/components/schemas/EntrepriseConcernee"
+                    },
+                    "opportunite": {
+                        "$ref": "#/components/schemas/HypotheseOpportunite"
+                    },
+                    "question_a_poser": {
+                        "type": "string",
+                        "title": "Question A Poser"
+                    },
+                    "confiance": {
+                        "type": "string",
+                        "enum": [
+                            "élevé",
+                            "moyen",
+                            "spéculatif",
+                            "inconnu"
+                        ],
+                        "title": "Confiance"
+                    },
+                    "sources": {
+                        "items": {
+                            "$ref": "#/components/schemas/Source"
+                        },
+                        "type": "array",
+                        "minItems": 1,
+                        "title": "Sources"
+                    },
+                    "groupe": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/components/schemas/GroupeEvenement"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Événement regroupant plusieurs articles (informatif)."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "id",
+                    "signal",
+                    "famille",
+                    "score_filtre",
+                    "ce_que_ca_implique",
+                    "faits",
+                    "chaine_impact",
+                    "entreprise",
+                    "opportunite",
+                    "question_a_poser",
+                    "confiance",
+                    "sources"
+                ],
+                "title": "FicheOpportunite",
+                "description": "Fiche commerciale prête à l'emploi. Les sources sont toujours présentes."
+            },
+            "GroupeEvenement": {
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "title": "Id",
+                        "description": "Identifiant de l'article meneur (celui qui a été analysé)."
+                    },
+                    "nb_articles": {
+                        "type": "integer",
+                        "title": "Nb Articles"
+                    },
+                    "nb_medias": {
+                        "type": "integer",
+                        "title": "Nb Medias",
+                        "description": "Médias distincts ayant couvert l'événement (informatif)."
+                    },
+                    "sources": {
+                        "items": {
+                            "$ref": "#/components/schemas/Source"
+                        },
+                        "type": "array",
+                        "title": "Sources",
+                        "description": "Tous les articles du groupe."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "id",
+                    "nb_articles",
+                    "nb_medias"
+                ],
+                "title": "GroupeEvenement",
+                "description": "Articles du même événement (regroupement par similarité). À titre INFORMATIF : le nombre de\nmédias n'intervient pas dans la priorité (il défavoriserait les signaux faibles)."
+            },
+            "HTTPValidationError": {
+                "properties": {
+                    "detail": {
+                        "items": {
+                            "$ref": "#/components/schemas/ValidationError"
+                        },
+                        "type": "array",
+                        "title": "Detail"
+                    }
+                },
+                "type": "object",
+                "title": "HTTPValidationError"
+            },
+            "HealthResponse": {
+                "properties": {
+                    "statut": {
+                        "type": "string",
+                        "enum": [
+                            "ok",
+                            "degrade"
+                        ],
+                        "title": "Statut"
+                    },
+                    "mode": {
+                        "type": "string",
+                        "enum": [
+                            "live",
+                            "demo",
+                            "dummy"
+                        ],
+                        "title": "Mode"
+                    },
+                    "version": {
+                        "type": "string",
+                        "title": "Version"
+                    },
+                    "ollama": {
+                        "additionalProperties": true,
+                        "type": "object",
+                        "title": "Ollama"
+                    },
+                    "reglages": {
+                        "additionalProperties": true,
+                        "type": "object",
+                        "title": "Reglages"
+                    },
+                    "collections": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Collections"
+                    },
+                    "messages": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Messages"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "statut",
+                    "mode",
+                    "version",
+                    "ollama",
+                    "reglages"
+                ],
+                "title": "HealthResponse"
+            },
+            "HypotheseOpportunite": {
+                "properties": {
+                    "entreprise": {
+                        "type": "string",
+                        "title": "Entreprise",
+                        "description": "Doit être une des entreprises fournies en entrée."
+                    },
+                    "type_opportunite": {
+                        "type": "string",
+                        "enum": [
+                            "reformulation",
+                            "lancement",
+                            "substitution_ingredient",
+                            "expansion_geographique",
+                            "inconnu"
+                        ],
+                        "title": "Type Opportunite",
+                        "default": "inconnu"
+                    },
+                    "division_givaudan": {
+                        "type": "string",
+                        "enum": [
+                            "Taste & Wellbeing",
+                            "Fragrance & Beauty",
+                            "inconnu"
+                        ],
+                        "title": "Division Givaudan",
+                        "default": "inconnu"
+                    },
+                    "hypothese": {
+                        "type": "string",
+                        "title": "Hypothese",
+                        "description": "L'opportunité, formulée comme une hypothèse.",
+                        "default": "inconnu"
+                    },
+                    "fenetre_action": {
+                        "type": "string",
+                        "title": "Fenetre Action",
+                        "description": "Ex. « 0-3 mois », « avant l'entrée en vigueur (2027) ».",
+                        "default": "inconnu"
+                    },
+                    "question_client": {
+                        "type": "string",
+                        "title": "Question Client",
+                        "description": "Question ouverte à poser au client.",
+                        "default": "inconnu"
+                    },
+                    "faits_utilises": {
+                        "items": {
+                            "type": "integer"
+                        },
+                        "type": "array",
+                        "title": "Faits Utilises",
+                        "description": "Indices (0-based) des faits d'entrée utilisés."
+                    },
+                    "confiance": {
+                        "type": "string",
+                        "enum": [
+                            "élevé",
+                            "moyen",
+                            "spéculatif",
+                            "inconnu"
+                        ],
+                        "title": "Confiance",
+                        "default": "inconnu"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "entreprise"
+                ],
+                "title": "HypotheseOpportunite"
+            },
+            "KpiPeriode": {
+                "properties": {
+                    "jour": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Jour",
+                        "description": "AAAA-MM-JJ (UTC) ; None pour le total de la période."
+                    },
+                    "articles_collectes": {
+                        "type": "integer",
+                        "title": "Articles Collectes",
+                        "default": 0
+                    },
+                    "articles_pertinents": {
+                        "type": "integer",
+                        "title": "Articles Pertinents",
+                        "default": 0
+                    },
+                    "taux_pertinence_pct": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Taux Pertinence Pct"
+                    },
+                    "actualites_retenues_traitees": {
+                        "type": "integer",
+                        "title": "Actualites Retenues Traitees",
+                        "default": 0
+                    },
+                    "actualites_avec_opportunite_division": {
+                        "type": "integer",
+                        "title": "Actualites Avec Opportunite Division",
+                        "default": 0
+                    },
+                    "taux_correspondance_pct": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Taux Correspondance Pct",
+                        "description": "% d'actualités retenues (et traitées) avec ≥ 1 opportunité validée rattachée à une division."
+                    },
+                    "entreprises_avec_opportunite": {
+                        "type": "integer",
+                        "title": "Entreprises Avec Opportunite",
+                        "description": "Entreprises distinctes avec ≥ 1 opportunité justifiée.",
+                        "default": 0
+                    },
+                    "entreprises_sourcees_pct": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Entreprises Sourcees Pct",
+                        "description": "Garde-fou : 100 % par construction."
+                    },
+                    "fiches": {
+                        "type": "integer",
+                        "title": "Fiches",
+                        "default": 0
+                    },
+                    "fiches_notees": {
+                        "type": "integer",
+                        "title": "Fiches Notees",
+                        "default": 0
+                    },
+                    "fiches_utiles": {
+                        "type": "integer",
+                        "title": "Fiches Utiles",
+                        "default": 0
+                    },
+                    "taux_fiches_utiles_pct": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Taux Fiches Utiles Pct"
+                    },
+                    "sante": {
+                        "$ref": "#/components/schemas/SanteCollecte"
+                    }
+                },
+                "type": "object",
+                "title": "KpiPeriode"
+            },
+            "KpiResponse": {
+                "properties": {
+                    "debut": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Debut"
+                    },
+                    "fin": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Fin"
+                    },
+                    "genere_le": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Genere Le"
+                    },
+                    "articles_en_attente": {
+                        "type": "integer",
+                        "title": "Articles En Attente",
+                        "description": "File d'analyse, à l'instant de la requête.",
+                        "default": 0
+                    },
+                    "total": {
+                        "$ref": "#/components/schemas/KpiPeriode"
+                    },
+                    "par_jour": {
+                        "items": {
+                            "$ref": "#/components/schemas/KpiPeriode"
+                        },
+                        "type": "array",
+                        "title": "Par Jour"
+                    },
+                    "definitions": {
+                        "additionalProperties": {
+                            "type": "string"
+                        },
+                        "type": "object",
+                        "title": "Definitions"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "debut",
+                    "fin",
+                    "genere_le",
+                    "total",
+                    "par_jour"
+                ],
+                "title": "KpiResponse"
+            },
+            "MaillonImpact": {
+                "properties": {
+                    "fait": {
+                        "type": "string",
+                        "title": "Fait",
+                        "description": "Reprise d'un fait extrait (aucun fait nouveau)."
+                    },
+                    "consequence": {
+                        "type": "string",
+                        "title": "Consequence",
+                        "description": "Conséquence business probable.",
+                        "default": "inconnu"
+                    },
+                    "impact_sensoriel": {
+                        "type": "string",
+                        "title": "Impact Sensoriel",
+                        "description": "Effet attendu sur goût / odeur / formulation.",
+                        "default": "inconnu"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "fait"
+                ],
+                "title": "MaillonImpact",
+                "description": "Hypothèse : fait → conséquence → impact sensoriel."
+            },
+            "OpportunitiesResponse": {
+                "properties": {
+                    "mode": {
+                        "type": "string",
+                        "enum": [
+                            "live",
+                            "demo",
+                            "dummy"
+                        ],
+                        "title": "Mode"
+                    },
+                    "profil_id": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Profil Id",
+                        "description": "Profil appliqué à la restitution (None = toutes les fiches)."
+                    },
+                    "requete": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Requete"
+                    },
+                    "periode": {
+                        "type": "string",
+                        "title": "Periode"
+                    },
+                    "langues": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array",
+                        "title": "Langues"
+                    },
+                    "genere_le": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Genere Le"
+                    },
+                    "nb_collectees": {
+                        "type": "integer",
+                        "title": "Nb Collectees"
+                    },
+                    "nb_retenues": {
+                        "type": "integer",
+                        "title": "Nb Retenues"
+                    },
+                    "fiches": {
+                        "items": {
+                            "$ref": "#/components/schemas/FicheOpportunite"
+                        },
+                        "type": "array",
+                        "title": "Fiches"
+                    },
+                    "diagnostic": {
+                        "$ref": "#/components/schemas/Diagnostic"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "mode",
+                    "requete",
+                    "periode",
+                    "langues",
+                    "genere_le",
+                    "nb_collectees",
+                    "nb_retenues",
+                    "fiches"
+                ],
+                "title": "OpportunitiesResponse"
+            },
+            "ProfilCiblage": {
+                "properties": {
+                    "nom": {
+                        "type": "string",
+                        "maxLength": 80,
+                        "minLength": 1,
+                        "title": "Nom"
+                    },
+                    "familles": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "reglementation_sensorielle",
+                                "matieres_premieres_aromatiques",
+                                "tendances_gout_odorat",
+                                "mouvements_entreprises_ff"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Familles",
+                        "description": "Vide = toutes les familles."
+                    },
+                    "types_opportunite": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "reformulation",
+                                "lancement",
+                                "substitution_ingredient",
+                                "expansion_geographique"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Types Opportunite",
+                        "description": "Vide = tous les types."
+                    },
+                    "divisions": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "Taste & Wellbeing",
+                                "Fragrance & Beauty"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Divisions",
+                        "description": "Vide = les deux divisions."
+                    },
+                    "actif": {
+                        "type": "boolean",
+                        "title": "Actif",
+                        "description": "Un profil inactif n'élargit pas le pipeline.",
+                        "default": true
+                    },
+                    "id": {
+                        "type": "string",
+                        "title": "Id"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "nom",
+                    "id"
+                ],
+                "title": "ProfilCiblage",
+                "examples": [
+                    {
+                        "actif": true,
+                        "divisions": [
+                            "Taste & Wellbeing"
+                        ],
+                        "familles": [
+                            "reglementation_sensorielle"
+                        ],
+                        "nom": "Réglementation boissons",
+                        "types_opportunite": [
+                            "reformulation",
+                            "substitution_ingredient"
+                        ]
+                    }
+                ]
+            },
+            "ProfilCiblageEntree": {
+                "properties": {
+                    "nom": {
+                        "type": "string",
+                        "maxLength": 80,
+                        "minLength": 1,
+                        "title": "Nom"
+                    },
+                    "familles": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "reglementation_sensorielle",
+                                "matieres_premieres_aromatiques",
+                                "tendances_gout_odorat",
+                                "mouvements_entreprises_ff"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Familles",
+                        "description": "Vide = toutes les familles."
+                    },
+                    "types_opportunite": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "reformulation",
+                                "lancement",
+                                "substitution_ingredient",
+                                "expansion_geographique"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Types Opportunite",
+                        "description": "Vide = tous les types."
+                    },
+                    "divisions": {
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "Taste & Wellbeing",
+                                "Fragrance & Beauty"
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Divisions",
+                        "description": "Vide = les deux divisions."
+                    },
+                    "actif": {
+                        "type": "boolean",
+                        "title": "Actif",
+                        "description": "Un profil inactif n'élargit pas le pipeline.",
+                        "default": true
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "nom"
+                ],
+                "title": "ProfilCiblageEntree",
+                "description": "Corps de POST / PUT /profiles (aucune donnée personnelle : un profil = un ciblage métier).",
+                "examples": [
+                    {
+                        "actif": true,
+                        "divisions": [
+                            "Taste & Wellbeing"
+                        ],
+                        "familles": [
+                            "reglementation_sensorielle"
+                        ],
+                        "nom": "Réglementation boissons",
+                        "types_opportunite": [
+                            "reformulation",
+                            "substitution_ingredient"
+                        ]
+                    }
+                ]
+            },
+            "ReportResponse": {
+                "properties": {
+                    "mode": {
+                        "type": "string",
+                        "enum": [
+                            "live",
+                            "demo",
+                            "dummy"
+                        ],
+                        "title": "Mode"
+                    },
+                    "profil_id": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Profil Id",
+                        "description": "Profil appliqué (None = toutes les fiches)."
+                    },
+                    "debut": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Debut"
+                    },
+                    "fin": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Fin"
+                    },
+                    "genere_le": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Genere Le"
+                    },
+                    "nb_fiches": {
+                        "type": "integer",
+                        "title": "Nb Fiches"
+                    },
+                    "articles_en_attente": {
+                        "type": "integer",
+                        "title": "Articles En Attente",
+                        "description": "Actualités retenues encore dans la file d'analyse.",
+                        "default": 0
+                    },
+                    "fiches": {
+                        "items": {
+                            "$ref": "#/components/schemas/FicheOpportunite"
+                        },
+                        "type": "array",
+                        "title": "Fiches"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "mode",
+                    "genere_le",
+                    "nb_fiches",
+                    "fiches"
+                ],
+                "title": "ReportResponse",
+                "description": "Rapport : fiches déjà calculées et stockées (collecte continue et traitements à la demande)."
+            },
+            "ResultatFiltre": {
+                "properties": {
+                    "retenue": {
+                        "type": "boolean",
+                        "title": "Retenue"
+                    },
+                    "famille": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "enum": [
+                                    "reglementation_sensorielle",
+                                    "matieres_premieres_aromatiques",
+                                    "tendances_gout_odorat",
+                                    "mouvements_entreprises_ff"
+                                ]
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Famille",
+                        "description": "Famille la plus proche (None si aucune référence)."
+                    },
+                    "score": {
+                        "type": "number",
+                        "title": "Score",
+                        "description": "Similarité cosinus maximale (0 à 1)."
+                    },
+                    "seuil": {
+                        "type": "number",
+                        "title": "Seuil"
+                    },
+                    "scores_par_famille": {
+                        "additionalProperties": {
+                            "type": "number"
+                        },
+                        "type": "object",
+                        "title": "Scores Par Famille"
+                    },
+                    "visee": {
+                        "type": "boolean",
+                        "title": "Visee",
+                        "description": "False : pertinente pour une famille, mais aucun profil actif ne cible cette famille (non analysée).",
+                        "default": true
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "retenue",
+                    "score",
+                    "seuil"
+                ],
+                "title": "ResultatFiltre"
+            },
+            "RetourEntree": {
+                "properties": {
+                    "utile": {
+                        "type": "boolean",
+                        "title": "Utile"
+                    },
+                    "commentaire": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "maxLength": 1000
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Commentaire",
+                        "description": "Texte libre, facultatif. Ne pas y saisir de nom ni de coordonnées (client, contact) : il est stocké tel quel et n'est jamais transmis au LLM."
+                    },
+                    "profil_id": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Profil Id",
+                        "description": "Profil de ciblage du commercial (voir /profiles)."
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "utile"
+                ],
+                "title": "RetourEntree",
+                "description": "Corps de POST /opportunities/{id}/feedback. Aucune donnée personnelle : seul un identifiant de\nprofil (facultatif) est conservé. Le commentaire n'est JAMAIS envoyé au LLM.",
+                "examples": [
+                    {
+                        "commentaire": "Sujet déjà en discussion avec le client, bonne piste.",
+                        "profil_id": "tout",
+                        "utile": true
+                    },
+                    {
+                        "commentaire": "Entreprise hors de mon portefeuille.",
+                        "utile": false
+                    }
+                ]
+            },
+            "RetourReponse": {
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "title": "Id"
+                    },
+                    "fiche_id": {
+                        "type": "string",
+                        "title": "Fiche Id"
+                    },
+                    "utile": {
+                        "type": "boolean",
+                        "title": "Utile"
+                    },
+                    "profil_id": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Profil Id"
+                    },
+                    "cree_le": {
+                        "type": "string",
+                        "format": "date-time",
+                        "title": "Cree Le"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "id",
+                    "fiche_id",
+                    "utile",
+                    "profil_id",
+                    "cree_le"
+                ],
+                "title": "RetourReponse"
+            },
+            "SanteCollecte": {
+                "properties": {
+                    "articles_par_source": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Articles Par Source",
+                        "description": "gdelt, googlenews, manuel…"
+                    },
+                    "fiches_titre_seul_pct": {
+                        "anyOf": [
+                            {
+                                "type": "number"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Fiches Titre Seul Pct",
+                        "description": "% de fiches dont le LLM n'a lu que le titre."
+                    },
+                    "gdelt_issues": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Gdelt Issues",
+                        "description": "Réponses GDELT (1re tentative) : articles / vide / refus."
+                    },
+                    "gdelt_secondes_tentatives": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Gdelt Secondes Tentatives",
+                        "description": "Requêtes refusées puis retentées en fin de passage : issue de la 2e tentative."
+                    },
+                    "bascules_llm": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Bascules Llm",
+                        "description": "Bascules, par fournisseur QUITTÉ."
+                    },
+                    "articles_regroupes": {
+                        "type": "integer",
+                        "title": "Articles Regroupes",
+                        "description": "Articles rattachés à un événement déjà analysé (analyse LLM évitée).",
+                        "default": 0
+                    },
+                    "appels_llm_par_fournisseur": {
+                        "additionalProperties": {
+                            "type": "integer"
+                        },
+                        "type": "object",
+                        "title": "Appels Llm Par Fournisseur",
+                        "description": "Appels validés, par fournisseur:modèle réellement utilisé."
+                    }
+                },
+                "type": "object",
+                "title": "SanteCollecte",
+                "description": "Santé de la collecte et de l'analyse sur la période."
+            },
+            "SeuilRegroupement": {
+                "properties": {
+                    "seuil": {
+                        "type": "number",
+                        "maximum": 1.0,
+                        "minimum": 0.0,
+                        "title": "Seuil"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "seuil"
+                ],
+                "title": "SeuilRegroupement",
+                "examples": [
+                    {
+                        "seuil": 0.75
+                    }
+                ]
+            },
+            "Signal": {
+                "properties": {
+                    "titre": {
+                        "type": "string",
+                        "title": "Titre"
+                    },
+                    "media": {
+                        "type": "string",
+                        "title": "Media"
+                    },
+                    "date": {
+                        "anyOf": [
+                            {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Date"
+                    },
+                    "url": {
+                        "type": "string",
+                        "title": "Url"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "titre",
+                    "media",
+                    "date",
+                    "url"
+                ],
+                "title": "Signal"
+            },
+            "Source": {
+                "properties": {
+                    "type": {
+                        "type": "string",
+                        "enum": [
+                            "article",
+                            "base_entreprises"
+                        ],
+                        "title": "Type"
+                    },
+                    "libelle": {
+                        "type": "string",
+                        "title": "Libelle"
+                    },
+                    "url": {
+                        "type": "string",
+                        "title": "Url"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "type",
+                    "libelle",
+                    "url"
+                ],
+                "title": "Source"
+            },
+            "ValidationError": {
+                "properties": {
+                    "loc": {
+                        "items": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "integer"
+                                }
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Location"
+                    },
+                    "msg": {
+                        "type": "string",
+                        "title": "Message"
+                    },
+                    "type": {
+                        "type": "string",
+                        "title": "Error Type"
+                    },
+                    "input": {
+                        "title": "Input"
+                    },
+                    "ctx": {
+                        "type": "object",
+                        "title": "Context"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "loc",
+                    "msg",
+                    "type"
+                ],
+                "title": "ValidationError"
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "veille",
+            "description": "Pipeline de veille par impact."
+        },
+        {
+            "name": "profils",
+            "description": "Profils de ciblage des commerciaux. Le pipeline tourne une seule fois sur l'union des profils actifs ; `profil_id` filtre la restitution."
+        },
+        {
+            "name": "back-office",
+            "description": "KPI de la veille (lecture seule, base SQLite locale)."
+        },
+        {
+            "name": "système",
+            "description": "État du service."
+        }
+    ]
+}
