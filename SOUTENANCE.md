@@ -294,6 +294,43 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
 - **En production** : offre payante avec engagement de non-réutilisation des données ;
   entraînement sur les données désactivé dans la console du fournisseur.
 
+
+### Où sont stockées les hypothèses, et combien de temps
+
+| Contexte | Où | Table et colonnes |
+|---|---|---|
+| Usage réel (collecte continue, `/analyze`, `/opportunities`) | SQLite `data/veille.db` (`VEILLE_DB`) | `fiches` : `id` (`<article>--<entreprise>`), `article_id`, `cree_le`, `date_signal`, `data` (fiche complète en JSON : signal, faits, chaîne d'impact, entreprise, hypothèse, fenêtre, question, confiance, sources, groupe). L'actualité est dans `articles` (`statut`, `filtre`, `texte_analyse`, `llm_fournisseurs`, `bascules_llm`, `cluster_id`…) ; les avis dans `retours` (`fiche_id`, `utile`, `commentaire`, `profil_id`, `cree_le`). |
+| Mode démo (`DEMO_MODE=true`) | Fichiers versionnés `data/demo/opportunities.json` et `data/demo/analyze/<id>.json` | Aucune écriture en base : les fiches sont relues, les avis refusés (409). |
+| Évaluation (`eval/run_eval.py`) | Base de l'API interrogée (pour la V3 : une base temporaire, `VEILLE_DB`) ; puis `eval/hypotheses_to_rate*.csv` (fiches conservées, notées) et `eval/results*.json` (métriques) | Mêmes tables qu'en usage réel. |
+
+**Hypothèses rejetées par l'étape 5 et hypothèses en surnombre**
+
+- **Pas en base.** Les rejets (étape 3 et étape 5, avec leur motif) sont renvoyés dans
+  `diagnostic.rejets_validation` de la réponse API, mais `articles` n'en garde pas la liste :
+  seuls `texte_analyse`, `llm_fournisseurs` et `bascules_llm` sont enregistrés.
+- **Les hypothèses en surnombre** (une seule gardée par entreprise, la première valide) sont écartées
+  **sans trace**, ni dans le diagnostic ni en base.
+- **Où on les retrouve quand même** :
+  - **cache LLM** `data/cache/llm/<clé>.json` (non versionné) : la réponse brute de chaque appel,
+    donc **toutes** les hypothèses proposées, rejetées et en surnombre comprises (jusqu'à 10 par
+    actualité, 2 pour une même entreprise). C'est ce qui a permis de rejouer les contrôles sans
+    nouvel appel ;
+  - **démo** : `diagnostic.rejets_validation` est figé dans chaque `data/demo/analyze/<id>.json` ;
+  - **évaluation** : `eval/results*.json`, rubrique `etape5.rejets` (rejets des règles de l'étape 5,
+    avec l'actualité et le motif).
+
+**Durée de conservation : aucune purge.**
+
+- La base n'est jamais purgée : aucun `DELETE` sur `articles`, `fiches`, `retours`, `passages`,
+  `paires` (seul un profil peut être supprimé). Une nouvelle analyse remplace le contenu d'une fiche
+  de même identifiant, mais ne supprime pas les fiches qu'elle ne produit plus. Tous les avis sont
+  gardés, le dernier compte.
+- Caches disque (`data/cache/`) : le délai de validité (1 h pour GDELT et Google News, 7 jours pour
+  le texte des articles, illimité pour le LLM) dit seulement quand une entrée n'est plus **relue** ;
+  les fichiers ne sont jamais supprimés.
+- En production : fixer une durée de conservation par table (notamment `retours`, qui contient des
+  commentaires libres) et purger les caches, dans le cadre de l'analyse d'impact RGPD.
+
 ---
 
 ## 12. Les 10 questions probables du jury
