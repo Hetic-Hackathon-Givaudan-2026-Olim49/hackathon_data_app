@@ -20,7 +20,7 @@ sourcée : ce qui se passe, ce que ça implique, quels clients, quelle question 
 
 | Étape | Ce qu'elle fait | LLM ? | Fichier |
 |---|---|---|---|
-| 1. Collecte | Requêtes par famille (GDELT, repli Google News), déduplication par URL normalisée. En continu toutes les 15 min, avec recouvrement de 180 min. | non | `veille/collect/` (`gdelt.py`, `googlenews.py`, `__init__.py`), `veille/worker.py` |
+| 1. Collecte | Requêtes par famille (GDELT, repli Google News sur refus, ou si tout le passage GDELT revient vide), déduplication par URL normalisée. En continu toutes les 15 min, avec recouvrement de 180 min. | non | `veille/collect/` (`gdelt.py`, `googlenews.py`, `__init__.py`), `veille/worker.py` |
 | 2. Filtre | Similarité cosinus (bge-m3, local) entre le titre et des descriptions de référence des 4 familles ; retenue si ≥ 0,50 **et** au-dessus des contre-exemples « hors périmètre ». | non | `veille/filter.py`, `data/families.json` |
 | Regroupement | Les articles du même événement (similarité ≥ 0,75 avec le meneur, 72 h) forment un groupe ; seul le meneur est analysé. | non | `veille/cluster.py` |
 | 3a. Faits | Extrait les faits de l'article, chacun avec sa citation ; une citation introuvable dans le texte est rejetée. | oui | `veille/analyze.py` |

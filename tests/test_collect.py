@@ -181,6 +181,59 @@ def test_refused_query_is_retried_at_end_of_pass_before_fallback(monkeypatch):
                                                                  ("articles", 2)]
 
 
+class _Empty(NewsSource):
+    """Source qui répond « vide » (aucun résultat) à certaines requêtes, des articles aux autres."""
+
+    def __init__(self, name, empty_for=None):
+        self.name, self.empty_for, self.calls = name, empty_for, []
+
+    def search(self, query, language, timespan, max_records):
+        self.calls.append(query)
+        if self.empty_for is None or query in self.empty_for:
+            return []
+        return [_item(f"https://x.fr/{self.name}/{query}", f"Titre {self.name} {query}")]
+
+
+def test_all_empty_primary_pass_falls_back_like_a_refusal(monkeypatch):
+    """Nuit du 02/12 : GDELT répond « aucun résultat » à toutes les requêtes au lieu de refuser."""
+    import veille.collect as collect_module
+
+    monkeypatch.setattr(collect_module, "default_queries", lambda lang: ["q1", "q2"])
+    primary, fallback, outcomes = _Empty("gdelt"), _Empty("secours", empty_for=set()), []
+    items, errors = collect(None, ["french", "english"], "7d", 10, sources=(primary, fallback, []),
+                            outcomes=outcomes)
+    assert primary.calls == ["q1", "q2", "q1", "q2"] and fallback.calls == ["q1", "q2", "q1", "q2"]
+    assert len(items) == 2  # dédupliqués par titre et URL entre les deux langues
+    assert errors == ["gdelt : aucune requête n'a ramené d'article (4 vides) → repli secours"]
+    assert [o["source"] for o in outcomes].count("secours") == 4
+
+
+def test_partly_empty_primary_pass_does_not_fall_back(monkeypatch):
+    """Une requête vide parmi d'autres qui ramènent des articles est normale : pas de repli."""
+    import veille.collect as collect_module
+
+    monkeypatch.setattr(collect_module, "default_queries", lambda lang: ["q1", "q2"])
+    primary, fallback = _Empty("gdelt", empty_for={"q2"}), _Empty("secours", empty_for=set())
+    items, errors = collect(None, ["french"], "7d", 10, sources=(primary, fallback, []))
+    assert fallback.calls == [] and len(items) == 1 and errors == []
+
+
+def test_empty_plus_refused_pass_falls_back_for_both(monkeypatch):
+    import veille.collect as collect_module
+
+    class _Mixed(_Empty):
+        def search(self, query, language, timespan, max_records):
+            self.calls.append(query)
+            if query == "q1":
+                raise RuntimeError("limite de débit")
+            return []
+
+    monkeypatch.setattr(collect_module, "default_queries", lambda lang: ["q1", "q2"])
+    primary, fallback = _Mixed("gdelt"), _Empty("secours", empty_for=set())
+    items, errors = collect(None, ["french"], "7d", 10, sources=(primary, fallback, []))
+    assert primary.calls == ["q1", "q2", "q1"] and fallback.calls == ["q1", "q2"] and len(items) == 2
+
+
 def test_gdelt_instances_share_one_5s_limiter():
     assert gdelt_module.GdeltSource().limiter is gdelt_module.GdeltSource().limiter
     assert gdelt_module._LIMITER.min_interval_s >= 5

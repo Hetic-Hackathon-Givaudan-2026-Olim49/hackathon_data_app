@@ -46,7 +46,7 @@ flowchart LR
 
 | Étape | Rôle | LLM génératif ? |
 |---|---|---|
-| 1. Collecte | Une requête GDELT par famille et par langue (≥ 10 s entre deux requêtes), seconde tentative en fin de passage puis repli Google News RSS, cache disque, déduplication par URL et titre normalisé. À la demande (`/opportunities`) ou en continu toutes les 15 min. | non |
+| 1. Collecte | Une requête GDELT par famille et par langue (≥ 10 s entre deux requêtes), seconde tentative en fin de passage puis repli Google News RSS ; si aucune requête GDELT du passage ne ramène d'article (toutes « vide »), repli Google News sur les requêtes vides ; cache disque, déduplication par URL et titre normalisé. À la demande (`/opportunities`) ou en continu toutes les 15 min. | non |
 | 2. Filtre | Compare chaque titre aux descriptions de référence des familles ciblées par les profils actifs (réglementation sensorielle, matières premières aromatiques, tendances goût/odorat, mouvements d'entreprises F&F) et à des contre-exemples « hors périmètre ». Conserve famille + score. Le texte de l'article n'est récupéré que pour les actualités retenues. | non (embeddings) |
 | Regroupement | Rattache chaque actualité retenue au groupe du même événement (similarité des titres avec le meneur du groupe ≥ 0,75, sur 72 h). Une seule analyse par groupe. | non (embeddings) |
 | 3. Analyse implicite | (a) extrait les faits sourcés ; (b) en déduit la chaîne fait → conséquence → impact sensoriel, les catégories, pays, ingrédients et un niveau de confiance. | oui |
@@ -110,7 +110,7 @@ regroupement) restent **locaux**, via Ollama et bge-m3.
 | Source | Rôle | Pourquoi |
 |---|---|---|
 | **GDELT DOC 2.0** | principale | Gratuite, sans clé, mondiale, filtrable par langue (`sourcelang:`) et par période. |
-| **Google News RSS** | repli automatique | Pendant le hackathon, GDELT renvoyait presque toujours « Please limit requests to one every 5 seconds », même avec 1 requête / minute (IP publique probablement partagée avec d'autres équipes). Google News RSS est gratuit, sans clé, avec une bonne couverture française. Il n'est utilisé que pour les requêtes où GDELT échoue. |
+| **Google News RSS** | repli automatique | Pendant le hackathon, GDELT renvoyait presque toujours « Please limit requests to one every 5 seconds », même avec 1 requête / minute (IP publique probablement partagée avec d'autres équipes). Google News RSS est gratuit, sans clé, avec une bonne couverture française. Il n'est utilisé que pour les requêtes où GDELT échoue, ou quand aucune requête GDELT d'un passage ne ramène d'article : la nuit du 02/12, GDELT répondait « aucun résultat » à toutes les requêtes au lieu de refuser, ce qui ne déclenchait pas le repli. Une requête vide parmi d'autres qui ramènent des articles reste normale (pas de repli). |
 | **GNews** | optionnelle (`GNEWS_API_KEY`) | Apporte une description d'article. Connecteur prévu par l'interface, pas encore implémenté en V2. |
 
 Alternatives écartées : **NewsAPI** (offre gratuite limitée au développement, articles avec 24 h de
@@ -562,7 +562,8 @@ fiches sont, mot pour mot, les 52 hypothèses notées dans `eval/hypotheses_to_r
 02/12 à partir d'une vraie collecte (116 actualités Google News, 46 retenues, 42 événements, 6
 analysées par `qwen3:8b` sur le titre seul, 19 fiches, dont 5 avec un groupe de 2 articles). Il
 montre la collecte et le regroupement, mais ses fiches sont faibles (titre seul, confiance « moyen »
-au plus). Ce soir-là, GDELT répondait « aucun résultat » au lieu de refuser, et le jeu avait été
+au plus). Ce soir-là, GDELT répondait « aucun résultat » au lieu de refuser (ce cas déclenche
+désormais le repli Google News), et le jeu avait été
 construit en interrogeant directement Google News.
 
 | Mesure (sans vérité terrain) | Jeu du 12/11 (V2) | Collecte du 02/12 | Démo actuelle (éval, Groq) |

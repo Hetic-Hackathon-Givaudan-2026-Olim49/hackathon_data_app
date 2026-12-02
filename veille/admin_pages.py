@@ -61,7 +61,8 @@ def render_sante(k: KpiResponse, passages: list[dict]) -> str:
 <h2>Passages ({len(passages)})</h2>
 <div class="m">« continu » : collecte en arrière-plan ; « demande » : appel à /opportunities. « Non visés » :
 articles pertinents qu'aucun profil actif ne cible. Refus GDELT : limite de débit ou erreur ; la requête est
-retentée en fin de passage, puis Google News prend le relais.</div>
+retentée en fin de passage, puis Google News prend le relais. Si aucune requête GDELT d'un passage
+ne ramène d'article, Google News complète aussi les requêtes vides.</div>
 <div class="wrap">{table}</div>
 <h2>Définitions</h2><dl>{"".join(f"<dt>{html.escape(n)}</dt><dd>{html.escape(v)}</dd>" for n, v in k.definitions.items()
                                   if n in ("fiches_titre_seul_pct", "gdelt_issues", "gdelt_secondes_tentatives", "bascules_llm"))}</dl>"""
