@@ -2,10 +2,11 @@
 
 Hackathon Givaudan AI Challenge — thématique 01 « La relation commerciale à l'ère de l'IA ».
 
-> Statut : V3 en cours (branche `veille-ciblage-continu`) : modèle d'analyse hébergé avec bascule,
+> Statut : V3 en cours (branche `main`) : modèle d'analyse hébergé avec bascule,
 > profils de ciblage, collecte continue, regroupement par événement, KPI et retours des commerciaux.
-> Les résultats d'évaluation de la section 7 ont été mesurés en V2 avec le modèle local `qwen3:8b` ;
-> ils seront remesurés avec le modèle hébergé.
+> Les résultats d'évaluation de la section 7 (« Résultats sur le jeu de référence ») comparent la V2
+> (`qwen3:8b` local) et la V3, avec le modèle hébergé Groq (`openai/gpt-oss-120b`, mesure du
+> 01/12/2026) et avec `qwen3:8b` : 59,6 % d'hypothèses plausibles avec Groq, contre 43 % en V2.
 
 Le repo contient deux briques indépendantes :
 
@@ -624,7 +625,7 @@ Régénérer depuis une collecte réelle : `python -m veille.demo build --period
 (avec `LLM_PROVIDER` au choix). Le dossier `data/demo/analyze/` est vidé avant écriture : il
 contient exactement un fichier par actualité figée.
 
-### Résultats sur le jeu de référence (V2)
+### Résultats sur le jeu de référence (V2 et V3)
 
 Mesurés le 12/11/2026 sur les 20 actualités de `eval/reference_set.json` (13 pertinentes, 7 non
 pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détail :
@@ -884,18 +885,21 @@ Limites connues :
 - **Suppression de profil définitive** : `DELETE /profiles/{id}` supprime sans confirmation ni
   corbeille. Test P3b.
 
-Priorités d'amélioration (déduites des 8 majeurs du bilan) :
+Priorités d'amélioration du bilan, dans l'ordre :
 
-1. **Fenêtre d'action** : la comparer à la date du jour (échéance passée signalée) et vérifier ses
-   durées contre les faits, pas seulement ses années (H1a, H1b, C1).
-2. **Sens des prix** : contrôler le sens de variation dès l'analyse (étape 3b), et pas seulement sur
-   les hypothèses de l'étape 5 (H2a).
-3. **Titre seul** : afficher « analysé sur le titre seul » dans la fiche elle-même, et ne pas
-   produire de fiche quand seul un titre saisi a pu être lu (H2b, I1c).
-4. **Pages qui ne sont pas des articles** : refuser une page d'accueil ou une rubrique avant
-   l'analyse (P2b).
-5. **Actions internes** : conserver les fiches existantes au lieu de les écraser lors d'une
-   ré-analyse, et demander une confirmation (ou prévoir une corbeille) pour supprimer un profil (P3b).
+1. **Fenêtre d'action** : donner la date du jour au modèle, refuser les fenêtres échues ou sans
+   échéance dans l'article (C1, H1a, H1b).
+2. **Article et titre seul** : vérifier qu'une page est un article et marquer « titre seul » dans la
+   fiche ; un titre saisi ne doit jamais servir de source à lui-même (P2b, H2b, I1c).
+3. **Fiches et profils** : conserver les versions des fiches au lieu de les écraser ; remplacer la
+   suppression d'un profil par sa désactivation (P3b).
+4. **Sens de variation** : le contrôler contre tous les faits extraits, pas seulement les faits
+   cités (H2a).
+5. **Sécurité de la lecture des pages** : restreindre les adresses lisibles aux sites publics et
+   retirer le texte invisible à l'extraction (tests d'injection).
+
+Chaque correction sera validée en rejouant les tests concernés sur cinq tirages, en surveillant les
+autres catégories pour détecter toute régression.
 
 ### Autres limites et risques
 
