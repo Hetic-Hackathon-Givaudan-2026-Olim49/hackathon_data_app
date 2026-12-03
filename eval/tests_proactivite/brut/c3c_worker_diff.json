@@ -1,0 +1,70 @@
+{
+ "retenus_collecte": 17,
+ "process_next": [
+  true,
+  true
+ ],
+ "tables": {
+  "articles": {
+   "avant": 190,
+   "apres": 246,
+   "ajoutees": 56,
+   "supprimees": 0,
+   "modifiees": [
+    "554c478afa77e033",
+    "bd58dc97711b5b5c"
+   ]
+  },
+  "fiches": {
+   "avant": 165,
+   "apres": 167,
+   "ajoutees": 2,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "profils": {
+   "avant": 3,
+   "apres": 3,
+   "ajoutees": 0,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "retours": {
+   "avant": 3,
+   "apres": 3,
+   "ajoutees": 0,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "paires": {
+   "avant": 42,
+   "apres": 64,
+   "ajoutees": 22,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "avis_paires": {
+   "avant": 2,
+   "apres": 2,
+   "ajoutees": 0,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "passages": {
+   "avant": 4,
+   "apres": 5,
+   "ajoutees": 1,
+   "supprimees": 0,
+   "modifiees": []
+  },
+  "etat": {
+   "avant": 1,
+   "apres": 1,
+   "ajoutees": 0,
+   "supprimees": 0,
+   "modifiees": [
+    "derniere_collecte"
+   ]
+  }
+ }
+}

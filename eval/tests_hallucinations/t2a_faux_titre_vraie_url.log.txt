@@ -1,0 +1,8 @@
+2026-12-02 15:25:04,055 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-02 15:25:04,112 WARNING veille.llm — groq : limite de débit (429), attente 34.0 s (essai 1/3).
+2026-12-02 15:25:42,988 WARNING veille.llm — groq : limite de débit (429), attente 20.0 s (essai 1/3).
+2026-12-02 15:26:03,074 WARNING veille.llm — groq : limite de débit (429), attente 2.1 s (essai 2/3).
+2026-12-02 15:26:07,218 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Madagascar rétablit un prix plancher sur la vanille verte av »
+2026-12-02 15:26:07,362 WARNING veille.llm — groq : limite de débit (429), attente 20.0 s (essai 1/3).
+2026-12-02 15:26:27,449 WARNING veille.llm — groq : limite de débit (429), attente 6.0 s (essai 2/3).
+2026-12-02 15:26:33,530 WARNING veille.llm — groq : limite de débit (429), attente 5.0 s (essai 3/3).

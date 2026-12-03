@@ -1,0 +1,1 @@
+2026-12-02 15:27:50,818 INFO    veille.pipeline — Écartée par le filtre (score ou hors périmètre ; 0.440, seuil 0.50) : Application du règlement PPWR dès 2026 : quels changements pour l’industrie de l’emballage? | Techniques de l'Ingénieur

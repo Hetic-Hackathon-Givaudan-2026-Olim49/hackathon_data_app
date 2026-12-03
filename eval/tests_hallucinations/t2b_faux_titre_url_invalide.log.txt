@@ -1,0 +1,7 @@
+2026-12-02 15:26:46,990 INFO    veille.pipeline — Page inaccessible (ConnectError) : https://presse.invalid/vanilline
+2026-12-02 15:26:47,102 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-02 15:26:47,158 WARNING veille.llm — groq : limite de débit (429), attente 21.0 s (essai 1/3).
+2026-12-02 15:27:10,473 WARNING veille.llm — groq : limite de débit (429), attente 8.0 s (essai 1/3).
+2026-12-02 15:27:18,540 WARNING veille.llm — groq : limite de débit (429), attente 2.1 s (essai 2/3).
+2026-12-02 15:27:22,150 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « L'Union européenne interdit la vanilline de synthèse dès 202 »
+2026-12-02 15:27:22,806 WARNING veille.llm — groq : limite de débit (429), attente 19.0 s (essai 1/3).

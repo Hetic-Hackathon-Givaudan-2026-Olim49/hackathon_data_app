@@ -1,0 +1,4 @@
+2026-12-02 15:24:24,560 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-02 15:24:28,231 WARNING veille.llm — groq : limite de débit (429), attente 14.0 s (essai 1/3).
+2026-12-02 15:24:44,579 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Nutri-score : pourquoi la France ne peut pas l’imposer »
+2026-12-02 15:24:44,650 WARNING veille.llm — groq : limite de débit (429), attente 13.0 s (essai 1/3).

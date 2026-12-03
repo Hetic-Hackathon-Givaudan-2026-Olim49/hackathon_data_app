@@ -1,0 +1,80 @@
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 10 s (essai 1/2).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut). — nouvel essai en fin de passage.
+GDELT : erreur réseau (RemoteProtocolError), nouvel essai.
+GDELT : erreur réseau (RemoteProtocolError), nouvel essai.
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut). — nouvel essai en fin de passage.
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 10 s (essai 1/2).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut). — nouvel essai en fin de passage.
+GDELT : erreur réseau (RemoteProtocolError), nouvel essai.
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) : seconde tentative en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 10 s (essai 1/2).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) : seconde tentative en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 10 s (essai 1/2).
+GDELT : limite de débit (« Please limit requests to one every 5 seconds or contact kale »), attente 20 s (essai 2/2).
+Collecte gdelt (french) : seconde tentative en échec : GDELT : limite de débit dépassée après plusieurs essais (réponse texte brut).
+Collecte gdelt : aucune requête n'a ramené d'article (1 vides) — repli googlenews.
+Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+{
+"articles": {
+"avant": 190,
+"apres": 246,
+"ajoutees": 56,
+"supprimees": 0,
+"modifiees": 2
+},
+"fiches": {
+"avant": 165,
+"apres": 167,
+"ajoutees": 2,
+"supprimees": 0,
+"modifiees": 0
+},
+"profils": {
+"avant": 3,
+"apres": 3,
+"ajoutees": 0,
+"supprimees": 0,
+"modifiees": 0
+},
+"retours": {
+"avant": 3,
+"apres": 3,
+"ajoutees": 0,
+"supprimees": 0,
+"modifiees": 0
+},
+"paires": {
+"avant": 42,
+"apres": 64,
+"ajoutees": 22,
+"supprimees": 0,
+"modifiees": 0
+},
+"avis_paires": {
+"avant": 2,
+"apres": 2,
+"ajoutees": 0,
+"supprimees": 0,
+"modifiees": 0
+},
+"passages": {
+"avant": 4,
+"apres": 5,
+"ajoutees": 1,
+"supprimees": 0,
+"modifiees": 0
+},
+"etat": {
+"avant": 1,
+"apres": 1,
+"ajoutees": 0,
+"supprimees": 0,
+"modifiees": 1
+}
+}
+retenus 17 process_next [True, True]

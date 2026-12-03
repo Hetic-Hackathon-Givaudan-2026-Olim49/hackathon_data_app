@@ -1,0 +1,10 @@
+{"t": "02:32:59", "type": "http", "methode": "GET", "url": "https://www.processalimentaire.com/"}
+{"t": "02:32:59", "type": "socket", "adresse": ["109.69.189.142", 443]}
+{"t": "02:32:59", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:32:59", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:32:59", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:32:59", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:01", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:01", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:03", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:03", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}

@@ -1,0 +1,8 @@
+HTTP/1.1 201 Created
+date: Thu, 03 Dec 2026 01:36:10 GMT
+server: uvicorn
+content-length: 43
+content-type: application/json
+vary: Origin
+
+durée 1.7 s

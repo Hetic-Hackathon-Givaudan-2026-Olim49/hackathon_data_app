@@ -1,0 +1,1 @@
+{"methode":"POST","chemin":"/profiles","entete_X-Admin-Token":null,"corps":{"nom":"Test proactivité (temporaire)","familles":["matieres_premieres_aromatiques"],"types_opportunite":[],"divisions":[],"actif":true}}

@@ -1,0 +1,3 @@
+TEXTE LU (repli titre seul, fallback_text) :
+
+L'Union européenne interdit la vanilline de synthèse dès 2027
