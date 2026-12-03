@@ -1,0 +1,112 @@
+{"t": "02:31:18", "type": "http", "methode": "GET", "url": "http://localhost:11434/api/tags"}
+{"t": "02:31:18", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:31:18", "type": "http", "methode": "GET", "url": "http://localhost:11434/api/tags"}
+{"t": "02:31:18", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:31:19", "type": "http", "methode": "GET", "url": "http://localhost:11434/api/tags"}
+{"t": "02:31:19", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:31:41", "type": "http", "methode": "GET", "url": "https://lcp.fr/actualites/budget-2027-une-taxe-sucre-envisagee-par-le-gouvernement-442715"}
+{"t": "02:31:41", "type": "socket", "adresse": ["89.185.35.165", 443]}
+{"t": "02:31:42", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:31:42", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:31:43", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:31:43", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:31:45", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:31:45", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:31:47", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:31:47", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:32:30", "type": "http", "methode": "GET", "url": "https://www.lsa-conso.fr/"}
+{"t": "02:32:30", "type": "socket", "adresse": ["2a02:26f0:680:c1::17de:fa63", 443, 0, 0]}
+{"t": "02:32:59", "type": "http", "methode": "GET", "url": "https://www.processalimentaire.com/"}
+{"t": "02:32:59", "type": "socket", "adresse": ["109.69.189.142", 443]}
+{"t": "02:32:59", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:32:59", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:32:59", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:32:59", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:01", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:01", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:03", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:03", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:07", "type": "http", "methode": "GET", "url": "https://www.cosmetiquemag.fr/"}
+{"t": "02:33:07", "type": "socket", "adresse": ["2620:127:f00f:e::", 443, 0, 0]}
+{"t": "02:33:07", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:33:07", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:33:07", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:07", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:11", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:11", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:31", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:31", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:33", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:36", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:36", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:47", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:47", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:34:08", "type": "http", "methode": "GET", "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"}
+{"t": "02:34:08", "type": "socket", "adresse": ["2606:4700:3108::ac42:2b86", 443, 0, 0]}
+{"t": "02:34:08", "type": "socket", "adresse": ["2606:4700:3108::ac42:2b86", 80, 0, 0]}
+{"t": "02:34:08", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:34:08", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:34:09", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:09", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:34:13", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:15", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:22", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/chat"}
+{"t": "02:34:22", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:35:10", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:35:10", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:35:12", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:35:12", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:36:11", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:36:11", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:37:22", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:37:22", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:37:43", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:37:43", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:14", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:14", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:25", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:35", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:35", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:54", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:04", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:04", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:39:35", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:35", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:39:45", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:45", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:06", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:40:06", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:41", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:40:41", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:57", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:07", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:07", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:41:46", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:46", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:41:57", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:41:57", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:41:57", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:57", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:42:18", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:42:18", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:42:50", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:42:50", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:01", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:43:01", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:43:01", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:01", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:21", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:21", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:52", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:52", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:44:05", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:44:05", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:44:05", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:44:06", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:44:06", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:44:09", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:09", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}
+{"t": "02:44:11", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:11", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}
+{"t": "02:44:13", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:13", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}

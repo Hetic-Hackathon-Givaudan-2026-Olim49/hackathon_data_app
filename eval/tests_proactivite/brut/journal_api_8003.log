@@ -1,0 +1,58 @@
+INFO:     Started server process [16571]
+INFO:     Waiting for application startup.
+2026-12-03 02:31:18,054 INFO    veille.check_env — Environnement OK — embeddings bge-m3 (Ollama http://localhost:11434) — LLM : groq:openai/gpt-oss-120b → ollama:qwen3:8b
+2026-12-03 02:31:18,056 INFO    veille.api — API prête — mode live — réglages : {'llm_provider': 'groq', 'llm_model': 'openai/gpt-oss-120b', 'llm_chain': ['groq:openai/gpt-oss-120b', 'ollama:qwen3:8b'], 'llm_keys': {'mistral': True, 'groq': True}, 'embed_model': 'bge-m3', 'ollama_host': 'http://localhost:11434', 'news_languages': ['french'], 'filter_threshold': 0.5, 'filter_threshold_by_lang': {}, 'demo_mode': False, 'dummy_mode': False, 'gnews_enabled': False}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8003 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56368 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56371 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56379 - "GET /profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56382 - "GET /report?profil_id=dff1b4c3&limite=100 HTTP/1.1" 200 OK
+2026-12-03 02:31:43,556 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 02:31:47,937 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Budget 2027: une "taxe sucre" envisagée par le gouvernement  »
+INFO:     127.0.0.1:56386 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56414 - "GET /report?profil_id=profil-qui-nexiste-pas HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56415 - "GET /opportunities?profil_id=profil-qui-nexiste-pas HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56421 - "GET /report?profil_id=&limite=3 HTTP/1.1" 200 OK
+2026-12-03 02:32:31,064 INFO    veille.pipeline — Page inaccessible (HTTPStatusError) : https://www.lsa-conso.fr/
+INFO:     127.0.0.1:56426 - "POST /analyze HTTP/1.1" 502 Bad Gateway
+2026-12-03 02:32:59,457 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 02:33:02,860 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Process Alimentaire | Au coeur de l'industrie agroalimentair »
+INFO:     127.0.0.1:56449 - "POST /analyze HTTP/1.1" 200 OK
+2026-12-03 02:33:07,761 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 02:33:11,753 WARNING veille.llm — groq : limite de débit (429), attente 20.0 s (essai 1/3).
+2026-12-03 02:33:31,813 WARNING veille.llm — groq : limite de débit (429), attente 2.1 s (essai 2/3).
+2026-12-03 02:33:36,378 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Cosmetiquemag »
+2026-12-03 02:33:36,438 WARNING veille.llm — groq : limite de débit (429), attente 11.0 s (essai 1/3).
+INFO:     127.0.0.1:56460 - "POST /analyze HTTP/1.1" 200 OK
+2026-12-03 02:34:09,044 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 02:34:09,094 WARNING veille.llm — groq : limite de débit (429), attente 4.0 s (essai 1/3).
+2026-12-03 02:34:13,131 WARNING veille.llm — groq : limite de débit (429), attente 2.1 s (essai 2/3).
+2026-12-03 02:34:22,008 WARNING veille.llm — 3a-faits : bascule groq → ollama (groq HTTP 400 : {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""})
+2026-12-03 02:35:11,510 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juil »
+INFO:     127.0.0.1:56504 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56582 - "GET /report?limite=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56583 - "POST /profiles HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56584 - "GET /report?profil_id=b1666840&limite=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56585 - "DELETE /profiles/b1666840 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:56586 - "GET /profiles/b1666840 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56587 - "GET /report?profil_id=b1666840 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56588 - "DELETE /profiles/b1666840 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56589 - "DELETE /profiles/tout HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56590 - "POST /profiles HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56598 - "GET /admin/clusters/data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56600 - "POST /opportunities/e4248df12489cf60--coty/doublon HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56617 - "GET /report?limite=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56618 - "GET /admin/clusters/data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56623 - "POST /admin/clusters/avis HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:56624 - "GET /admin/clusters/data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56629 - "GET /admin/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56631 - "POST /opportunities/8b9e200d2ba84fb2--henkel/feedback HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56632 - "GET /report?profil_id=dff1b4c3&limite=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56633 - "POST /opportunities/8b9e200d2ba84fb2--henkel/feedback HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56636 - "GET /admin/retours/data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56637 - "GET /admin/kpis HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16571]

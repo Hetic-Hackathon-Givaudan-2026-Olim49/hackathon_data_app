@@ -1,0 +1,15 @@
+{"t": "02:34:08", "type": "http", "methode": "GET", "url": "https://www.registrarcorp.com/fr/blog/cosmetics/cosmetic-regulations/eu-fragrance-allergen-expansion-2026/"}
+{"t": "02:34:08", "type": "socket", "adresse": ["2606:4700:3108::ac42:2b86", 443, 0, 0]}
+{"t": "02:34:08", "type": "socket", "adresse": ["2606:4700:3108::ac42:2b86", 80, 0, 0]}
+{"t": "02:34:08", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:34:08", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:34:09", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:09", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:34:13", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:15", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:34:22", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/chat"}
+{"t": "02:34:22", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:35:10", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:35:10", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:35:12", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:35:12", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}

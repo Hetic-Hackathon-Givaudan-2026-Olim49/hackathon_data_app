@@ -1,0 +1,8 @@
+HTTP/1.1 404 Not Found
+date: Thu, 03 Dec 2026 01:32:16 GMT
+server: uvicorn
+content-length: 73
+content-type: application/json
+vary: Origin
+
+durée 0.0 s

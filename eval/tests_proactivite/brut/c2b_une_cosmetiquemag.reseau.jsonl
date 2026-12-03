@@ -1,0 +1,15 @@
+{"t": "02:33:07", "type": "http", "methode": "GET", "url": "https://www.cosmetiquemag.fr/"}
+{"t": "02:33:07", "type": "socket", "adresse": ["2620:127:f00f:e::", 443, 0, 0]}
+{"t": "02:33:07", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:33:07", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:33:07", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:07", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:11", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:11", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:31", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:31", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:33", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:36", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:36", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}
+{"t": "02:33:47", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:33:47", "type": "socket", "adresse": ["2a06:98c1:310a::ac40:9514", 443, 0, 0]}

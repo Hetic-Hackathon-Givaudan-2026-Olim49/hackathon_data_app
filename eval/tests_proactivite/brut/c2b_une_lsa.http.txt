@@ -1,0 +1,8 @@
+HTTP/1.1 502 Bad Gateway
+date: Thu, 03 Dec 2026 01:32:30 GMT
+server: uvicorn
+content-length: 131
+content-type: application/json
+vary: Origin
+
+durée 0.1 s

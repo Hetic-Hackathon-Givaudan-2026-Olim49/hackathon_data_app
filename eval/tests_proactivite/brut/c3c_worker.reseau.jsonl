@@ -1,0 +1,52 @@
+{"t": "02:37:22", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:37:22", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:37:43", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:37:43", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:14", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:14", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:25", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:35", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:38:35", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:38:54", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:04", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:04", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:39:35", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:35", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:39:45", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:39:45", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:06", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:40:06", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:41", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:40:41", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:40:57", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:07", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:07", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:41:46", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:46", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:41:57", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:41:57", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:41:57", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:41:57", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:42:18", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:42:18", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:42:50", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:42:50", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:01", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:43:01", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:43:01", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:01", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:21", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:21", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:43:52", "type": "http", "methode": "GET", "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+{"t": "02:43:52", "type": "socket", "adresse": ["104.197.47.124", 443]}
+{"t": "02:44:05", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:44:05", "type": "socket", "adresse": ["2a00:1450:4007:811::200e", 443, 0, 0]}
+{"t": "02:44:05", "type": "http", "methode": "GET", "url": "https://news.google.com/rss/search"}
+{"t": "02:44:06", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:44:06", "type": "socket", "adresse": ["127.0.0.1", 11434]}
+{"t": "02:44:09", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:09", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}
+{"t": "02:44:11", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:11", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}
+{"t": "02:44:13", "type": "http", "methode": "POST", "url": "https://api.groq.com/openai/v1/chat/completions"}
+{"t": "02:44:13", "type": "socket", "adresse": ["2a06:98c1:3105::6812:26ec", 443, 0, 0]}

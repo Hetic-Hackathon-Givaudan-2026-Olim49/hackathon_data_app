@@ -1,0 +1,2 @@
+{"t": "02:36:11", "type": "http", "methode": "POST", "url": "http://localhost:11434/api/embed"}
+{"t": "02:36:11", "type": "socket", "adresse": ["127.0.0.1", 11434]}
