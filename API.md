@@ -1,6 +1,6 @@
 # API « Veille par impact » — documentation pour l'équipe Tech
 
-Version de l'API : `2.0.0` (branche `veille-ciblage-continu`). Contrat brut : [`docs/openapi.json`](docs/openapi.json)
+Version de l'API : `2.0.0` (branche `main`). Contrat brut : [`docs/openapi.json`](docs/openapi.json)
 (également servi par l'API sur `/openapi.json`, Swagger interactif sur `/docs`).
 
 - **Base URL** : `http://localhost:8001` en local, ou l'URL ngrok du jour (`https://xxxx.ngrok-free.app`).
@@ -38,7 +38,10 @@ Le mode effectif est renvoyé dans le champ `mode` de chaque réponse.
 
 ## 2. Codes d'erreur
 
-Toutes les erreurs ont la forme `{"detail": "message"}`, sauf 422 (`detail` = liste d'erreurs de validation).
+Toutes les erreurs ont la forme `{"detail": "message"}`. Un 422 de validation (champ manquant, format
+invalide…) renvoie une **liste** d'erreurs dans `detail` ; deux 422 renvoient au contraire un **texte** :
+la période inversée (`debut` postérieur à `fin`, sur `/report` et `/admin/kpis`) et le doublon entre
+deux fiches du même article.
 
 | Code | Sens | Quand |
 |---|---|---|
@@ -47,7 +50,7 @@ Toutes les erreurs ont la forme `{"detail": "message"}`, sauf 422 (`detail` = li
 | 403 | Back-office désactivé | Routes `/admin` quand `ADMIN_TOKEN` est vide. |
 | 404 | Ressource inconnue | Profil, fiche ou paire inexistants ; en mode démo, URL hors du jeu figé (`/analyze`). |
 | 409 | Conflit avec l'état | Suppression du profil `tout` ; retour (`feedback`) en mode démo. |
-| 422 | Requête invalide | Champ manquant, valeur hors liste, format de `periode` invalide, `/analyze` sans (ou avec les deux) `actualite` / `url`, doublon entre deux fiches du même article. |
+| 422 | Requête invalide | Champ manquant, valeur hors liste, format de `periode` invalide, `/analyze` sans (ou avec les deux) `actualite` / `url`, doublon entre deux fiches du même article, période inversée (`debut` > `fin`). |
 | 429 | **Jamais renvoyé par l'API.** | Les limites de débit des fournisseurs (GDELT, LLM) sont gérées en interne : attente, nouvel essai, bascule vers le fournisseur suivant. Si tous échouent : 502. |
 | 501 | Pipeline non installé | Dépendances absentes ; utiliser `?dummy=true`. |
 | 502 | Dépendance externe en échec | LLM indisponible (tous les fournisseurs), embeddings (Ollama) indisponibles, page de l'article inaccessible (`/analyze` par URL). |
@@ -127,7 +130,9 @@ curl -s -X PUT http://localhost:8001/profiles/7ef6ed23 -H 'Content-Type: applica
 
 ### 3.5 `DELETE /profiles/{profil_id}` — supprimer un profil
 
-Réponse 204 sans contenu. Erreurs : 404 ; 409 pour le profil `tout` :
+Réponse 204 sans contenu. **Suppression définitive**, sans confirmation ni corbeille : le profil ne
+peut pas être restauré (les fiches et les retours déjà enregistrés restent en base). Pour arrêter un
+profil sans le perdre, préférer `PUT` avec `actif=false`. Erreurs : 404 ; 409 pour le profil `tout` :
 
 ```bash
 curl -s -X DELETE http://localhost:8001/profiles/tout
@@ -151,7 +156,8 @@ pipeline. Lecture seule, instantanée. Une seule fiche par (événement, entrepr
 **Ordre des fiches** : date du signal décroissante (les plus récentes d'abord). Le nombre de médias
 d'un événement n'influe pas sur l'ordre.
 
-Réponse 200 : [`ReportResponse`](#reportresponse). Erreurs : 404 (profil inconnu), 422 (date invalide).
+Réponse 200 : [`ReportResponse`](#reportresponse). Erreurs : 404 (profil inconnu), 422 (date invalide, ou période inversée : `debut` postérieur à
+`fin`, avec un message texte).
 
 ```bash
 curl -s 'http://localhost:8001/report?profil_id=7ef6ed23&limite=1'
@@ -328,7 +334,8 @@ curl -s -H "X-Admin-Token: $ADMIN_TOKEN" http://localhost:8001/admin/kpis
 | `debut` | date ISO 8601 | `fin` − 30 jours | Début de la période. |
 | `fin` | date ISO 8601 | maintenant | Fin ; une date seule couvre toute la journée. |
 
-Réponse 200 : [`KpiResponse`](#kpiresponse). Exemple (base de l'évaluation V3) :
+Réponse 200 : [`KpiResponse`](#kpiresponse). Erreur 422 si la période est inversée (`debut`
+postérieur à `fin`), avec un message texte. Exemple (base de l'évaluation V3) :
 
 ```bash
 curl -s -H "X-Admin-Token: $ADMIN_TOKEN" 'http://localhost:8001/admin/kpis?debut=2026-12-01&fin=2026-12-02'

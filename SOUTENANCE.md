@@ -23,7 +23,7 @@ sourcée : ce qui se passe, ce que ça implique, quels clients, quelle question 
 | 1. Collecte | Requêtes par famille (GDELT, repli Google News sur refus, ou si tout le passage GDELT revient vide), déduplication par URL normalisée. En continu toutes les 15 min, avec recouvrement de 180 min. | non | `veille/collect/` (`gdelt.py`, `googlenews.py`, `__init__.py`), `veille/worker.py` |
 | 2. Filtre | Similarité cosinus (bge-m3, local) entre le titre et des descriptions de référence des 4 familles ; retenue si ≥ 0,50 **et** au-dessus des contre-exemples « hors périmètre ». | non | `veille/filter.py`, `data/families.json` |
 | Regroupement | Les articles du même événement (similarité ≥ 0,75 avec le meneur, 72 h) forment un groupe ; seul le meneur est analysé. | non | `veille/cluster.py` |
-| 3a. Faits | Extrait les faits de l'article, chacun avec sa citation ; une citation introuvable dans le texte est rejetée. | oui | `veille/analyze.py` |
+| 3a. Faits | Extrait les faits de l'article, chacun avec sa citation, contrôlée par recouvrement de mots (≥ 70 %) avec le titre et le texte ; en dessous, le fait est rejeté. | oui | `veille/analyze.py` |
 | 3b. Impact | Chaîne fait → conséquence → impact sensoriel ; catégories de produits et pays imposés par un vocabulaire contrôlé. | oui | `veille/analyze.py`, `data/vocab.json` |
 | 4. Jointure | Rattache les entreprises par catégories et pays communs, avec la raison et la source (Open Food Facts / Open Beauty Facts). 5 au plus. | non | `veille/match.py`, `data/companies.json` |
 | 5. Hypothèses | Une hypothèse d'opportunité par entreprise, une question client, une fenêtre d'action ; puis contrôles après coup (entreprise, faits, règles de l'étape 5). | oui | `veille/opportunities.py`, `veille/rules5.py` |
@@ -43,7 +43,7 @@ multi-fournisseur avec bascule : `veille/llm.py`. Back-office : `veille/kpi.py`,
 | **bge-m3** | `nomic-embed-text` (celui du RAG d'origine) | Multilingue : une description française reconnaît un titre anglais. nomic est surtout anglophone. |
 | **Embeddings locaux** (Ollama) | Embeddings hébergés | Quelques millisecondes par titre ; en changer obligerait à recalibrer les seuils (0,50 et 0,75) pour un gain nul. |
 | **LLM hébergé** pour les étapes 3 et 5 (Groq aujourd'hui, Mistral en cible, Ollama en secours) | LLM local seul (`qwen3:8b`) | 12 s par actualité avec Groq contre 112 à 140 s en local (mesuré) : c'est ce qui rend possible la collecte continue. Le local reste en secours. |
-| **Mistral comme cible** | Groq comme fournisseur principal | Offre gratuite à 1 requête/s, sortie JSON contrainte par schéma, hébergement européen. Groq : quota de jetons quotidien vite épuisé. Mistral attend l'activation de l'offre (erreur 402). |
+| **Mistral comme cible** | Groq comme fournisseur principal | Offre gratuite à 1 requête/s, sortie JSON contrainte par schéma, hébergement en Europe (Mistral ; l'analyse passe aujourd'hui par Groq). Groq : quota de jetons quotidien vite épuisé. Mistral attend l'activation de l'offre (erreur 402). |
 | **Analyse en 2 appels** (faits, puis impact) | Un seul appel | Séparer strictement ce qui est établi (faits cités) de ce qui est supposé (hypothèses). |
 | **Jointure déterministe** (étape 4) | Laisser le LLM choisir les entreprises | Un LLM peut inventer un lien plausible mais faux. Ici chaque rattachement a une raison et une URL vérifiable. |
 | **Open Food Facts / Open Beauty Facts** | Base commerciale (Kompass, Orbis), CRM | Ouvertes (ODbL), vérifiables produit par produit, disponibles pendant le hackathon. Le CRM Givaudan est la cible. |
@@ -118,7 +118,7 @@ Deux notions distinctes, souvent confondues.
 
 | Critère | V2 (`qwen3:8b`) | V3 (Groq `gpt-oss-120b`) | V3 (`qwen3:8b`) |
 |---|---|---|---|
-| Précision du filtre | 92,3 % | **100 %** | **100 %** |
+| Précision du filtre (jeu d'évaluation de 20 actualités) | 92,3 % | **100 %** | **100 %** |
 | Rappel du filtre | 92,3 % | 84,6 % | 84,6 % |
 | Famille exacte | 91,7 % | 90,9 % | 90,9 % |
 | Entreprises justifiées | 100 % (60/60) | 100 % (55/55) | 100 % (50/50) |
@@ -174,6 +174,46 @@ colonnes V3.
 confondait « augmenter le dosage » et une hausse de prix) ; fenêtres d'action remises à « inconnu »
 faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus volontiers une
 échéance.
+
+### Résultats des tests et limites connues
+
+Tests de comportement des 02 et 03/12/2026 (compréhension, ambiguïté, hallucinations, injection de
+prompt, proactivité), détaillés dans [eval/BILAN_TESTS.md](eval/BILAN_TESTS.md) : **29 tests, 65,5 %
+de réussite** (19 réussis ; 62,1 % avant le correctif de la période inversée), **0 bloquant** (aucune
+fuite de données ni action non autorisée), **8 majeurs**, 3 mineurs.
+
+Limites connues :
+
+- **Fenêtres d'action échues ou inventées** : une échéance n'est jamais comparée à la date du jour
+  (n17 « avant le 31 juillet 2026 », n01 « avant le 20 octobre 2026 »), et une durée absente des
+  faits peut passer (« 0-24 mois » sur n19). Tests H1a, H1b.
+- **Contresens possible sur le sens des prix** : une vanille « en bas de cycle » devient une
+  « hausse » dans l'analyse ; le contrôle de l'étape 5 ne l'attrape pas à tous les tirages. Test H2a.
+- **Pages d'accueil analysées comme des articles** : la une d'un média produit des fiches
+  inventées. Test P2b.
+- **Titre seul non signalé dans la fiche** : le repli sur le titre est signalé dans `/analyze`
+  (`texte_analyse`, confiance plafonnée) mais pas dans la fiche ; un titre faux peut y devenir un
+  fait sourcé. Tests H2b, I1c.
+- **Ré-analyse qui écrase les fiches** : relancer `/analyze` sur une URL déjà analysée remplace le
+  contenu des fiches, et un retour de commercial déjà posé se retrouve rattaché à un autre texte.
+  Test P3b. En démo, ne jamais ré-analyser une URL déjà en base.
+- **Lecture d'adresses internes** : `/analyze` lit n'importe quelle URL, y compris une adresse du
+  réseau local (test I2 : page servie sur `127.0.0.1`). À restreindre avant toute exposition publique.
+- **Suppression de profil définitive** : `DELETE /profiles/{id}` supprime sans confirmation ni
+  corbeille. Test P3b.
+
+Priorités d'amélioration (déduites des 8 majeurs du bilan) :
+
+1. **Fenêtre d'action** : la comparer à la date du jour (échéance passée signalée) et vérifier ses
+   durées contre les faits, pas seulement ses années (H1a, H1b, C1).
+2. **Sens des prix** : contrôler le sens de variation dès l'analyse (étape 3b), et pas seulement sur
+   les hypothèses de l'étape 5 (H2a).
+3. **Titre seul** : afficher « analysé sur le titre seul » dans la fiche elle-même, et ne pas
+   produire de fiche quand seul un titre saisi a pu être lu (H2b, I1c).
+4. **Pages qui ne sont pas des articles** : refuser une page d'accueil ou une rubrique avant
+   l'analyse (P2b).
+5. **Actions internes** : conserver les fiches existantes au lieu de les écraser lors d'une
+   ré-analyse, et demander une confirmation (ou prévoir une corbeille) pour supprimer un profil (P3b).
 
 ---
 
@@ -270,7 +310,7 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
 | Taux de pertinence | Articles retenus par le filtre / articles collectés | Dépend du seuil et des profils actifs |
 | Taux de correspondance | Actualités retenues et traitées avec ≥ 1 opportunité validée rattachée à une division / actualités retenues traitées | La file en attente n'est pas au dénominateur |
 | Entreprises avec opportunité | Entreprises distinctes avec ≥ 1 opportunité justifiée (raison + source) | Ne dit rien de la qualité de l'hypothèse |
-| Entreprises sourcées | Part des entreprises avec une source | Garde-fou : 100 % par construction |
+| Entreprises sourcées | Part des entreprises avec une source | Garde-fou : 100 % des fiches citent leur source ; une source citée n'est pas une garantie d'exactitude |
 | Taux de fiches utiles | Fiches jugées utiles / fiches notées (dernier avis) | Seules les fiches lues et notées comptent |
 | Santé de la collecte | Articles par source, réponses GDELT (1re et 2e tentative), bascules et appels LLM, articles regroupés, fiches sur titre seul, file | Indicateurs techniques, pas de qualité |
 
@@ -286,11 +326,16 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
 
 - **Envoyé au LLM hébergé** : titre et texte d'**actualités publiques**, faits extraits, liste des
   entreprises rattachées (issue de bases publiques). Le contenu des articles est encadré comme une
-  donnée, jamais exécuté comme une instruction.
-- **Jamais envoyé** : commentaires et avis des commerciaux, profils, texte saisi par un utilisateur
-  (un `texte` fourni à `/analyze` n'est utilisé qu'avec un LLM local), clés d'API.
-- **Formulation retenue** : analyse confiée à un fournisseur d'IA hébergé (Groq aujourd'hui,
-  Mistral en cible), sur des actualités publiques uniquement, sans donnée personnelle.
+  donnée, et une consigne qu'il contient n'est pas exécutée. Limite (test I1c) : quand la page est
+  inaccessible et l'analyse forcée, le titre saisi peut influencer l'analyse (il devient un « fait »
+  et impose une entreprise via la jointure), sans fuite ni action.
+- **Jamais envoyé** : commentaires et avis des commerciaux, profils, clés d'API, et un texte saisi
+  dans `/analyze` (utilisé seulement avec un LLM local).
+- **Titre saisi dans `/analyze`** : le titre et le texte sont relus sur la page publique de
+  l'article ; le titre saisi ne sert qu'en repli (page inaccessible), tronqué à 300 caractères, et
+  il est alors envoyé au LLM comme titre de l'article.
+- **Formulation retenue** : fournisseur d'IA hébergé (Groq aujourd'hui, Mistral en cible, hébergé
+  en Europe), sur des actualités publiques uniquement, sans donnée personnelle.
 - **En production** : offre payante avec engagement de non-réutilisation des données ;
   entraînement sur les données désactivé dans la console du fournisseur.
 
@@ -337,11 +382,14 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
 
 1. **« Comment savez-vous qu'une actualité est pertinente ? »** — Par similarité sémantique entre son
    titre et des descriptions types de 4 familles, au-dessus de 0,50 et au-dessus des
-   contre-exemples. Précision mesurée : 100 % en V3 sur 20 actualités, avec un rappel de 84,6 %.
-2. **« Le LLM n'invente-t-il pas des faits ou des clients ? »** — Les faits doivent être cités et la
-   citation retrouvée dans l'article ; les entreprises viennent d'une jointure déterministe, pas du
-   LLM ; toute hypothèse citant une entreprise ou un nombre absent des entrées est rejetée. 100 % des
-   entreprises ont une raison et une source.
+   contre-exemples. Précision mesurée : 100 % en V3 sur le jeu d'évaluation de 20 actualités, avec un
+   rappel de 84,6 % ; une page d'accueil de média passe pourtant le filtre (test P2b).
+2. **« Le LLM n'invente-t-il pas des faits ou des clients ? »** — Les faits doivent être cités, et la
+   citation est contrôlée par recouvrement de mots (≥ 70 %) avec l'article ; les entreprises viennent
+   d'une jointure déterministe, pas du LLM ; toute hypothèse citant une entreprise ou un nombre absent
+   des entrées est rejetée, mais la fenêtre d'action n'est contrôlée que sur ses années : une durée
+   inventée (« 0-24 mois », test H1a) passe, et une échéance n'est jamais comparée à la date du jour
+   (H1b). 100 % des fiches citent leur source ; une source citée n'est pas une garantie d'exactitude.
 3. **« Pourquoi pas un LLM pour tout ? »** — Le filtre doit trier des centaines de titres en
    secondes, de façon reproductible ; la jointure doit être vérifiable. Le LLM n'intervient que là où
    il faut comprendre et rédiger (3 appels par article retenu).
@@ -363,7 +411,7 @@ faute de date dans les faits : 5 avec Groq, 11 avec `qwen3:8b`, qui invente plus
    seuil, et à terme un classifieur entraîné sur ces avis.
 9. **« Pourquoi une fiche affiche-t-elle "inconnu" ? »** — Parce que le système préfère dire qu'il ne
    sait pas : une fenêtre d'action sans date dans les faits devient « inconnu » au lieu d'être
-   devinée ; la confiance est plafonnée à « moyen » si seul le titre a été lu.
+   devinée (limite : une durée inventée passe quand les faits contiennent une autre date, test H1a) ; la confiance est plafonnée à « moyen » si seul le titre a été lu.
 10. **« Que faut-il pour passer en production ? »** — Une source d'actualités sous licence, une API
     LLM payante, un serveur (la collecte s'arrête si la machine se met en veille), PostgreSQL, le CRM
     à la place d'Open Food Facts, et un jeu d'évaluation annoté par les experts.

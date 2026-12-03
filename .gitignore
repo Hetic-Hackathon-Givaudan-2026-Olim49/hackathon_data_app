@@ -7,6 +7,8 @@ __pycache__/
 
 # Secrets et réglages locaux
 .env
+# .env de test des scripts d'évaluation (jamais versionnés)
+eval/**/outils/*.env*
 
 # Bases vectorielles (reconstruites par les scripts d'indexation)
 chroma_db/
