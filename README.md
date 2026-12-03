@@ -4,8 +4,9 @@ Hackathon Givaudan AI Challenge — thématique 01 « La relation commerciale à
 
 > Statut : V3 en cours (branche `main`) : modèle d'analyse hébergé avec bascule,
 > profils de ciblage, collecte continue, regroupement par événement, KPI et retours des commerciaux.
-> Les résultats d'évaluation de la section 7 ont été mesurés en V2 avec le modèle local `qwen3:8b` ;
-> ils seront remesurés avec le modèle hébergé.
+> Les résultats d'évaluation de la section 7 (« Résultats sur le jeu de référence ») comparent la V2
+> (`qwen3:8b` local) et la V3, avec le modèle hébergé Groq (`openai/gpt-oss-120b`, mesure du
+> 01/12/2026) et avec `qwen3:8b` : 59,6 % d'hypothèses plausibles avec Groq, contre 43 % en V2.
 
 Le repo contient deux briques indépendantes :
 
