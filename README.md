@@ -625,7 +625,7 @@ Régénérer depuis une collecte réelle : `python -m veille.demo build --period
 (avec `LLM_PROVIDER` au choix). Le dossier `data/demo/analyze/` est vidé avant écriture : il
 contient exactement un fichier par actualité figée.
 
-### Résultats sur le jeu de référence (V2)
+### Résultats sur le jeu de référence (V2 et V3)
 
 Mesurés le 12/11/2026 sur les 20 actualités de `eval/reference_set.json` (13 pertinentes, 7 non
 pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détail :
