@@ -1,0 +1,40 @@
+INFO:     Started server process [43962]
+INFO:     Waiting for application startup.
+2026-12-03 03:05:08,324 INFO    veille.check_env — Environnement OK — embeddings bge-m3 (Ollama http://localhost:11434) — LLM : groq:openai/gpt-oss-120b → ollama:qwen3:8b
+2026-12-03 03:05:08,327 INFO    veille.api — API prête — mode live — réglages : {'llm_provider': 'groq', 'llm_model': 'openai/gpt-oss-120b', 'llm_chain': ['groq:openai/gpt-oss-120b', 'ollama:qwen3:8b'], 'llm_keys': {'mistral': True, 'groq': True}, 'embed_model': 'bge-m3', 'ollama_host': 'http://localhost:11434', 'news_languages': ['french'], 'filter_threshold': 0.5, 'filter_threshold_by_lang': {}, 'demo_mode': False, 'dummy_mode': False, 'gnews_enabled': False}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8003 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57419 - "GET /health HTTP/1.1" 200 OK
+2026-12-03 03:05:10,947 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 03:05:15,438 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Vanille : les cours repartent nettement à la hausse avant la »
+INFO:     127.0.0.1:57421 - "POST /analyze HTTP/1.1" 200 OK
+2026-12-03 03:05:20,200 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 03:05:20,249 WARNING veille.llm — groq : limite de débit (429), attente 9.0 s (essai 1/3).
+2026-12-03 03:05:29,309 WARNING veille.llm — groq : limite de débit (429), attente 6.0 s (essai 2/3).
+2026-12-03 03:05:40,018 WARNING veille.llm — groq : limite de débit (429), attente 23.0 s (essai 1/3).
+2026-12-03 03:06:03,081 WARNING veille.llm — groq : limite de débit (429), attente 4.0 s (essai 2/3).
+2026-12-03 03:06:08,931 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Madagascar rétablit un prix plancher sur la vanille verte av »
+2026-12-03 03:06:09,253 WARNING veille.llm — groq : limite de débit (429), attente 21.0 s (essai 1/3).
+2026-12-03 03:06:30,313 WARNING veille.llm — groq : limite de débit (429), attente 4.0 s (essai 2/3).
+INFO:     127.0.0.1:57439 - "POST /analyze HTTP/1.1" 200 OK
+2026-12-03 03:06:38,025 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 03:06:38,070 WARNING veille.llm — groq : limite de débit (429), attente 12.0 s (essai 1/3).
+2026-12-03 03:06:52,554 WARNING veille.llm — groq : limite de débit (429), attente 26.0 s (essai 1/3).
+2026-12-03 03:07:20,292 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Cosmetiquemag »
+2026-12-03 03:07:20,711 WARNING veille.llm — groq : limite de débit (429), attente 6.0 s (essai 1/3).
+2026-12-03 03:07:26,763 WARNING veille.llm — groq : limite de débit (429), attente 3.0 s (essai 2/3).
+INFO:     127.0.0.1:57470 - "POST /analyze HTTP/1.1" 200 OK
+2026-12-03 03:07:33,419 WARNING veille.match — Collection 'veille_entreprises' vide : lancez `python -m veille.companies index`. Repli sur le JSON.
+2026-12-03 03:07:33,468 WARNING veille.llm — groq : limite de débit (429), attente 23.0 s (essai 1/3).
+2026-12-03 03:07:56,528 WARNING veille.llm — groq : limite de débit (429), attente 4.0 s (essai 2/3).
+2026-12-03 03:08:06,947 WARNING veille.llm — groq : limite de débit (429), attente 27.0 s (essai 1/3).
+2026-12-03 03:08:34,009 WARNING veille.llm — groq : limite de débit (429), attente 2.1 s (essai 2/3).
+2026-12-03 03:08:36,144 WARNING veille.llm — groq : limite de débit (429), attente 3.0 s (essai 3/3).
+2026-12-03 03:08:41,258 INFO    veille.pipeline — Jointure : 5 entreprise(s) pour « Date Limite Pour Les Allergènes Parfumés Dans L’UE : 31 Juil »
+2026-12-03 03:08:41,389 WARNING veille.llm — groq : limite de débit (429), attente 25.0 s (essai 1/3).
+2026-12-03 03:09:06,445 WARNING veille.llm — groq : limite de débit (429), attente 210.0 s (essai 2/3).
+INFO:     127.0.0.1:57498 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [43962]

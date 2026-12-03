@@ -399,7 +399,7 @@
                                     "langues": [
                                         "french"
                                     ],
-                                    "genere_le": "2026-12-02T01:27:03.721895Z",
+                                    "genere_le": "2026-12-03T08:51:00.189006Z",
                                     "nb_collectees": 42,
                                     "nb_retenues": 1,
                                     "fiches": [
@@ -608,14 +608,7 @@
                         }
                     },
                     "422": {
-                        "description": "Validation Error",
-                        "content": {
-                            "application/json": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/HTTPValidationError"
-                                }
-                            }
-                        }
+                        "description": "Paramètre invalide, ou période inversée (debut > fin)."
                     }
                 }
             }
@@ -757,14 +750,7 @@
                         }
                     },
                     "422": {
-                        "description": "Validation Error",
-                        "content": {
-                            "application/json": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/HTTPValidationError"
-                                }
-                            }
-                        }
+                        "description": "Paramètre invalide, ou période inversée (debut > fin)."
                     }
                 }
             }

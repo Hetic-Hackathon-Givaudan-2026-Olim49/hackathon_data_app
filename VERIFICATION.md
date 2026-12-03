@@ -1,6 +1,25 @@
-# Vérification du code (02/12/2026)
+# Vérification du code (02/12/2026, mise à jour le 03/12/2026)
 
-Relecture du code de la branche `veille-ciblage-continu` (commit `deac3f6`), **sans modification**.
+Relecture du code faite le 02/12/2026 sur la branche `veille-ciblage-continu` (commit `deac3f6`),
+**sans modification**. Mise à jour le 03/12/2026 sur la branche `main` (commit `50a6639`) : les 52
+fichiers et fonctions cités existent toujours ; les constats devenus faux sont corrigés au point g et
+résumés ci-dessous.
+
+**Évolutions depuis le 02/12** (sur `main`) :
+
+- **Back-office protégé** : jeton `ADMIN_TOKEN` obligatoire sur toutes les routes `/admin…` (vide :
+  back-office fermé, 403 ; jeton absent ou faux : 401), menu commun, pages santé de la collecte et
+  retours des commerciaux, doublons listés (`veille/admin_ui.py`, `guard`, `nav` ;
+  `veille/admin_pages.py` ; `veille/cluster.py`, `duplicate_pairs`).
+- **Règle « sens de variation »** : seuls les sens portant sur un marché (prix, production, demande)
+  comptent ; un verbe d'action de l'entreprise (« augmenter le dosage ») est ignoré
+  (`veille/rules5.py`, `directions`).
+- **Collecte** : quand toutes les requêtes GDELT d'un passage reviennent vides, Google News complète
+  les requêtes vides (`veille/collect/__init__.py`, `collect`).
+- **Période inversée** : `GET /report` et `GET /admin/kpis` renvoient un 422 explicite quand `debut`
+  est postérieur à `fin` (`veille/api.py`, `_check_order`).
+- **Tests de comportement** (hallucinations, injection, proactivité) : voir
+  [eval/BILAN_TESTS.md](eval/BILAN_TESTS.md).
 Chaque point renvoie au fichier et à la fonction qui le portent. « README » renvoie à la section qui
 le documente (point e, regroupé en fin de document).
 
@@ -125,15 +144,18 @@ semaine de collecte continue.
 
 ### Ce qui n'est pas branché ou pas accessible
 
+Lignes Navigation, Santé de la collecte, Paires signalées comme doublons, Retours et Protection mises
+à jour le 03/12 ; les autres datent de la relecture du 02/12.
+
 | Élément | État |
 |---|---|
-| Navigation | `/admin` n'a **aucun lien** vers `/admin/clusters` (l'inverse existe). |
+| Navigation | Menu commun à toutes les pages : KPI, Santé de la collecte, Regroupement, Retours (`veille/admin_ui.py`, `nav`). |
 | KPI calculés mais non affichés | `actualites_retenues_traitees`, `actualites_avec_opportunite_division` (numérateur et dénominateur de la correspondance), `fiches_notees`, `fiches_utiles` (seul le taux est affiché), `sante.articles_regroupes`, `sante.fiches_titre_seul_pct` par jour, totaux de santé sur la période (sources, GDELT, bascules, appels : seulement par jour). |
-| Santé de la collecte | Pas de vue des **passages** (table `passages` : début, fin, fenêtre `depuis`, collectés, nouveaux, retenus, non visés, issues, erreurs, type). Seuls les comptes GDELT agrégés par jour sont visibles. |
-| Paires signalées comme doublons | Enregistrées (`paires.origine = 'doublon'`, avis `humain`), comptées dans la proposition de seuil, **jamais listées** (exclues de `review_queue`, et souvent hors de la zone 0,62–0,88). |
+| Santé de la collecte | Page `/admin/sante` (passages, sources, bascules LLM) et JSON `/admin/sante/data` (`veille/admin_pages.py`, `render_sante`). |
+| Paires signalées comme doublons | Enregistrées (`paires.origine = 'doublon'`, avis `humain`), comptées dans la proposition de seuil, et listées sur `/admin/clusters` (`veille/cluster.py`, `duplicate_pairs`). |
 | Paires annotées | Aucune vue des paires déjà annotées (humain ou LLM), en dehors du compteur. |
-| Retours des commerciaux | **Aucune page** : ni avis, ni commentaire, ni date, ni fiche concernée. Seul le taux apparaît dans les KPI. |
-| Protection | Aucune : toutes les routes `/admin` sont ouvertes (exposées si l'API passe par ngrok). |
+| Retours des commerciaux | Page `/admin/retours` et JSON `/admin/retours/data` (`veille/admin_pages.py`, `render_retours`). |
+| Protection | Jeton `ADMIN_TOKEN` obligatoire sur toutes les routes `/admin…` (`veille/admin_ui.py`, `guard`) : en-tête `X-Admin-Token`, ou `/admin?token=…` une fois puis cookie HttpOnly. |
 | Lancement de la pré-annotation | Ligne de commande uniquement (`python -m veille.cluster preannoter --demo`), indiquée sur la page si aucune paire n'est annotée. |
 
 ---

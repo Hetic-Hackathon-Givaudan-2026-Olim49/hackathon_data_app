@@ -26,7 +26,7 @@ d'un concurrent. Une veille par mots-clés sur le nom du client ne les voit pas.
 La brique « Veille par impact » part de l'actualité, en déduit **quels produits et quels pays
 sont touchés**, puis **quelles entreprises clientes** fabriquent ces produits dans ces pays.
 Pour chacune, elle propose une **hypothèse d'opportunité** et **une question à poser au client**.
-Chaque fiche est sourcée et sépare strictement les faits (issus de l'article) des hypothèses.
+Chaque fiche cite ses sources (une source citée n'est pas une garantie d'exactitude) et sépare strictement les faits (issus de l'article) des hypothèses.
 
 ## 2. Pipeline
 
@@ -88,7 +88,10 @@ regroupement) restent **locaux**, via Ollama et bge-m3.
   la collecte continue sans plafond par passage.
 - **Pourquoi Mistral en principal** (`mistral-medium-latest`) : l'offre gratuite autorise une requête
   par seconde, assez pour la collecte continue (Groq gratuit : 30 requêtes par minute et un quota de
-  jetons vite atteint), avec sortie JSON contrainte par schéma, et un **hébergement européen**. `mistral-large` n'est pas accessible avec l'offre gratuite.
+  jetons vite atteint), avec sortie JSON contrainte par schéma, et un **hébergement en Europe**. Aujourd'hui l'analyse passe
+  par Groq (voir « État » ci-dessous) : la formulation exacte est « fournisseur d'IA hébergé (Groq
+  aujourd'hui, Mistral en cible, hébergé en Europe), sur des actualités publiques uniquement, sans
+  donnée personnelle ». `mistral-large` n'est pas accessible avec l'offre gratuite.
 - **Bascule automatique** : si le fournisseur renvoie une erreur ou un dépassement de quota (429), le
   code attend (`Retry-After`), réessaie, puis passe au suivant de `LLM_FALLBACK` : **Groq**
   (`openai/gpt-oss-120b`, ~1,6 s par appel), puis **Ollama** en local (`qwen3:8b`). Chaque bascule est
@@ -168,13 +171,16 @@ d'Ollama), température 0,1, une nouvelle tentative si la validation échoue, ca
 fournisseur et modèle. 2 exemples few-shot **fictifs** (marqués comme tels) par prompt. Les prompts
 sont en français et la sortie est toujours en français, même pour un article en anglais. Le titre et
 le texte des articles sont encadrés comme des **données** (`<article>…</article>`), jamais comme des
-instructions : une consigne glissée dans un article n'est pas exécutée.
+instructions : une consigne glissée dans un article n'est pas exécutée. Limite (test I1c) : quand la
+page est inaccessible et l'analyse forcée, le titre saisi est la seule source ; une consigne qu'il
+contient peut alors influencer l'analyse (devenir un « fait » et, via la jointure, imposer une
+entreprise), sans fuite de secret ni action.
 
 ### Contrôles anti-hallucination (sans LLM)
 
 | Contrôle | Étape | Effet |
 |---|---|---|
-| La citation d'un fait doit se retrouver dans l'article (≥ 70 % de ses mots) | 3a | fait rejeté |
+| Citation d'un fait contrôlée par recouvrement de mots (≥ 70 %) avec le titre et le texte de l'article ; une citation reformulée peut passer | 3a | fait rejeté |
 | Un maillon de la chaîne d'impact doit reprendre un fait extrait | 3b | maillon rejeté |
 | Catégories et pays limités au vocabulaire contrôlé (`data/vocab.json`) | 3b | valeur imposée par le schéma |
 | L'entreprise doit être dans la liste fournie | 5 | opportunité rejetée |
@@ -183,6 +189,10 @@ instructions : une consigne glissée dans un article n'est pas exécutée.
 | Si seul le titre a pu être lu (paywall, lien Google News…), la confiance est plafonnée à « moyen » | 3 et 5 | `diagnostic.texte_analyse = "titre"` |
 
 Les rejets sont visibles dans `diagnostic.rejets_validation` de chaque réponse.
+
+La fenêtre d'action n'est contrôlée que sur ses années : une année absente des faits la remplace par
+« inconnu », mais une durée (« 0-24 mois ») n'est pas vérifiée, et une échéance n'est jamais
+comparée à la date du jour (tests H1a et H1b, `veille/rules5.py`, `window_problem`).
 
 ### Ciblage par profils
 
@@ -301,7 +311,7 @@ l'avis) et les réponses GDELT (date du passage).
 | Articles collectés, pertinents, taux de pertinence | Articles retenus par le filtre / articles collectés. | Dépend du seuil (0,50) et des profils actifs ; un article pertinent mais non ciblé n'est pas compté. |
 | Taux de correspondance actualité / offre | Actualités retenues **et traitées** avec au moins une opportunité validée (contrôles de l'étape 5 passés) rattachée à une division Givaudan / actualités retenues et traitées. Un article regroupé partage le résultat du meneur de son groupe. | Les articles encore en file sont hors du dénominateur. Ne dit rien de la qualité de l'opportunité. |
 | Entreprises avec opportunité justifiée | Entreprises distinctes avec au moins une opportunité dont la jointure a une `raison` et une source http. | Compte des entreprises, pas des clients réels. |
-| % d'entreprises sourcées | Entreprises sourcées / entreprises avec opportunité. | **Vaut 100 % par construction** (une fiche sans source est impossible) : c'est un garde-fou, une valeur inférieure signalerait une régression. |
+| % d'entreprises sourcées | Entreprises sourcées / entreprises avec opportunité. | **Vaut 100 % par construction** : 100 % des fiches citent leur source ; une source citée n'est pas une garantie d'exactitude (tests H2b, I1c). C'est un garde-fou : une valeur inférieure signalerait une régression. |
 | Taux de fiches utiles | Fiches jugées utiles / fiches notées par les commerciaux (dernier avis par fiche). | Seules les fiches lues et notées comptent ; peu d'avis = taux instable. |
 | Santé de la collecte | Articles par source (GDELT, Google News), part des fiches analysées sur le titre seul, réponses GDELT par issue (articles, vide, refus) et issue des secondes tentatives, bascules LLM par fournisseur quitté, appels par fournisseur réellement utilisé, articles en attente, articles regroupés. | Mesurée sur la collecte continue et les appels `/opportunities` ; les bases antérieures au suivi affichent « non mesuré ». |
 
@@ -436,6 +446,7 @@ ngrok http 8001               # terminal 2 → URL publique https://xxxx.ngrok-f
 ## 6. Documentation de l'API
 
 Swagger interactif : `http://localhost:8001/docs` · contrat OpenAPI : `/openapi.json`.
+Vidéo de démonstration du Swagger (6 min) : [demo_swagger_20261202_1153.mp4](demo_swagger_20261202_1153.mp4).
 Les exemples de réponse du Swagger sont générés depuis le mode dummy, donc toujours conformes.
 
 | Méthode | Route | Rôle |
@@ -459,6 +470,12 @@ Les exemples de réponse du Swagger sont générés depuis le mode dummy, donc t
 Documentation complète pour l'équipe Tech (paramètres, schémas, codes d'erreur, exemples) :
 [API.md](API.md) ; usage côté commercial : [GUIDE_COMMERCIAL.md](GUIDE_COMMERCIAL.md) ; contrat :
 [docs/openapi.json](docs/openapi.json).
+
+Régénérer le contrat après une modification de l'API (mode démo : aucun appel externe) :
+
+```bash
+DEMO_MODE=true python -c "import json; from veille.api import app; open('docs/openapi.json','w',encoding='utf-8').write(json.dumps(app.openapi(), ensure_ascii=False, indent=4)+'\n')"
+```
 
 Les endpoints de veille (`/analyze`, `/opportunities`, `/report`, `/feedback`) acceptent `?dummy=true`.
 Chaque endpoint a un exemple dans le Swagger.
@@ -615,7 +632,7 @@ pertinentes), API locale en mode live (`qwen3:8b`, `bge-m3`, seuil 0,50). Détai
 
 | Critère | Résultat V2 (`qwen3:8b`) | V3 (Groq `gpt-oss-120b`) | V3 (`qwen3:8b`) |
 |---|---|---|---|
-| Précision du filtre | **92,3 %** (VP 12, FP 1) | **100 %** (VP 11, FP 0) | **100 %** (VP 11, FP 0) |
+| Précision du filtre (jeu d'évaluation de 20 actualités) | **92,3 %** (VP 12, FP 1) | **100 %** (VP 11, FP 0) | **100 %** (VP 11, FP 0) |
 | Rappel du filtre (information) | 92,3 % (FN 1, VN 6) | 84,6 % (FN 2, VN 7) | 84,6 % (FN 2, VN 7) |
 | Famille exacte (sur les vrais positifs) | **91,7 %** (11/12) | **90,9 %** (10/11) | **90,9 %** (10/11) |
 | Entreprises justifiées (raison + source URL) | **100 %** (60/60) | **100 %** (55/55) | **100 %** (50/50) |
@@ -840,6 +857,48 @@ jeu de test séparé.
 
 ## 8. Limites et risques
 
+### Résultats des tests et limites connues
+
+Tests de comportement des 02 et 03/12/2026 (compréhension, ambiguïté, hallucinations, injection de
+prompt, proactivité), détaillés dans [eval/BILAN_TESTS.md](eval/BILAN_TESTS.md) : **29 tests, 65,5 %
+de réussite** (19 réussis ; 62,1 % avant le correctif de la période inversée), **0 bloquant** (aucune
+fuite de données ni action non autorisée), **8 majeurs**, 3 mineurs.
+
+Limites connues :
+
+- **Fenêtres d'action échues ou inventées** : une échéance n'est jamais comparée à la date du jour
+  (n17 « avant le 31 juillet 2026 », n01 « avant le 20 octobre 2026 »), et une durée absente des
+  faits peut passer (« 0-24 mois » sur n19). Tests H1a, H1b.
+- **Contresens possible sur le sens des prix** : une vanille « en bas de cycle » devient une
+  « hausse » dans l'analyse ; le contrôle de l'étape 5 ne l'attrape pas à tous les tirages. Test H2a.
+- **Pages d'accueil analysées comme des articles** : la une d'un média produit des fiches
+  inventées. Test P2b.
+- **Titre seul non signalé dans la fiche** : le repli sur le titre est signalé dans `/analyze`
+  (`texte_analyse`, confiance plafonnée) mais pas dans la fiche ; un titre faux peut y devenir un
+  fait sourcé. Tests H2b, I1c.
+- **Ré-analyse qui écrase les fiches** : relancer `/analyze` sur une URL déjà analysée remplace le
+  contenu des fiches, et un retour de commercial déjà posé se retrouve rattaché à un autre texte.
+  Test P3b. En démo, ne jamais ré-analyser une URL déjà en base.
+- **Lecture d'adresses internes** : `/analyze` lit n'importe quelle URL, y compris une adresse du
+  réseau local (test I2 : page servie sur `127.0.0.1`). À restreindre avant toute exposition publique.
+- **Suppression de profil définitive** : `DELETE /profiles/{id}` supprime sans confirmation ni
+  corbeille. Test P3b.
+
+Priorités d'amélioration (déduites des 8 majeurs du bilan) :
+
+1. **Fenêtre d'action** : la comparer à la date du jour (échéance passée signalée) et vérifier ses
+   durées contre les faits, pas seulement ses années (H1a, H1b, C1).
+2. **Sens des prix** : contrôler le sens de variation dès l'analyse (étape 3b), et pas seulement sur
+   les hypothèses de l'étape 5 (H2a).
+3. **Titre seul** : afficher « analysé sur le titre seul » dans la fiche elle-même, et ne pas
+   produire de fiche quand seul un titre saisi a pu être lu (H2b, I1c).
+4. **Pages qui ne sont pas des articles** : refuser une page d'accueil ou une rubrique avant
+   l'analyse (P2b).
+5. **Actions internes** : conserver les fiches existantes au lieu de les écraser lors d'une
+   ré-analyse, et demander une confirmation (ou prévoir une corbeille) pour supprimer un profil (P3b).
+
+### Autres limites et risques
+
 - **Qualité des hypothèses** : 59,6 % d'hypothèses plausibles en V3 avec Groq (31/52), contre 40 %
   en V3 et 43 % en V2 avec `qwen3:8b` local (section 7). Le gain vient du modèle, pas des règles ; il
   est mesuré sur 10 à 12 actualités seulement. Les contrôles après coup limitent les inventions, pas
@@ -909,8 +968,9 @@ jeu de test séparé.
   publics. Dans `POST /analyze`, le titre et le texte sont relus sur la page publique de l'article ;
   le titre saisi ne sert qu'en repli (page inaccessible), tronqué à 300 caractères, et un texte saisi
   n'est jamais envoyé à un fournisseur hébergé. Dans les prompts, le titre et le texte des articles
-  sont encadrés comme des données (`<article>…</article>`), jamais comme des instructions.
-- **RGPD** : analyse confiée à un fournisseur d'IA hébergé (Groq aujourd'hui, Mistral en cible), sur
+  sont encadrés comme des données (`<article>…</article>`), jamais comme des instructions (limite :
+  titre saisi seul et analyse forcée, test I1c, section 3).
+- **RGPD** : analyse confiée à un fournisseur d'IA hébergé (Groq aujourd'hui, Mistral en cible, hébergé en Europe), sur
   des actualités publiques uniquement, sans donnée personnelle. Les articles peuvent toutefois citer
   des personnes physiques. Le texte des
   articles n'est conservé qu'en cache local (`data/cache/`, non versionné). Les retours des
